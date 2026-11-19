@@ -173,7 +173,7 @@
       <dates>
         <birth>
           <birthDate>
-            <date circa="exact"> unknown</date>
+            <date circa="exact">unknown</date>
           </birthDate>
         </birth>
         <death>
@@ -2296,11 +2296,11 @@
       </name>
       <parents pointer="casimir-dobronega-maria">
         <father pointer="casimir">
-          <parentName></parentName>
+          <parentName/>
           <source pointer="balzer">Balzer, Genealogia Piastow, Table 2.</source>
         </father>
         <mother pointer="dobronega-maria">
-          <parentName></parentName>
+          <parentName/>
           <source pointer="balzer">Balzer, Genealogia Piastow, Table 2.</source>
         </mother>
       </parents>
@@ -4328,7 +4328,7 @@
       <dates>
         <birth>
           <birthDate>
-            <date circa="exact"> unknown</date>
+            <date circa="exact">unknown</date>
           </birthDate>
         </birth>
         <death>
@@ -4433,7 +4433,7 @@
       <dates>
         <birth>
           <birthDate>
-            <date circa="exact"> unknown</date>
+            <date circa="exact">unknown</date>
           </birthDate>
         </birth>
         <death>
@@ -4458,7 +4458,7 @@
       <dates>
         <birth>
           <birthDate>
-            <date circa="exact"> unknown</date>
+            <date circa="exact">unknown</date>
           </birthDate>
         </birth>
         <death>
@@ -4630,7 +4630,7 @@
       <dates>
         <birth>
           <birthDate>
-            <date circa="exact"> unknown</date>
+            <date circa="exact">unknown</date>
           </birthDate>
         </birth>
         <death>
@@ -4730,7 +4730,8 @@
         <place>Novgorod</place>
         <startYear>
           <date circa="post-">1088</date>
-          <source pointer="conjecture">Based upon the end date of Sviatopol Iziaslavich's rule in Novgorod. PVL, s.a. 1088.</source>
+          <source pointer="conjecture">Based upon the end date of Sviatopol Iziaslavich's rule in
+            Novgorod. PVL, s.a. 1088.</source>
         </startYear>
         <endYear>
           <date circa="exact">1095</date>
@@ -5092,8 +5093,8 @@
         <mother pointer="unknown-wife2-sviatopolk2">
           <parentName>unknown</parentName>
           <source pointer="conjecture">Conjectural that he is from an unknown wife, rather than the
-            concubine of Sviatopolk, because he is not listed specifically as the son of a concubine in
-            PVL s.a. 1097.</source>
+            concubine of Sviatopolk, because he is not listed specifically as the son of a concubine
+            in PVL s.a. 1097.</source>
         </mother>
       </parents>
       <dates>
@@ -7983,7 +7984,8 @@
         </father>
         <mother pointer="unknown-wife2-sviatopolk2">
           <parentName>unknown</parentName>
-          <source pointer="conjecture">Conjectural based upon Sviatopolk's marriage information.</source>
+          <source pointer="conjecture">Conjectural based upon Sviatopolk's marriage
+            information.</source>
         </mother>
       </parents>
       <dates>
@@ -8583,7 +8585,7 @@
       <dates>
         <birth>
           <birthDate>
-            <date circa="exact">unknown </date>
+            <date circa="exact">unknown</date>
           </birthDate>
         </birth>
         <death>
@@ -14990,8 +14992,8 @@
         <source pointer="skylitzes">Skylitzes pp. 336, 354, 367.</source>
       </marriageDate>
     </marriage>
-    <marriage xml:id="vladimir1-unknown-wife-vladimir1" male="vladimir1" female="unknown-wife-vladimir1"
-      status="unknown">
+    <marriage xml:id="vladimir1-unknown-wife-vladimir1" male="vladimir1"
+      female="unknown-wife-vladimir1" status="unknown">
       <marriageDate>
         <date circa="exact">unknown</date>
         <source pointer="conjecture">Postulated on the basis of children of Vladimir whose mothers
@@ -15014,8 +15016,8 @@
         <child pointer="sviatopolk1"/>
       </children>
     </marriage>
-    <marriage xml:id="iaroslav1-unknown-wife-iaroslav1" male="iaroslav1" female="unknown-wife-iaroslav1"
-      status="unknown">
+    <marriage xml:id="iaroslav1-unknown-wife-iaroslav1" male="iaroslav1"
+      female="unknown-wife-iaroslav1" status="unknown">
       <marriageDate>
         <date circa="exact">unknown</date>
         <source pointer="npl">Conjectural based on a son listd in NPL p. 161.</source>
@@ -15053,8 +15055,8 @@
         <child pointer="astrith"/>
       </children>
     </marriage>
-    <marriage xml:id="iziaslav1-unknown-wife-iziaslav1" male="iziaslav1" female="unknown-wife-iziaslav1"
-      status="unknown">
+    <marriage xml:id="iziaslav1-unknown-wife-iziaslav1" male="iziaslav1"
+      female="unknown-wife-iziaslav1" status="unknown">
       <marriageDate>
         <date circa="exact">unknown</date>
         <source pointer="conjecture">Postulated on the basis of children cited in PVL s.a. 1001 and
@@ -15116,8 +15118,8 @@
         <child pointer="Levente"/>
       </children>
     </marriage>
-    <marriage xml:id="mstislav1-unknown-wife-mstislav1" male="mstislav1" female="unknown-wife-mstislav1"
-      status="unknown">
+    <marriage xml:id="mstislav1-unknown-wife-mstislav1" male="mstislav1"
+      female="unknown-wife-mstislav1" status="unknown">
       <marriageDate>
         <date circa="exact">unknown</date>
         <source pointer="conjecture">Postulated based on a child cited in PVL s.a. 1033.</source>
@@ -15126,15 +15128,15 @@
         <child pointer="eustafii"/>
       </children>
     </marriage>
-    <marriage xml:id="sviatopolk1-unknown-boleslavna1" male="sviatopolk1" female="unknown-boleslavna"
-      status="wife">
+    <marriage xml:id="sviatopolk1-unknown-boleslavna1" male="sviatopolk1"
+      female="unknown-boleslavna" status="wife">
       <marriageDate>
         <date circa="exact">1009</date>
         <source pointer="Thietmar">Thietmar of Merseburg bk. 4, chap. 58; bk. 7, chap. 72.</source>
       </marriageDate>
     </marriage>
-    <marriage xml:id="boleslaw1-unknown-wife-boleslaw1" male="boleslaw1" female="unknown-wife-boleslaw1"
-      status="unknown">
+    <marriage xml:id="boleslaw1-unknown-wife-boleslaw1" male="boleslaw1"
+      female="unknown-wife-boleslaw1" status="unknown">
       <marriageDate>
         <date circa="exact">unknown</date>
         <source pointer="unknown">unknown.</source>
@@ -15150,8 +15152,7 @@
         <source pointer="baumgarten">Baumgarten 7, Table 1.</source>
       </marriageDate>
     </marriage>
-    <marriage xml:id="casimir-dobronega-maria" male="casimir" female="dobronega-maria"
-      status="wife">
+    <marriage xml:id="casimir-dobronega-maria" male="casimir" female="dobronega-maria" status="wife">
       <marriageDate>
         <date circa="circa">1039</date>
         <source pointer="pvl">PVL s.a. 1043.</source>
@@ -15230,8 +15231,8 @@
         <child pointer="margaret"/>
       </children>
     </marriage>
-    <marriage xml:id="bela1-unknown-daughter-mieszko2" male="bela1" female="unknown-daughter-mieszko2"
-      status="wife">
+    <marriage xml:id="bela1-unknown-daughter-mieszko2" male="bela1"
+      female="unknown-daughter-mieszko2" status="wife">
       <marriageDate>
         <date circa="exact">unknown</date>
         <source pointer="chronica_hungarorum">Chronica de gestis Hungarorum, 121.</source>
@@ -15295,8 +15296,8 @@
         <child pointer="rostislav7"/>
       </children>
     </marriage>
-    <marriage xml:id="vladimir2-unknown-wife-vladimir2" male="vladimir2" female="unknown-wife-vladimir2"
-      status="unknown">
+    <marriage xml:id="vladimir2-unknown-wife-vladimir2" male="vladimir2"
+      female="unknown-wife-vladimir2" status="unknown">
       <marriageDate>
         <date circa="exact">unknown</date>
         <source pointer="conjecture">Postulated on the basis of a son cited in PVL s.a.
@@ -15317,8 +15318,8 @@
         <child pointer="ianka"/>
       </children>
     </marriage>
-    <marriage xml:id="vsevolod2-unknown-wife-vsevolod2" male="vsevolod2" female="unknown-wife-vsevolod2"
-      status="unknown">
+    <marriage xml:id="vsevolod2-unknown-wife-vsevolod2" male="vsevolod2"
+      female="unknown-wife-vsevolod2" status="unknown">
       <marriageDate>
         <date circa="circa">1067</date>
         <source pointer="tatishchev2">V. N. Tatishchev, Istoriia Rossiiskaia, 7 vols., vol. 2
@@ -15421,7 +15422,7 @@
         <source pointer="hypatian">Hypatian Chronicle s.a. 1094.</source>
       </marriageDate>
       <children>
-     
+
         <child pointer="maria3"/>
         <child pointer="briacheslav2"/>
       </children>
@@ -15439,17 +15440,22 @@
         <child pointer="mstislav4"/>
       </children>
     </marriage>
-    <marriage xml:id="sviatopolk2-unknown-wife2-sviatopolk2" male="sviatopolk2" female="unknown-wife2-sviatopolk2" status="wife">
+    <marriage xml:id="sviatopolk2-unknown-wife2-sviatopolk2" male="sviatopolk2"
+      female="unknown-wife2-sviatopolk2" status="wife">
       <marriageDate>
         <date circa="exact">unknown</date>
-        <source pointer="conjecture">conjectural based upon the birth dates of Sviatopolk's children, which predate his marriage to the daughter of Tugorkhan. Similarly, his son, Jaroslav, is listed in PVL, s.a. 1097, as son of Sviatopolk, separate from the entry for M'stislav, son from Sviatopolk's "nalozhnica," who may or may not be the same person.</source>
+        <source pointer="conjecture">conjectural based upon the birth dates of Sviatopolk's
+          children, which predate his marriage to the daughter of Tugorkhan. Similarly, his son,
+          Jaroslav, is listed in PVL, s.a. 1097, as son of Sviatopolk, separate from the entry for
+          M'stislav, son from Sviatopolk's "nalozhnica," who may or may not be the same
+          person.</source>
       </marriageDate>
       <children>
         <child pointer="predslava2"/>
         <child pointer="iaroslav4"/>
         <child pointer="iziaslav4"/>
         <child pointer="sbyslava"/>
-      
+
       </children>
     </marriage>
     <marriage xml:id="iaropolk2-cunigunda" male="iaropolk2" female="cunigunda" status="wife">
@@ -15531,8 +15537,8 @@
         <child pointer="roman2"/>
       </children>
     </marriage>
-    <marriage xml:id="vladimir3-unknown-wife-vladimir3" male="vladimir3" female="unknown-wife-vladimir3"
-      status="wife">
+    <marriage xml:id="vladimir3-unknown-wife-vladimir3" male="vladimir3"
+      female="unknown-wife-vladimir3" status="wife">
       <marriageDate>
         <date circa="conjecture">1108</date>
         <source pointer="conjecture">This date is purely conjectural and based on the death date of
@@ -15547,8 +15553,8 @@
         <child pointer="andrei"/>
       </children>
     </marriage>
-    <marriage xml:id="vsevolod3-unknown-wife-vsevolod3" male="vsevolod3" female="unknown-wife-vsevolod3"
-      status="unknown">
+    <marriage xml:id="vsevolod3-unknown-wife-vsevolod3" male="vsevolod3"
+      female="unknown-wife-vsevolod3" status="unknown">
       <marriageDate>
         <date circa="exact">unknown</date>
         <source pointer="conjecture">Conjectural based upon a son cited in the Hypatian Chronicle
@@ -15584,8 +15590,8 @@
         <child pointer="rostislav10"/>
       </children>
     </marriage>
-    <marriage xml:id="iaroslav2-unknown-wife-iaroslav2" male="iaroslav2" female="unknown-wife-iaroslav2"
-      status="wife">
+    <marriage xml:id="iaroslav2-unknown-wife-iaroslav2" male="iaroslav2"
+      female="unknown-wife-iaroslav2" status="wife">
       <marriageDate>
         <date circa="exact">unknown</date>
         <source pointer="conjecture">Conjectural based upon her death noted in the Hypatian
@@ -15597,8 +15603,8 @@
         <child pointer="iurii2"/>
       </children>
     </marriage>
-    <marriage xml:id="mstislav2-unknown-wife-mstislav2" male="mstislav2" female="unknown-wife-mstislav2"
-      status="unknown">
+    <marriage xml:id="mstislav2-unknown-wife-mstislav2" male="mstislav2"
+      female="unknown-wife-mstislav2" status="unknown">
       <marriageDate>
         <date circa="exact">unknown</date>
         <source pointer="conjecture">Conjectural based upon a son cited in PVL s.a. 1093.</source>
@@ -15607,23 +15613,23 @@
         <child pointer="rostislav3"/>
       </children>
     </marriage>
-    <marriage xml:id="iaroslav4-daughter-of-ladislaus" male="iaroslav4" female="daughter-of-ladislaus"
-      status="wife">
+    <marriage xml:id="iaroslav4-daughter-of-ladislaus" male="iaroslav4"
+      female="daughter-of-ladislaus" status="wife">
       <marriageDate>
         <date circa="circa">1091</date>
         <source pointer="codex_diplomaticus">Codex Diplomaticus, 469.</source>
         <source pointer="az_arpadok">Az Arpadok, 205.</source>
       </marriageDate>
     </marriage>
-    <marriage xml:id="iaroslav4-daughter-of-wladyslaw" male="iaroslav4" female="daughter-of-wladyslaw"
-      status="wife">
+    <marriage xml:id="iaroslav4-daughter-of-wladyslaw" male="iaroslav4"
+      female="daughter-of-wladyslaw" status="wife">
       <marriageDate>
         <date circa="circa">1106</date>
         <source pointer="gesta-principum-polonorum">Gesta Principum Polonorum, 117.</source>
       </marriageDate>
     </marriage>
-    <marriage xml:id="iaroslav4-daughter-of-mstislav5" male="iaroslav4" female="daughter-of-mstislav5"
-      status="wife">
+    <marriage xml:id="iaroslav4-daughter-of-mstislav5" male="iaroslav4"
+      female="daughter-of-mstislav5" status="wife">
       <marriageDate>
         <date circa="circa">1113</date>
         <source pointer="hypatian">Hypatian Chronicle s.a. 1112.</source>
@@ -15636,8 +15642,8 @@
       </children>
       <!-- repudiated in 1118 - Voskresenskaia s.a. 1118, Tver s.a. 1118, Nikon s.a. 1119 -->
     </marriage>
-    <marriage xml:id="iaroslav4-unknown-wife-iaroslav4" male="iaroslav4" female="unknown-wife-iaroslav4"
-      status="unknown">
+    <marriage xml:id="iaroslav4-unknown-wife-iaroslav4" male="iaroslav4"
+      female="unknown-wife-iaroslav4" status="unknown">
       <marriageDate>
         <date circa="exact">unknown</date>
         <source pointer="conjecture">There is no mother recorded for most of Iaroslav's children,
@@ -15706,14 +15712,14 @@
         <child pointer="unknown-daughter-boleslaw3"/>
       </children>
     </marriage>
-    <marriage xml:id="boleslaw3-unknown-wife-boleslaw3" male="boleslaw3" female="unknown-wife-boleslaw3"
-      status="wife">
+    <marriage xml:id="boleslaw3-unknown-wife-boleslaw3" male="boleslaw3"
+      female="unknown-wife-boleslaw3" status="wife">
       <marriageDate>
         <date circa="exact">unknown</date>
         <source pointer="conjecture"/>
       </marriageDate>
       <children>
-        <child pointer="boleslaw4"></child>
+        <child pointer="boleslaw4"/>
         <child pointer="richeza2"/>
       </children>
     </marriage>
@@ -15729,8 +15735,8 @@
         <child pointer="hedwig"/>
       </children>
     </marriage>
-    <marriage xml:id="vsevolod4-unknown-wife-vsevolod4" male="vsevolod4" female="unknown-wife-vsevolod4"
-      status="wife">
+    <marriage xml:id="vsevolod4-unknown-wife-vsevolod4" male="vsevolod4"
+      female="unknown-wife-vsevolod4" status="wife">
       <marriageDate>
         <date circa="exact">1123</date>
         <source pointer="npl">NPL s.a. 1123.</source>
@@ -15828,8 +15834,8 @@
         <source pointer="knytlinga">Knytlinga Saga, 170.</source>
       </marriageDate>
     </marriage>
-    <marriage xml:id="koloman-unknown-wife-of-koloman" male="koloman" female="unknown-wife-of-koloman"
-      status="wife">
+    <marriage xml:id="koloman-unknown-wife-of-koloman" male="koloman"
+      female="unknown-wife-of-koloman" status="wife">
       <marriageDate>
         <date circa="exact">unknown</date>
         <source pointer="conjecture">conjecture.</source>
@@ -15891,8 +15897,8 @@
         <source pointer="voskresenskaia">Voskresenskaia Chronicle s.a. 1113.</source>
       </marriageDate>
     </marriage>
-    <marriage xml:id="gleb4-unknown-daughter-iaropolk2" male="gleb4" female="unknown-daughter-iaropolk2"
-      status="wife">
+    <marriage xml:id="gleb4-unknown-daughter-iaropolk2" male="gleb4"
+      female="unknown-daughter-iaropolk2" status="wife">
       <marriageDate>
         <date circa="pre-">1119</date>
         <source pointer="hypatian">Hypatian Chronicle s.a. 1158.</source>
@@ -16071,8 +16077,8 @@
         <child pointer="mikhailko"/>
       </children>
     </marriage>
-    <marriage xml:id="iziaslav3-unknown-wife-iziaslav3" male="iziaslav3" female="unknown-wife-iziaslav3"
-      status="wife">
+    <marriage xml:id="iziaslav3-unknown-wife-iziaslav3" male="iziaslav3"
+      female="unknown-wife-iziaslav3" status="wife">
       <marriageDate>
         <date circa="pre-">1151</date>
         <source pointer="conjecture">The only source for this marriage is the listing of her death
@@ -16146,8 +16152,8 @@
         <child pointer="iaroslav7"/>
       </children>
     </marriage>
-    <marriage xml:id="vsevolod6-unknown-wife-vsevolod6" male="vsevolod6" female="unknown-wife-vsevolod6"
-      status="wife">
+    <marriage xml:id="vsevolod6-unknown-wife-vsevolod6" male="vsevolod6"
+      female="unknown-wife-vsevolod6" status="wife">
       <marriageDate>
         <date circa="exact">1124</date>
         <source pointer="hypatian">Hypatian Chronicle, s.a. 1124.</source>
@@ -16229,8 +16235,8 @@
         <child pointer="xenia"/>
       </children>
     </marriage>
-    <marriage xml:id="rogvolod2-unknown-wife-rogvolod2" male="rogvolod2" female="unknown-wife-rogvolod2"
-      status="unknown">
+    <marriage xml:id="rogvolod2-unknown-wife-rogvolod2" male="rogvolod2"
+      female="unknown-wife-rogvolod2" status="unknown">
       <marriageDate>
         <date circa="exact">unknown</date>
         <source pointer="conjecture">Conjectural based upon children cited in Voskresenskaia
@@ -16496,8 +16502,8 @@
         <child pointer="unknown-daughter-gleb7"/>
       </children>
     </marriage>
-    <marriage xml:id="gleb7-unknown-daughter-iziaslav7" male="gleb7" female="unknown-daughter-iziaslav7"
-      status="wife">
+    <marriage xml:id="gleb7-unknown-daughter-iziaslav7" male="gleb7"
+      female="unknown-daughter-iziaslav7" status="wife">
       <marriageDate>
         <date circa="exact">1155</date>
         <source pointer="hypatian">Hypatian Chronicle, s.a. 1155.</source>
@@ -16507,7 +16513,8 @@
         <source pointer="nikon">Nikon Chronicle, s.a. 1155.</source>
       </marriageDate>
     </marriage>
-    <marriage xml:id="gleb7-unknown-wife-gleb7" male="gleb7" female="unknown-wife-gleb7" status="wife">
+    <marriage xml:id="gleb7-unknown-wife-gleb7" male="gleb7" female="unknown-wife-gleb7"
+      status="wife">
       <marriageDate>
         <date circa="exact">unknown</date>
         <source pointer="conjecture">Gleb's wife is listed only at her death in 1154.</source>
@@ -16518,15 +16525,15 @@
         <source pointer="nikon">Nikon Chronicle, s.a. 1154.</source>
       </marriageDate>
     </marriage>
-    <marriage xml:id="vsevolod8-unknown-daughter-gleb7" male="vsevolod8" female="unknown-daughter-gleb7"
-      status="wife">
+    <marriage xml:id="vsevolod8-unknown-daughter-gleb7" male="vsevolod8"
+      female="unknown-daughter-gleb7" status="wife">
       <marriageDate>
         <date circa="exact">unknown</date>
         <source pointer="zotov">Zotov, 271.</source>
       </marriageDate>
     </marriage>
-    <marriage xml:id="iziaslav7-unknown-wife-iziaslav7" male="iziaslav7" female="unknown-wife-iziaslav7"
-      status="unknown">
+    <marriage xml:id="iziaslav7-unknown-wife-iziaslav7" male="iziaslav7"
+      female="unknown-wife-iziaslav7" status="unknown">
       <marriageDate>
         <date circa="exact">unknown</date>
         <source pointer="conjecture">Conjectural based upon a child cited in Laurentian Chronicle,
@@ -16565,8 +16572,8 @@
         <source pointer="kinnamos">Kinnamos, 93.</source>
       </marriageDate>
     </marriage>
-    <marriage xml:id="vladimir6-unknown-wife-vladimir6" male="vladimir6" female="unknown-wife-vladimir6"
-      status="unknown">
+    <marriage xml:id="vladimir6-unknown-wife-vladimir6" male="vladimir6"
+      female="unknown-wife-vladimir6" status="unknown">
       <marriageDate>
         <date circa="pre-">1171</date>
         <source pointer="hypatian">Hypatian Chronicle, s.a. 1171.</source>
@@ -16591,7 +16598,8 @@
         <source pointer="nikon">Nikon Chronicle, s.a. 1154.</source>
       </marriageDate>
     </marriage>
-    <marriage xml:id="vladimir7-wife-vladimir7" male="vladimir7" female="wife-vladimir7" status="wife">
+    <marriage xml:id="vladimir7-wife-vladimir7" male="vladimir7" female="wife-vladimir7"
+      status="wife">
       <marriageDate>
         <date circa="exact">1150</date>
         <source pointer="hypatian">Hypatian Chronicle, s.a. 1150.</source>
@@ -16651,22 +16659,22 @@
     <bibItem xml:id="albertofstade">Albert of Stade. Annales Stadenses auctore M. Alberto, vol. 16,
       Monumenta Germaniae Historica Scriptores. Edited by I.M. Lappenberg. Hannover: Impensis
       Bibliopolii Avlici Hahniani, 1859.</bibItem>
-    <bibItem xml:id="anglo-saxon">"The Anglo-Saxon Chronicle" (Everyman Press, London, 1912); accessed
-      online at http://omacl.org/Anglo/</bibItem>
-    <bibItem xml:id="annalista_saxo">Annalista Saxo. In Monumenta Germaniae Historica Scriptores, vol.6,
-      Edited by George Pertz. Hannover: Impensis Bibliopolii Avlici Hahniani, 1844.</bibItem>
+    <bibItem xml:id="anglo-saxon">"The Anglo-Saxon Chronicle" (Everyman Press, London, 1912);
+      accessed online at http://omacl.org/Anglo/</bibItem>
+    <bibItem xml:id="annalista_saxo">Annalista Saxo. In Monumenta Germaniae Historica Scriptores,
+      vol.6, Edited by George Pertz. Hannover: Impensis Bibliopolii Avlici Hahniani, 1844.</bibItem>
     <bibItem xml:id="annals_of_ulster">Annals of Ulster. accessed online at:
       http://www.ucc.ie/celt/published/T100001A/index.html.</bibItem>
-    <bibItem xml:id="antony">Antoine, Archevêque de Novgorod. In Itinéraires Russes en Orient, Ed. B. de
-      Khitrowo. Geneva: Imprimerie Jules-Guillaume Fick, 1889.</bibItem>
+    <bibItem xml:id="antony">Antoine, Archevêque de Novgorod. In Itinéraires Russes en Orient, Ed.
+      B. de Khitrowo. Geneva: Imprimerie Jules-Guillaume Fick, 1889.</bibItem>
     <bibItem xml:id="az_arpadok">Az Árpádok. Mór Wertner, Az Árpádok családi története. Nagy:
       1892.</bibItem>
-    <bibItem xml:id="balzer">Balzer, Oswald. Genealogia Piastów. Cracow: Nakładem Akademii Umiejętności,
-      1895.</bibItem>
-    <bibItem xml:id="baumgarten">Baumgarten, N. de, “Généalogies et mariages Occidentaux des Rurikides
-      Russes du X-e au XIII-e siècle,” Orientalia Christiana 9, no. 25, 1927.</bibItem>
-    <bibItem xml:id="baumgarten2">Baumgarten, N. de, “Pribyslava de Russie,” Orientalia Christiana 20,
-      no. 3. 1930.</bibItem>
+    <bibItem xml:id="balzer">Balzer, Oswald. Genealogia Piastów. Cracow: Nakładem Akademii
+      Umiejętności, 1895.</bibItem>
+    <bibItem xml:id="baumgarten">Baumgarten, N. de, “Généalogies et mariages Occidentaux des
+      Rurikides Russes du X-e au XIII-e siècle,” Orientalia Christiana 9, no. 25, 1927.</bibItem>
+    <bibItem xml:id="baumgarten2">Baumgarten, N. de, “Pribyslava de Russie,” Orientalia Christiana
+      20, no. 3. 1930.</bibItem>
     <bibItem xml:id="bernold">Bernold of St. Blasien. “Chronicle” In Eleventh–Century Germany: The
       Swabian Chronicles. Translated and edited by I. S. Robinson. Manchester: Manchester University
       Press, 2008.</bibItem>
@@ -16677,8 +16685,8 @@
       Hahniani, 1844.</bibItem>
     <bibItem xml:id="chronica-petris">“Chronica Petri comitis Poloniae.” in Monumenta Poloniae
       Historica. Tom 3. Lwów: W Komisie księgarni gubrynowicza I schmidta, 1878.</bibItem>
-    <bibItem xml:id="chronica-polonorum">“Chronica Polonorum.” in Monumenta Poloniae Historica. Tom 3.
-      Lwów: W Komisie księgarni gubrynowicza I schmidta, 1878.</bibItem>
+    <bibItem xml:id="chronica-polonorum">“Chronica Polonorum.” in Monumenta Poloniae Historica. Tom
+      3. Lwów: W Komisie księgarni gubrynowicza I schmidta, 1878.</bibItem>
     <bibItem xml:id="clarius">Clarius. “Chronicon Sancti-Petri-Vivi Senonensis: Auctore Clario.” In
       Bibliothèque Historique de’Lyonne. Vol. 2. Auxerre: Perriquet et Rouillé, Imprimeurs de la
       Société, 1863.</bibItem>
@@ -16688,38 +16696,38 @@
     <bibItem xml:id="conjecture">Conjectural.</bibItem>
     <bibItem xml:id="cont_cosmas">Cosmae Chronicon Boemorum cum continuatoribus. Fontes Rerum
       Bohemicarum, tom 2. Edited by Jos. Emler. Prague: Nákladem musea Království Českého.</bibItem>
-    <bibItem xml:id="cosmas">Cosmas. “Cosmae chronicon Boemorum cum continuatoribus,” in Fontes rerum
-      Bohemicarum, ed. Jos. Emler. Prague: Nákladem Musea Království Ceského, 1874.</bibItem>
+    <bibItem xml:id="cosmas">Cosmas. “Cosmae chronicon Boemorum cum continuatoribus,” in Fontes
+      rerum Bohemicarum, ed. Jos. Emler. Prague: Nákladem Musea Království Ceského, 1874.</bibItem>
     <bibItem xml:id="cosmas_english">Cosmas of Prague. The Chronicle of the Czechs. Translated Lisa
       Wolverton. Washington, D.C.: The Catholic University of America Press, 2009.</bibItem>
-    <bibItem xml:id="cross">Cross, Samuel Hazard and Oleg P. Sherbowitz-Wetzor, eds. The Russian Primary
-      Chronicle. Cambridge, Mass.: The Mediaeval Academy of America, 1953.</bibItem>
+    <bibItem xml:id="cross">Cross, Samuel Hazard and Oleg P. Sherbowitz-Wetzor, eds. The Russian
+      Primary Chronicle. Cambridge, Mass.: The Mediaeval Academy of America, 1953.</bibItem>
     <bibItem xml:id="chronica_hungarorum">Dercesnyi, Dezso, ed., Chronica de gestis Hungarorum., The
       Hungarian Illuminated Chronicle - Chronica de gestis Hungarorum. Budapest: Corvina Press,
       1969.</bibItem>
     <bibItem xml:id="dhondt">Dhondt, J. “Sept demmes et un trio de rois” Contributions áa l′histoire
       aeconomique et sociale. Bruxelles: Universitae Libre de Bruxelles, 1962.</bibItem>
-    <bibItem xml:id="dimnik">Dimnik, Martin. The Dynasty of Chernigov, 1054–1146. Toronto: Pontifical
-      Institute of Mediaeval Studies, 1994.</bibItem>
-    <bibItem xml:id="dlugosz">Długosz, Jan. Annales seu cronicae incliti regni Poloniae, vol. 1 and 2.
-      Warsaw: Panstwowe Wydawnictwo Naukowe, 1964.</bibItem>
-    <bibItem xml:id="dunbabin">Dunbabin, Jean. France in the Making 843–1180. Oxford: Oxford University
-      Press, 1985.</bibItem>
+    <bibItem xml:id="dimnik">Dimnik, Martin. The Dynasty of Chernigov, 1054–1146. Toronto:
+      Pontifical Institute of Mediaeval Studies, 1994.</bibItem>
+    <bibItem xml:id="dlugosz">Długosz, Jan. Annales seu cronicae incliti regni Poloniae, vol. 1 and
+      2. Warsaw: Panstwowe Wydawnictwo Naukowe, 1964.</bibItem>
+    <bibItem xml:id="dunbabin">Dunbabin, Jean. France in the Making 843–1180. Oxford: Oxford
+      University Press, 1985.</bibItem>
     <bibItem xml:id="fliche">Fliche, Augustin. Le Règne de Philippe 1er, Roi de France (1060–1108).
       Genève: Slatkine–Megariotis Reprints, 1975.</bibItem>
     <bibItem xml:id="fulcher">Fulcher of Chartres. Historia Hierosolymitana. Edited by Heinrich
       Hagenmeyer. Heidelberg: Carl Winters Universitätbuchhandlung, 1913.</bibItem>
-    <bibItem xml:id="glaber">Glaber, Rodulfus. The Five Books of the Histories. Edited and translated by
-      John France. Oxford: Clarendon Press, 1989.</bibItem>
+    <bibItem xml:id="glaber">Glaber, Rodulfus. The Five Books of the Histories. Edited and
+      translated by John France. Oxford: Clarendon Press, 1989.</bibItem>
     <bibItem xml:id="grotefend">Grotefend, H. Stammtafeln der Schlesischen Fürstenbis zum jahre 1740
       (Breslau: Josef Max and Comp., 1889), Table 1.</bibItem>
     <bibItem xml:id="guibert">Guibert of Nogent. Gesta Dei per Francos, Patrologia Latina vol. 156.
       Edited by J. Migne. 1853.</bibItem>
     <bibItem xml:id="helmold">Helmold. The Chronicle of the Slavs by Helmold, Priest of Bosau.
       Translated by Francis J. Tschan. New York: Columbia University Press, 1935.</bibItem>
-    <bibItem xml:id="herman">Herman of Reichenau. “Chronicle” In Eleventh-Century Germany: The Swabian
-      Chronicles. Translated and edited by I. S. Robinson. Manchester: Manchester University Press,
-      2008.</bibItem>
+    <bibItem xml:id="herman">Herman of Reichenau. “Chronicle” In Eleventh-Century Germany: The
+      Swabian Chronicles. Translated and edited by I. S. Robinson. Manchester: Manchester University
+      Press, 2008.</bibItem>
     <bibItem xml:id="hypatian">Hypatian Chronicle. Ipat'evskaia letopis', vol. 2, Polnoe sobranie
       russkikh letopisei. Moscow: Iazyki slavianskoi kultury, 2001.</bibItem>
     <bibItem xml:id="ianin">Ianin, V. L., “Pechati Feofano Muzalon,” Numizmatika i sfragistika 2.
@@ -16728,67 +16736,67 @@
       (Shvetsiia),” In Vostochnaia evropa v drevnosti I srednevekov’e: X Cheteniia k 80-letiiu
       chlena-korrespondenta AN SSSR Vladimira Terent’evicha Pashuto. E. A. Mel’nikova, ot. Red.
       Moscow: RAN, 1998</bibItem>
-    <bibItem xml:id="ingham">Ingham, Norman W., “Has a Missing Daughter of Iaroslav Mudry Been Found?”
-      Russian History 25, no. 3. 1998.</bibItem>
+    <bibItem xml:id="ingham">Ingham, Norman W., “Has a Missing Daughter of Iaroslav Mudry Been
+      Found?” Russian History 25, no. 3. 1998.</bibItem>
     <bibItem xml:id="jette">Jetté. René, “Is the Mystery of the Origin of Agatha, Wife of Edward the
       Exile, Finally Solved?” The New England Historical and Genealogical Register 150, no. 600.
       1996.</bibItem>
-    <bibItem xml:id="john_of_fordun">John of Fordun. Chronicle of the Scottish Nation. Edited by William
-      F. Skene and translated by Feliz J. H. Skene. Edinburgh: Edmonston and Douglas,
+    <bibItem xml:id="john_of_fordun">John of Fordun. Chronicle of the Scottish Nation. Edited by
+      William F. Skene and translated by Feliz J. H. Skene. Edinburgh: Edmonston and Douglas,
       1872.</bibItem>
     <bibItem xml:id="fagrskinna">Jonsson, Finnur. Fagrskinna, Noregs kononga tal. Copenhagen: S.L.
       Mollers Bogtrykkeri, 1902-1903.</bibItem>
-    <bibItem xml:id="kazhdan">Kazhdan, Alexander. “Rus’-Byzantine Princely Marriages in the Eleventh and
-      Twelfth Centuries.” Harvard Ukrainian Studies, 12/13. 1988/89.</bibItem>
-    <bibItem xml:id="kinnamos">Kinnamos, John. Deeds of John and Manuel Comnenus. Translated by Charles
-      M. Brand. New York: Columbia University Press, 1976.</bibItem>
+    <bibItem xml:id="kazhdan">Kazhdan, Alexander. “Rus’-Byzantine Princely Marriages in the Eleventh
+      and Twelfth Centuries.” Harvard Ukrainian Studies, 12/13. 1988/89.</bibItem>
+    <bibItem xml:id="kinnamos">Kinnamos, John. Deeds of John and Manuel Comnenus. Translated by
+      Charles M. Brand. New York: Columbia University Press, 1976.</bibItem>
     <bibItem xml:id="stepennaia">“Kniga Stepennaia Tsarskogo Rodosloviia” Polnoe sobranie russkikh
       letopisei vol. 21, chast’ pervaia. Spb: Tipografiia M. A. Aleksandrova, 1908.</bibItem>
-    <bibItem xml:id="gesta-principum-polonorum">Knoll, Paul W. and Frank Schaer, trans. and eds. Gesta
-      Principum Polonorum. Gesta Principum Polonorum: The Deeds of the Princes of the Poles. New
-      York: Central European University Press, 2003.</bibItem>
+    <bibItem xml:id="gesta-principum-polonorum">Knoll, Paul W. and Frank Schaer, trans. and eds.
+      Gesta Principum Polonorum. Gesta Principum Polonorum: The Deeds of the Princes of the Poles.
+      New York: Central European University Press, 2003.</bibItem>
     <bibItem xml:id="kosztolynik">Kosztolynik, Z. J. Hungary under the Early Árpáds, 890s to 1063.
       Boulder, Co.: East European Monographs, 2002.</bibItem>
-    <bibItem xml:id="lambert_of_hersefeld">Lambert of Hersefeld. V. Cl. Lud. Frid. Hasse, ed., Lamberti
-      Hersfeldensis Annales, vol. 5, Monumenta Germaniae Historica Scriptores. Hannover: Impensis
-      Bibliopolii Avlici Hahniani, 1844.</bibItem>
-    <bibItem xml:id="laurentian">Laurentian Chronicle. Lavrent'evskaia letopis', vol. 1, Polnoe sobranie
-      russkikh letopisei. Moscow: Iazyki slavianskoi kultury, 2001.</bibItem>
+    <bibItem xml:id="lambert_of_hersefeld">Lambert of Hersefeld. V. Cl. Lud. Frid. Hasse, ed.,
+      Lamberti Hersfeldensis Annales, vol. 5, Monumenta Germaniae Historica Scriptores. Hannover:
+      Impensis Bibliopolii Avlici Hahniani, 1844.</bibItem>
+    <bibItem xml:id="laurentian">Laurentian Chronicle. Lavrent'evskaia letopis', vol. 1, Polnoe
+      sobranie russkikh letopisei. Moscow: Iazyki slavianskoi kultury, 2001.</bibItem>
     <bibItem xml:id="litvina_uspenskii">Litvina, A. F. and F. B. Uspenskii. Vybor imeni u russkikh
       kniazei v X-XVI vv.: Dinasticheskaia istoriia skvoz’ prizmu antroponimiki. Moskva: Indrik,
       2006.</bibItem>
     <bibItem xml:id="loparev">Loparev, Kh. “Vizantiiskaiia pechat' s imenem russkoi kniagini,”
       Vizantiiskii Vremennik 1, no. 1. 1894.</bibItem>
-    <bibItem xml:id="chronicon">Marchegay, Paul and Émile Mabille, eds. “Chronicon: Vindocinense seu de
-      Aquaria,” in Chroniques des églises D'Anjou. Paris: Libraire de la société de l'histoire de
+    <bibItem xml:id="chronicon">Marchegay, Paul and Émile Mabille, eds. “Chronicon: Vindocinense seu
+      de Aquaria,” in Chroniques des églises D'Anjou. Paris: Libraire de la société de l'histoire de
       France, 1869.</bibItem>
-    <bibItem xml:id="morkinskinna">Morkinskinna. Morkinskinna: The Earliest Icelandic Chronicle of the
-      Norwegian Kings (1030-1157). Translated by Theodore M. Andersson and Kari Ellen Gade. Ithaca
-      and London: Cornell University Press, 2000.</bibItem>
-    <bibItem xml:id="moshin">Moshin. V. V. “Russkie na Afone i russko-vizantiiskie otnosheniia v XI-XII
-      vv.,” Byzantinoslavica 9. 1947–48.</bibItem>
+    <bibItem xml:id="morkinskinna">Morkinskinna. Morkinskinna: The Earliest Icelandic Chronicle of
+      the Norwegian Kings (1030-1157). Translated by Theodore M. Andersson and Kari Ellen Gade.
+      Ithaca and London: Cornell University Press, 2000.</bibItem>
+    <bibItem xml:id="moshin">Moshin. V. V. “Russkie na Afone i russko-vizantiiskie otnosheniia v
+      XI-XII vv.,” Byzantinoslavica 9. 1947–48.</bibItem>
     <bibItem xml:id="nazarenko">Nazarenko, A. V. Drevniaia Rus’ na mezhdunarodnykh putiakh:
       Mezhdistsiplinarnye ocherki kulturnykh, torgovykh, politicheskikh sviazei IX-XII vekov.
       Moscow: Iazyki russkoi kul'tury, 2001.</bibItem>
-    <bibItem xml:id="nazarenko2">Nazarenko, A. V. “Kievskaia kniagina - vnuka papy L'va IX (1049–1054):
-      Imperatora Genrikha III (1039–1056): Novye dannye o vneshnei politike Rusi v 70-kh gg. XI v.,”
-      in Vostochnaia Evropa v drevnosti i srednevekov'e. Edited by V. T. Pashuto. Moscow: RAN,
-      1994.</bibItem>
+    <bibItem xml:id="nazarenko2">Nazarenko, A. V. “Kievskaia kniagina - vnuka papy L'va IX
+      (1049–1054): Imperatora Genrikha III (1039–1056): Novye dannye o vneshnei politike Rusi v
+      70-kh gg. XI v.,” in Vostochnaia Evropa v drevnosti i srednevekov'e. Edited by V. T. Pashuto.
+      Moscow: RAN, 1994.</bibItem>
     <bibItem xml:id="nikon">Nikon Chronicle. Polnoe sobranie russkikh letopisei: Tom IX. Letopisnyi
       sbornik, imenuemyi: Patriarshei ili Nikonovskoi letopis'iu. Moscow: Iazyki russkoi kul'tury,
       2000.</bibItem>
-    <bibItem xml:id="nchl">Novgorodskaia chetvertaia letopis'. Polnoe sobranie russkikh letopisei: Tom
-      IV.Moscow: Iazyki slavianskoi kultury, 2000.</bibItem>
-    <bibItem xml:id="npl">Novgorodskaia pervaia letopis' starshego i mladshego izvodov, vol. 3, Polnoe
-      sobranie russkikh letopisei. Moscow: Iazyki slavianskoi kultury, 2000.</bibItem>
+    <bibItem xml:id="nchl">Novgorodskaia chetvertaia letopis'. Polnoe sobranie russkikh letopisei:
+      Tom IV.Moscow: Iazyki slavianskoi kultury, 2000.</bibItem>
+    <bibItem xml:id="npl">Novgorodskaia pervaia letopis' starshego i mladshego izvodov, vol. 3,
+      Polnoe sobranie russkikh letopisei. Moscow: Iazyki slavianskoi kultury, 2000.</bibItem>
     <bibItem xml:id="orderic">Orderic Vitalis. The Ecclesiastical History of Orderic Vitalis. Vol. 5
       (books IX and X). Edited and translated by Marjorie Chibnall. Oxford: Clarendon Press,
       1975.</bibItem>
     <bibItem xml:id="pvl">Ostrowski, Donald, David Birnbaum and Horace G. Lunt, eds. The Povest’
       vremennykh let: An Interlinear Collation and Paradosis. Cambridge, Mass.: Harvard University
       Press, 2004. online at http://clover.slavic.pitt.edu/pvl/ost1.html</bibItem>
-    <bibItem xml:id="otto">Otto of Freising. Otto. The Two Cities: A Chronicle of Universal History to
-      the Year 1146 A.D. Translated by Charles Christopher Mierow. New York: Octagon Books,
+    <bibItem xml:id="otto">Otto of Freising. Otto. The Two Cities: A Chronicle of Universal History
+      to the Year 1146 A.D. Translated by Charles Christopher Mierow. New York: Octagon Books,
       1966.</bibItem>
     <bibItem xml:id="knytlinga">Pálsson, Hermann and Paul Edwards, trans. Knytlinga Saga. Knytlinga
       Saga: The History of the Kings of Denmark. Odense, Odense University Press, 1986.</bibItem>
@@ -16796,40 +16804,41 @@
       1968.</bibItem>
     <bibItem xml:id="pchelov2">Pchelov, E. V. Genealogiia drevnerusskikh kniazei. Moscow: Rossiiskii
       gosudarstvennyi gumanitarnyi universitet, 2001.</bibItem>
-    <bibItem xml:id="pchelov">Pchelov, E. V. “Pol'skaia kniagina - Mariia Dobronega Vladimirovna,” in
-      Vostochnaia Evropa v drevnosti i srednevekov'e. Edited by V. T. Pashuto. Moscow: RAN,
+    <bibItem xml:id="pchelov">Pchelov, E. V. “Pol'skaia kniagina - Mariia Dobronega Vladimirovna,”
+      in Vostochnaia Evropa v drevnosti i srednevekov'e. Edited by V. T. Pashuto. Moscow: RAN,
       1994.</bibItem>
     <bibItem xml:id="albrici">Pertz, George, ed. “Albrici Monachi triumfontium chronicon.”
       Scheffer-Boichorst, ed. Monumenta Germaniae Historica Scriptores vol. XXIII. Leipzig: Verlag
       Karl W. Hiersemann, 1925.</bibItem>
-    <bibItem xml:id="poulet">Poulet, André, “Capetian Women and the Regency: The Genesis of a Vocation,”
-      in Medieval Queenship, edited by John Carmi Parsons. Gloucestershire: Sutton Publishing,
-      1994.</bibItem>
+    <bibItem xml:id="poulet">Poulet, André, “Capetian Women and the Regency: The Genesis of a
+      Vocation,” in Medieval Queenship, edited by John Carmi Parsons. Gloucestershire: Sutton
+      Publishing, 1994.</bibItem>
     <bibItem xml:id="prou">Prou, Maurice, ed. Recueil des actes de Philippe I–er, roi de France
       (1059–1108). Paris: Imprimerie Nationale, 1908.</bibItem>
-    <bibItem xml:id="psalter">Psalter of Odalric. Found in “’Paris’ Roger II, XLIVe eveque de Chalons,
-      sa vieet sa mission en Russie.” In La Chronique de Champagne 2. 1837.</bibItem>
-    <bibItem xml:id="pskov">Pskov Chronicle. Pskovskie letopisi. Polnoe sobranie russkikh letopisei Tom
-      V, vypusk 1 and 2. Moscow: Iazyki slavianskoi kultury, 2000.</bibItem>
+    <bibItem xml:id="psalter">Psalter of Odalric. Found in “’Paris’ Roger II, XLIVe eveque de
+      Chalons, sa vieet sa mission en Russie.” In La Chronique de Champagne 2. 1837.</bibItem>
+    <bibItem xml:id="pskov">Pskov Chronicle. Pskovskie letopisi. Polnoe sobranie russkikh letopisei
+      Tom V, vypusk 1 and 2. Moscow: Iazyki slavianskoi kultury, 2000.</bibItem>
     <bibItem xml:id="Evpraksia">Raffensperger, Christian. “Evpraksia Vsevolodovna between East and
       West.” “Evpraksia Vsevolodovna between East and West.” Russian History/Histoire Russe 30:1–2
       (2003), pp. 23–34.</bibItem>
     <bibItem xml:id="robinson">Robinson, I.S. Henry IV of Germany, 1056–1106. Cambridge: Cambridge
       University Press, 1999.</bibItem>
-    <bibItem xml:id="rogozhskii">Rogozhskii Chronicle. Rogozhskii letopisets / Tverskoi sbornik, vol.
-      15, Polnoe sobranie russkikh letopisei. Moscow: Iazyki slavianskoi kultury, 2000.</bibItem>
-    <bibItem xml:id="saxo">Saxo Grammaticus. Saxo Grammaticus, Danorum regum heroumque historia Books
-      X-XVI: The Text of the First Edition with Translation and Commentary in Three Volumes.
+    <bibItem xml:id="rogozhskii">Rogozhskii Chronicle. Rogozhskii letopisets / Tverskoi sbornik,
+      vol. 15, Polnoe sobranie russkikh letopisei. Moscow: Iazyki slavianskoi kultury,
+      2000.</bibItem>
+    <bibItem xml:id="saxo">Saxo Grammaticus. Saxo Grammaticus, Danorum regum heroumque historia
+      Books X-XVI: The Text of the First Edition with Translation and Commentary in Three Volumes.
       Translated by Eric Christiansen, vol. 1: Books X, XI, XII and XIII. Oxford: B.A.R.,
       1980.</bibItem>
-    <bibItem xml:id="velikaia_khronika">Shchaveleva, N.I., ed. “Velikaia khronika” o Pol'she, Rusi i ikh
-      sosediakh XI-XIII vv. Moscow: Izdatelstvo Moskovskogo universiteta, 1987.</bibItem>
-    <bibItem xml:id="skylitzes">Skylitzes, John. Ioannis Scylitzae Synopsis historiarum. Corpus fontium
-      historiae Byzantinae. Edited by Ioannes Thurn. Berolini: De Gruyter, 1973.</bibItem>
-    <bibItem xml:id="acts_henry">Soehnée, Frédéric, trans. ed., Catalogue des Actes d’Henri I–er Roi de
-      France (1031–1060). Paris : Librairie Honoré Champion, 1907.</bibItem>
-    <bibItem xml:id="spomniki_wroclawskie">“Spominki Wroclawskie” in Monumenta Poloniae Historica. Tom
-      3. Lwów: W Komisie księgarni gubrynowicza I schmidta, 1878.</bibItem>
+    <bibItem xml:id="velikaia_khronika">Shchaveleva, N.I., ed. “Velikaia khronika” o Pol'she, Rusi i
+      ikh sosediakh XI-XIII vv. Moscow: Izdatelstvo Moskovskogo universiteta, 1987.</bibItem>
+    <bibItem xml:id="skylitzes">Skylitzes, John. Ioannis Scylitzae Synopsis historiarum. Corpus
+      fontium historiae Byzantinae. Edited by Ioannes Thurn. Berolini: De Gruyter, 1973.</bibItem>
+    <bibItem xml:id="acts_henry">Soehnée, Frédéric, trans. ed., Catalogue des Actes d’Henri I–er Roi
+      de France (1031–1060). Paris : Librairie Honoré Champion, 1907.</bibItem>
+    <bibItem xml:id="spomniki_wroclawskie">“Spominki Wroclawskie” in Monumenta Poloniae Historica.
+      Tom 3. Lwów: W Komisie księgarni gubrynowicza I schmidta, 1878.</bibItem>
     <bibItem xml:id="Heimskringla">Sturluson, Snorri. Heimskringla: History of the Kings of Norway.
       Translated by Lee M. Hollander. Austin, Tx.: University of Texas Press, 1964.</bibItem>
     <bibItem xml:id="annales_posonienses">Szentpetery, Emerus, ed. “Annales Posonienses.” Emericus
@@ -16837,16 +16846,16 @@
       atque Societate Histo. Hungarica, 1937.</bibItem>
     <bibItem xml:id="tatishchev2">Tatishchev, V. N. Istoriia Rossiiskaia, 7 vols., vol. 2. Moscow:
       Akademii Nauk SSSR, 1963.</bibItem>
-    <bibItem xml:id="Thietmar">Thietmar of Merseburg. Ottonian Germany: The 'Chronicon' of Thietmar of
-      Merseburg. Translated by David A. Warner. Manchester: Manchester University Press,
+    <bibItem xml:id="Thietmar">Thietmar of Merseburg. Ottonian Germany: The 'Chronicon' of Thietmar
+      of Merseburg. Translated by David A. Warner. Manchester: Manchester University Press,
       2001.</bibItem>
     <bibItem xml:id="tver">Tver Chronicle. Rogozhskii letopisets / Tverskoi sbornik, vol. 15, Polnoe
       sobranie russkikh letopisei. Moscow: Iazyki slavianskoi kultury, 2000.</bibItem>
-    <bibItem xml:id="flateyjarbok">Unger, C. R., ed. Flateyjarbók, 3 vols., vol. 3. Christiania: P. T.
-      Mallings, 1868.</bibItem>
+    <bibItem xml:id="flateyjarbok">Unger, C. R., ed. Flateyjarbók, 3 vols., vol. 3. Christiania: P.
+      T. Mallings, 1868.</bibItem>
     <bibItem xml:id="unknown">unknown</bibItem>
-    <bibItem xml:id="voskresenskaia">Voskresenskaia Chronicle. Voskresenskaia letopis', vol. 7, Polnoe
-      sobranie russkikh letopisei. Moscow: Iazyki slavianskoi kultury, 2000.</bibItem>
+    <bibItem xml:id="voskresenskaia">Voskresenskaia Chronicle. Voskresenskaia letopis', vol. 7,
+      Polnoe sobranie russkikh letopisei. Moscow: Iazyki slavianskoi kultury, 2000.</bibItem>
     <bibItem xml:id="hugo">Waitz, Georgio, ed. “Hugo Floriacensis opera historica: accedunt aliae
       Francorum historiae.” D. Monumenta Germaniae Historica Scriptores vol. IX. (Hannover,
       1851).</bibItem>
@@ -16854,7 +16863,7 @@
       minores historiae danicae medii aevi. Edited by M. C. L. Getz. Kobenhaven: 1917.</bibItem>
     <bibItem xml:id="wolverton">Wolverton, Lisa. Hastening Toward Prague: Power and Society in the
       Medieval Czech Lands. Philadelphia: University of Pennsylvania Press, 2001.</bibItem>
-    <bibItem xml:id="zotov">Zotov, R. V. O Chernigovskikh Kniaz′iakh po Liubetskomu sinodiku v Tatarskoe
-      vremia. S. Petersburg: Tipografiia brat'ev Panteleevykh', 1892.</bibItem>
+    <bibItem xml:id="zotov">Zotov, R. V. O Chernigovskikh Kniaz′iakh po Liubetskomu sinodiku v
+      Tatarskoe vremia. S. Petersburg: Tipografiia brat'ev Panteleevykh', 1892.</bibItem>
   </bibliography>
 </root>

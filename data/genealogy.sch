@@ -9,6 +9,10 @@
                 >This person is listed as a child, but does not have his/her parents
                 listed.</report>
         </rule>
+        <rule context="date">
+            <report test=". ne normalize-space(.)">Leading and trailing spaces are not allowed on
+                &lt;date&gt; elements</report>
+        </rule>
     </pattern>
     <pattern>
         <rule context="person/note">
