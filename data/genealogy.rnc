@@ -47,7 +47,7 @@ birthDate = element birthDate {date}
 death = element death {deathDate, source*}
 deathDate = element deathDate {date}
 
-ruled = element ruled {title*, place, startYear, endYear}
+ruled = element ruled {title, place, startYear, endYear}
 title = element title {text}
 place = element place {text}
 startYear = element startYear {date, source*}
