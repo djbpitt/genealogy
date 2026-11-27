@@ -10,7 +10,9 @@
   },
   "sync": {
     "server": "localhost",
-    "active": true,
+    "dir": ".",
+    "polling": false,
+    "interval": 100,
     "ignore": [
       ".existdb.json",
       ".git/**",
