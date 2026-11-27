@@ -4,44 +4,52 @@ declare namespace m = "http://www.obdurodon.org/model";
 declare namespace util = "http://exist-db.org/xquery/util";
 declare namespace request = "http://exist-db.org/xquery/request";
 declare variable $document as document-node() := doc("/db/apps/genealogy/data/genealogy.xml");
+(: ========== :)
+(: Typeswitch :)
+(: ========== :)
+declare function local:dispatch($node as node()) as item()* {
+    typeswitch ($node)
+        case text()
+            return
+                $node
+        case element(source) (: exclude <source> elements:)
+            return
+                local:source($node)
+        case element() (: copy all other elements :)
+            return
+                local:copy-and-recur($node)
+        default (: handle non-element nodes :)
+            return
+                local:passthru($node)
+
+};
+declare function local:copy-and-recur($node as element()) as element() {
+    element {node-name($node)} {
+        $node/@*,
+        for $child in $node/node()
+        return
+            local:dispatch($child)
+    }
+};
+declare function local:source($node as node()*) as item()* {
+    ()
+};
+declare function local:passthru($nodes as node()*) as item()* {
+    for $node in $nodes/node()
+    return
+        local:dispatch($node)
+};
+(: ========== :)
 
 let $target := (request:get-parameter("target", "vladimir1"), "vladimir1")[1]
 let $current := id($target, $document)
+let $self := local:dispatch($current)
 let $marriages := $document/descendant::marriage[$target = (@male, @female)]
-
 return
-  <m:results>
-    <m:target>{$target}</m:target>
-    <m:firstName>{data($current/descendant::firstName)}</m:firstName>
-    {
-      if ($current/descendant::epithet) then
-        <m:epithet>{data($current/descendant::epithet)}</m:epithet>
-      else
-        ()
-    }
-    <m:patronymic>{data($current/descendant::patronymic)}</m:patronymic>
-    {
-      if ($current/descendant::christian) then
-        <m:christian>{data($current/descendant::chrristian)}</m:christian>
-      else
-        ()
-    }
-    <m:birthDate>{data($current/descendant::birthDate/date)}</m:birthDate>
-    <m:birthDateCirca>{data($current/descendant::birthDate/date/@circa)}</m:birthDateCirca>
-    <m:birthSource>{data($current/descendant::birth/source)}</m:birthSource>
-    <m:birthSourcePointer>{data($current/descendant::birth/source/@pointer)}</m:birthSourcePointer>
-    <m:deathDate>{data($current/descendant::deathDate/date)}</m:deathDate>
-    <m:deathDateCirca>{data($current/descendant::deathDate/date/@circa)}</m:deathDateCirca>
-    <m:deathSource>{data($current/descendant::death/source)}</m:deathSource>
-    <m:deathSourcePointer>{data($current/descendant::death/source/@pointer)}</m:deathSourcePointer>
-    {
-      if ($current/descendant::note) then
-        <m:noteLink>{$current/descendant::note/data(@link)}</m:noteLink>
-      else
-        ()
-    }
-  </m:results>
-  (:  <section
+    <m:results>
+        {$self}
+    </m:results>
+    (:  <section
     id="person">
     <section>
       <h2>
