@@ -4,6 +4,11 @@ declare namespace m = "http://www.obdurodon.org/model";
 declare namespace util = "http://exist-db.org/xquery/util";
 declare namespace request = "http://exist-db.org/xquery/request";
 declare variable $document as document-node() := doc("/db/apps/genealogy/data/genealogy.xml");
+declare variable $target := (request:get-parameter("target", "vladimir1"), "vladimir1")[1];
+declare variable $current := id($target, $document);
+declare variable $self := local:dispatch($current);
+declare variable $marriages := $document/descendant::marriage[$target = (@male, @female)] ! local:marriage-dispatch(.);
+
 (: ========== :)
 (: Typeswitch :)
 (: ========== :)
@@ -14,7 +19,7 @@ declare function local:dispatch($node as node()) as item()* {
                 $node
         case element(source) (: exclude <source> elements:)
             return
-                local:source($node)
+                local:suppress($node)
         case element() (: copy all other elements :)
             return
                 local:copy-and-recur($node)
@@ -22,6 +27,27 @@ declare function local:dispatch($node as node()) as item()* {
             return
                 local:passthru($node)
 
+};
+declare function local:marriage-dispatch($node as node()) as item()* {
+    let $spouse as element(person) := id($node/(@male, @female)[not(. eq $target)], $document)
+    return
+        typeswitch ($node)
+            case text()
+                return
+                    $node
+            case element(marriage)
+                return
+                    <marriage>
+                        <spouse>{$spouse}</spouse>
+                        {
+                            for $child in $node/node()
+                            return
+                                local:dispatch($child)
+                        }
+                    </marriage>
+            default
+                return
+                    local:copy-and-recur($node)
 };
 declare function local:copy-and-recur($node as element()) as element() {
     element {node-name($node)} {
@@ -31,7 +57,7 @@ declare function local:copy-and-recur($node as element()) as element() {
             local:dispatch($child)
     }
 };
-declare function local:source($node as node()*) as item()* {
+declare function local:suppress($node as node()*) as item()* {
     ()
 };
 declare function local:passthru($node as node()*) as item()* {
@@ -39,16 +65,12 @@ declare function local:passthru($node as node()*) as item()* {
 };
 (: ========== :)
 
-let $target := (request:get-parameter("target", "vladimir1"), "vladimir1")[1]
-let $current := id($target, $document)
-let $self := local:dispatch($current)
-let $marriages := $document/descendant::marriage[$target = (@male, @female)] ! local:dispatch(.)
-return
-    <m:results>
-        {$self}
-        <marriages>{$marriages}</marriages>
-    </m:results>
-    (:  <section
+
+<m:results>
+    {$self}
+    <marriages>{$marriages}</marriages>
+</m:results>
+(:  <section
     id="person">
     <section>
       <h2>
