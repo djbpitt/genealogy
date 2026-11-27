@@ -34,20 +34,19 @@ declare function local:copy-and-recur($node as element()) as element() {
 declare function local:source($node as node()*) as item()* {
     ()
 };
-declare function local:passthru($nodes as node()*) as item()* {
-    for $node in $nodes/node()
-    return
-        local:dispatch($node)
+declare function local:passthru($node as node()*) as item()* {
+    element {name($node)} {($node/@*, local:dispatch($node/node()))}
 };
 (: ========== :)
 
 let $target := (request:get-parameter("target", "vladimir1"), "vladimir1")[1]
 let $current := id($target, $document)
 let $self := local:dispatch($current)
-let $marriages := $document/descendant::marriage[$target = (@male, @female)]
+let $marriages := $document/descendant::marriage[$target = (@male, @female)] ! local:dispatch(.)
 return
     <m:results>
         {$self}
+        <marriages>{$marriages}</marriages>
     </m:results>
     (:  <section
     id="person">
