@@ -7,7 +7,8 @@ declare variable $document as document-node() := doc("/db/apps/genealogy/data/ge
 declare variable $target as xs:string := (request:get-parameter("target", "vladimir1"), "vladimir1")[1];
 declare variable $current as element(person) := id($target, $document);
 declare variable $self as element(person) := local:dispatch($current);
-declare variable $marriages as element(marriage)* := $document/descendant::marriage[$target = (@male, @female)] ! local:marriage-dispatch(.);
+declare variable $marriages as element(marriage)* :=
+$document/descendant::marriage[$target = (@male, @female)] ! local:marriage-dispatch(.);
 
 (: ========== :)
 (: Typeswitch :)
@@ -29,7 +30,7 @@ declare function local:dispatch($node as node()) as item()* {
 
 };
 declare function local:marriage-dispatch($node as node()) as item()* {
-    let $spouse as element(person) := id($node/(@male, @female)[not(. eq $target)], $document)
+    let $spouse as element(person)* := (id($node/@male, $document), id($node/@female, $document))[not(. is $current)]
     return
         typeswitch ($node)
             case text()
@@ -38,23 +39,48 @@ declare function local:marriage-dispatch($node as node()) as item()* {
             case element(marriage)
                 return
                     <marriage>
+                        {$node/@*}
                         <spouse>{$spouse}</spouse>
                         {
-                            for $child in $node/node()
+                            for $childNode in $node/node()
                             return
-                                local:dispatch($child)
+                                local:marriage-dispatch($childNode)
                         }
                     </marriage>
+            case element(child)
+                return
+                    <child>{
+                            $node/@*,
+                            'Hi, Mom!'
+                        }</child>
             default
                 return
-                    local:copy-and-recur($node)
+                    local:marriage-copy-and-recur($node)
+};
+declare function local:child($node as element(child)) {
+    
+    
+    
+    
+    
+    
+    
+    
 };
 declare function local:copy-and-recur($node as element()) as element() {
     element {node-name($node)} {
         $node/@*,
-        for $child in $node/node()
+        for $childNode in $node/node()
         return
-            local:dispatch($child)
+            local:dispatch($childNode)
+    }
+};
+declare function local:marriage-copy-and-recur($node as element()) as element() {
+    element {node-name($node)} {
+        $node/@*,
+        for $childNode in $node/node()
+        return
+            local:marriage-dispatch($childNode)
     }
 };
 declare function local:suppress($node as node()*) as item()* {
