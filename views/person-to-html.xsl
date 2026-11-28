@@ -8,6 +8,8 @@
   <!-- Housekeeping -->
   <!-- ================================================================== -->
   <xsl:mode on-no-match="shallow-copy"/>
+  <xsl:mode name="self" on-no-match="shallow-copy" default-mode="self"/>
+  <xsl:mode name="marriages" on-no-match="shallow-copy" default-mode="marriages"/>
   <!-- ================================================================== -->
   <!-- Functions                                                          -->
   <!-- ================================================================== -->
@@ -44,23 +46,21 @@
     </xsl:choose>
   </xsl:function>
   <!-- ================================================================== -->
-  <!-- Templates: no mode                                                 -->
+  <!-- Templates: no (all) modes                                          -->
   <!-- ================================================================== -->
   <xsl:template match="m:results">
-    <xsl:apply-templates select="descendant::person"/>
-  </xsl:template>
-  <xsl:template match="person">
     <section>
-      <h2>
-        <xsl:apply-templates select="name"/>
-        <xsl:if test="not(@origin = ('Rus''', 'unknown'))">
-          <!-- Render "of [place] only if known and non-Rusian -->
-          <xsl:value-of select="concat(' of ', @origin)"/>
-        </xsl:if>
-        <xsl:apply-templates select="dates"/>
-      </h2>
-      <xsl:apply-templates select="ruled"/>
+      <xsl:apply-templates select="self/person" mode="self"/>
+      <xsl:apply-templates select="marriages" mode="marriages"/>
     </section>
+  </xsl:template>
+  <xsl:template match="name">
+    <xsl:apply-templates/>
+    <xsl:if test="not(../@origin = ('Rus''', 'unknown'))">
+      <!-- Render "of [place] only if known and non-Rusian -->
+      <xsl:value-of select="concat(' of ', ../@origin)"/>
+    </xsl:if>
+    <xsl:apply-templates select="following-sibling::dates"/>
   </xsl:template>
   <xsl:template match="epithet">
     <q>
@@ -85,5 +85,45 @@
         select="concat(title, ' of ', place, ' (r. ', g:process-circa(startYear/date), '–', g:process-circa(endYear/date), ')')"
       />
     </h3>
+  </xsl:template>
+  <xsl:template match="source" mode="#all"/>
+  <!-- ================================================================== -->
+  <!-- Templates: self mode                                               -->
+  <!-- ================================================================== -->
+  <xsl:template match="self/person" mode="self">
+    <h2>
+      <xsl:apply-templates select="name"/>
+    </h2>
+    <xsl:apply-templates select="ruled"/>
+  </xsl:template>
+  <!-- ================================================================== -->
+  <!-- Templates: mode marriages                                          -->
+  <!-- ================================================================== -->
+  <xsl:template match="marriages" mode="marriages">
+    <section>
+      <xsl:apply-templates mode="marriages"/>
+    </section>
+  </xsl:template>
+  <xsl:template match="marriage" mode="marriages">
+    <section>
+      <h4>
+        <xsl:apply-templates select="spouse/person, marriageDate" mode="marriages"/>
+      </h4>
+      <xsl:apply-templates select="children" mode="marriages"/>
+    </section>
+  </xsl:template>
+  <xsl:template match="person" mode="marriages">
+    <xsl:apply-templates select="name"/>
+  </xsl:template>
+  <xsl:template match="marriageDate" mode="marriages">
+    <xsl:value-of select="concat(' (m. ', g:process-circa(date), ')')"/>
+  </xsl:template>
+  <xsl:template match="children" mode="marriages">
+    <ul>
+      <xsl:apply-templates mode="marriages"/>
+    </ul>
+  </xsl:template>
+  <xsl:template match="child" mode="marriages">
+    <li>Child</li>
   </xsl:template>
 </xsl:stylesheet>

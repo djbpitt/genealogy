@@ -4,10 +4,10 @@ declare namespace m = "http://www.obdurodon.org/model";
 declare namespace util = "http://exist-db.org/xquery/util";
 declare namespace request = "http://exist-db.org/xquery/request";
 declare variable $document as document-node() := doc("/db/apps/genealogy/data/genealogy.xml");
-declare variable $target := (request:get-parameter("target", "vladimir1"), "vladimir1")[1];
-declare variable $current := id($target, $document);
-declare variable $self := local:dispatch($current);
-declare variable $marriages := $document/descendant::marriage[$target = (@male, @female)] ! local:marriage-dispatch(.);
+declare variable $target as xs:string := (request:get-parameter("target", "vladimir1"), "vladimir1")[1];
+declare variable $current as element(person) := id($target, $document);
+declare variable $self as element(person) := local:dispatch($current);
+declare variable $marriages as element(marriage)* := $document/descendant::marriage[$target = (@male, @female)] ! local:marriage-dispatch(.);
 
 (: ========== :)
 (: Typeswitch :)
@@ -67,8 +67,13 @@ declare function local:passthru($node as node()*) as item()* {
 
 
 <m:results>
-    {$self}
-    <marriages>{$marriages}</marriages>
+    {
+        <self>{$self}</self>,
+        if ($marriages) then
+            <marriages>{$marriages}</marriages>
+        else
+            ()
+    }
 </m:results>
 (:  <section
     id="person">
