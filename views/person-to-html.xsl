@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  FIXME:
+  Render <hr> between parents and children only if both exist
+  Properly nest children ul inside spouse li
+  Insert small vertical space after spouse (or spouse + children) 
+-->
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
   xmlns:xs="http://www.w3.org/2001/XMLSchema"
   xmlns:math="http://www.w3.org/2005/xpath-functions/math" xmlns:m="http://www.obdurodon.org/model"
   xmlns:g="http://www.obdurodon.org/genealogy" xmlns="http://www.w3.org/1999/xhtml"
   exclude-result-prefixes="#all" version="3.0">
-  <!-- ================================================================== -->
-  <!-- Housekeeping -->
-  <!-- ================================================================== -->
-  <xsl:mode on-no-match="shallow-copy"/>
-  <xsl:mode name="self" on-no-match="shallow-copy" default-mode="self"/>
-  <xsl:mode name="marriages" on-no-match="shallow-copy" default-mode="marriages"/>
   <!-- ================================================================== -->
   <!-- Functions                                                          -->
   <!-- ================================================================== -->
@@ -45,13 +45,42 @@
       </xsl:when>
     </xsl:choose>
   </xsl:function>
+  <xsl:function name="g:title-case" as="xs:string">
+    <xsl:param name="input" as="xs:string"/>
+    <xsl:value-of select="
+        concat(
+        upper-case(substring($input, 1, 1)), substring($input, 2))"/>
+  </xsl:function>
   <!-- ================================================================== -->
   <!-- Templates: no (all) modes                                          -->
   <!-- ================================================================== -->
   <xsl:template match="m:results">
-    <section>
-      <xsl:apply-templates select="self/person" mode="self"/>
-      <xsl:apply-templates select="marriages" mode="marriages"/>
+    <section id="view-person">
+      <section id="self">
+        <xsl:apply-templates select="self/person" mode="self"/>
+      </section>
+      <section id="reign">
+        <ul>
+          <xsl:apply-templates select="self/person/ruled" mode="reign"/>
+        </ul>
+      </section>
+      <section id="lineage">
+        <xsl:where-populated>
+          <section id="parents">
+            <ul>
+              <xsl:apply-templates select="self/person/parents/*" mode="reign"/>
+            </ul>
+          </section>
+        </xsl:where-populated>
+        <hr/>
+        <xsl:where-populated>
+          <section id="marriages">
+            <ul>
+              <xsl:apply-templates select="marriages" mode="lineage"/>
+            </ul>
+          </section>
+        </xsl:where-populated>
+      </section>
     </section>
   </xsl:template>
   <xsl:template match="name">
@@ -79,13 +108,6 @@
     <xsl:value-of select="g:process-circa(descendant::deathDate/date)"/>
     <xsl:text>)</xsl:text>
   </xsl:template>
-  <xsl:template match="ruled">
-    <h3>
-      <xsl:value-of
-        select="concat(title, ' of ', place, ' (r. ', g:process-circa(startYear/date), '–', g:process-circa(endYear/date), ')')"
-      />
-    </h3>
-  </xsl:template>
   <xsl:template match="source" mode="#all"/>
   <!-- ================================================================== -->
   <!-- Templates: self mode                                               -->
@@ -94,36 +116,54 @@
     <h2>
       <xsl:apply-templates select="name"/>
     </h2>
-    <xsl:apply-templates select="ruled"/>
   </xsl:template>
   <!-- ================================================================== -->
-  <!-- Templates: mode marriages                                          -->
+  <!-- Templates: reign mode                                              -->
   <!-- ================================================================== -->
-  <xsl:template match="marriages" mode="marriages">
-    <section>
-      <xsl:apply-templates mode="marriages"/>
-    </section>
+  <xsl:template match="ruled" mode="reign">
+    <li>
+      <xsl:value-of select="title, ' of '"/>
+      <xsl:apply-templates select="place" mode="reign"/>
+    </li>
   </xsl:template>
-  <xsl:template match="marriage" mode="marriages">
-    <section>
-      <h4>
-        <xsl:apply-templates select="spouse/person, marriageDate" mode="marriages"/>
-      </h4>
-      <xsl:apply-templates select="children" mode="marriages"/>
-    </section>
+  <xsl:template match="place" mode="reign">
+    <a href="place?target={.}">
+      <xsl:apply-templates/>
+    </a>
   </xsl:template>
-  <xsl:template match="person" mode="marriages">
+  <!-- ================================================================== -->
+  <!-- Templates: lineage mode                                            -->
+  <!-- ================================================================== -->
+  <xsl:template match="parents/*" mode="reign">
+    <li>
+      <xsl:value-of select="concat(g:title-case(name()), ': ')"/>
+      <a href="person?target={@pointer}">
+        <xsl:value-of select="."/>
+      </a>
+      <xsl:apply-templates select="'[DATES]'"/>
+    </li>
+  </xsl:template>
+  <xsl:template match="marriages" mode="lineage">
+    <xsl:apply-templates mode="lineage"/>
+  </xsl:template>
+  <xsl:template match="marriage" mode="lineage">
+    <li>
+      <xsl:apply-templates select="spouse/person, marriageDate" mode="lineage"/>
+    </li>
+    <xsl:apply-templates select="children" mode="lineage"/>
+  </xsl:template>
+  <xsl:template match="person" mode="lineage">
     <xsl:apply-templates select="name"/>
   </xsl:template>
-  <xsl:template match="marriageDate" mode="marriages">
+  <xsl:template match="marriageDate" mode="lineage">
     <xsl:value-of select="concat(' (m. ', g:process-circa(date), ')')"/>
   </xsl:template>
-  <xsl:template match="children" mode="marriages">
+  <xsl:template match="children" mode="lineage">
     <ul>
-      <xsl:apply-templates mode="marriages"/>
+      <xsl:apply-templates mode="lineage"/>
     </ul>
   </xsl:template>
-  <xsl:template match="child" mode="marriages">
+  <xsl:template match="child" mode="lineage">
     <li>Child</li>
   </xsl:template>
 </xsl:stylesheet>

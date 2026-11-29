@@ -36,10 +36,10 @@ img.small-badge {
     height: auto; /* Preserves the 88:31 ratio calculated from HTML attributes */
 }
 img {
-  /* Fluid responsive scaling capped at 100% of container */
-  width: clamp(280px, 60vw, 720px);
-  max-width: 100%; /* Prevents overflow if container is smaller than clamp-min */
-  height: auto;
+    /* Fluid responsive scaling capped at 100% of container */
+    width: clamp(280px, 60vw, 720px);
+    max-width: 100%; /* Prevents overflow if container is smaller than clamp-min */
+    height: auto;
 }
 .inset {
     max-width: 298px;
@@ -248,15 +248,38 @@ q {
     color: dodgerblue;
 }
 /* 
- * About
+ * view-person
+ * Mimic fieldset framing and labeling for reign andlineage
+ * Remove bullets and indendation from outer ul
  */
-#banica-reading {
-    width: 30em;
+#reign,
+#lineage {
+    position: relative;
+    margin-top: 1.5em; /* Extra space for label as ::before property */
     border: 1px gray solid;
-    padding: .5em;
+    padding: 0 1em;
 }
-#simeon-stylite {
-    width: 40em;
-    border: 1px gray solid;
-    padding: .5em;
+#reign::before,
+#lineage::before { /* Insert small label to break top border */
+    position: absolute;
+    font-size: smaller;
+    left: 1em;
+    top: -.9em;
+    background-color: var(--page-background-color); /* Mask border line */
+    border: .5px #f4eee2 solid;
+    padding: 0 .15em; /* Small gap between label and border line */
+}
+#reign::before {
+    content: "Reign";
+}
+#lineage::before {
+    content: "Lineage";
+}
+#reign > ul,
+#lineage > section > ul {
+    list-style: none;
+    padding-inline-start: 0;
+}
+#marriages > ul > li + li {
+    margin-bottom: 1em;
 }
