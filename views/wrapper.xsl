@@ -21,10 +21,13 @@
             </head>
             <body>
                 <header>
-                    <h1><a class="logo" href="index"><span>&lt;men&gt;</span></a> Rusian genealogical
-                        database</h1>
+                    <h1><a class="logo" href="index"><span>&lt;men&gt;</span></a> Rusian
+                        genealogical database</h1>
                 </header>
-                <main>
+                <!-- ==================================================== -->
+                <!-- Copy @id from root of view for focused css           -->
+                <!-- ==================================================== -->
+                <main id="{/*/@id}">
                     <xsl:copy-of select="descendant::section[not(ancestor::section)]/node()"/>
                 </main>
                 <footer>
