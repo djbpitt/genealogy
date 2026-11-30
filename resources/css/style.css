@@ -270,7 +270,7 @@ q {
     padding: 0 .15em; /* Small gap between label and border line */
 }
 #reign::before {
-    content: "Reign";
+    content: "Titles";
 }
 #lineage::before {
     content: "Lineage";

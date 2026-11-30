@@ -59,11 +59,13 @@
       <section id="self">
         <xsl:apply-templates select="self/person" mode="self"/>
       </section>
-      <section id="reign">
-        <ul>
-          <xsl:apply-templates select="self/person/ruled" mode="reign"/>
-        </ul>
-      </section>
+      <xsl:if test="self/person/ruled">
+        <section id="reign">
+          <ul>
+            <xsl:apply-templates select="self/person/ruled" mode="reign"/>
+          </ul>
+        </section>
+      </xsl:if>
       <section id="lineage">
         <xsl:where-populated>
           <section id="parents">
