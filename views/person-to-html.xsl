@@ -11,6 +11,11 @@
   xmlns:g="http://www.obdurodon.org/genealogy" xmlns="http://www.w3.org/1999/xhtml"
   exclude-result-prefixes="#all" version="3.0">
   <!-- ================================================================== -->
+  <!-- Housekeeping                                                       -->
+  <!-- ================================================================== -->
+  <xsl:strip-space elements="*"/>
+  <xsl:preserve-space elements="name"/>
+  <!-- ================================================================== -->
   <!-- Functions                                                          -->
   <!-- ================================================================== -->
   <xsl:function name="g:process-circa" as="xs:string">
@@ -52,46 +57,25 @@
         upper-case(substring($input, 1, 1)), substring($input, 2))"/>
   </xsl:function>
   <!-- ================================================================== -->
-  <!-- Templates: no (all) modes                                          -->
+  <!-- Templates: no (all) modes (or all except self where self shadows)  -->
   <!-- ================================================================== -->
   <xsl:template match="m:results">
     <section id="view-person">
       <section id="self">
-        <xsl:apply-templates select="self/person" mode="self"/>
+        <xsl:apply-templates select="person" mode="self"/>
       </section>
-      <xsl:if test="self/person/ruled">
-        <section id="reign">
-          <ul>
-            <xsl:apply-templates select="self/person/ruled" mode="reign"/>
-          </ul>
-        </section>
-      </xsl:if>
-      <section id="lineage">
-        <xsl:where-populated>
-          <section id="parents">
-            <ul>
-              <xsl:apply-templates select="self/person/parents/*" mode="reign"/>
-            </ul>
-          </section>
-        </xsl:where-populated>
-        <hr/>
-        <xsl:where-populated>
-          <section id="marriages">
-            <ul>
-              <xsl:apply-templates select="marriages" mode="lineage"/>
-            </ul>
-          </section>
-        </xsl:where-populated>
-      </section>
+      <xsl:apply-templates select="reigns" mode="reign"/>
+      <xsl:apply-templates select="lineage" mode="lineage"/>
     </section>
   </xsl:template>
   <xsl:template match="name">
-    <xsl:apply-templates/>
-    <xsl:if test="not(../@origin = ('Rus''', 'unknown'))">
-      <!-- Render "of [place] only if known and non-Rusian -->
-      <xsl:value-of select="concat(' of ', ../@origin)"/>
-    </xsl:if>
-    <xsl:apply-templates select="following-sibling::dates"/>
+    <a href="{concat('person?target=',../@xml:id)}">
+      <xsl:apply-templates/>
+      <xsl:if test="not(../@origin = ('Rus''', 'unknown'))">
+        <!-- Render "of [place] only if known and non-Rusian -->
+        <xsl:value-of select="concat(' of ', ../@origin)"/>
+      </xsl:if>
+    </a>
   </xsl:template>
   <xsl:template match="epithet">
     <q>
@@ -110,18 +94,32 @@
     <xsl:value-of select="g:process-circa(descendant::deathDate/date)"/>
     <xsl:text>)</xsl:text>
   </xsl:template>
-  <xsl:template match="source" mode="#all"/>
   <!-- ================================================================== -->
   <!-- Templates: self mode                                               -->
   <!-- ================================================================== -->
-  <xsl:template match="self/person" mode="self">
+  <xsl:template match="person" mode="self">
     <h2>
-      <xsl:apply-templates select="name"/>
+      <xsl:apply-templates select="name" mode="self"/>
     </h2>
+  </xsl:template>
+  <xsl:template match="name" mode="self">
+    <xsl:apply-templates/>
+    <xsl:if test="not(../@origin = ('Rus''', 'unknown'))">
+      <!-- Render "of [place] only if known and non-Rusian -->
+      <xsl:value-of select="concat(' of ', ../@origin)"/>
+    </xsl:if>
+    <xsl:apply-templates select="following-sibling::dates"/>
   </xsl:template>
   <!-- ================================================================== -->
   <!-- Templates: reign mode                                              -->
   <!-- ================================================================== -->
+  <xsl:template match="reigns" mode="reign">
+    <section id="reign">
+      <ul>
+        <xsl:apply-templates mode="reign"/>
+      </ul>
+    </section>
+  </xsl:template>
   <xsl:template match="ruled" mode="reign">
     <li>
       <xsl:value-of select="title, ' of '"/>
@@ -136,17 +134,27 @@
   <!-- ================================================================== -->
   <!-- Templates: lineage mode                                            -->
   <!-- ================================================================== -->
-  <xsl:template match="parents/*" mode="reign">
+  <xsl:template match="lineage" mode="lineage">
+    <section id="lineage">
+      <xsl:apply-templates select="parents" mode="lineage"/>
+      <xsl:if test="parents and marriages">
+        <hr/>
+      </xsl:if>
+      <xsl:apply-templates select="marriages" mode="lineage"/>
+    </section>
+  </xsl:template>
+  <xsl:template match="parents | marriages" mode="lineage">
+    <section>
+      <ul>
+        <xsl:apply-templates mode="lineage"/>
+      </ul>
+    </section>
+  </xsl:template>
+  <xsl:template match="parents/*" mode="lineage">
     <li>
       <xsl:value-of select="concat(g:title-case(name()), ': ')"/>
-      <a href="person?target={@pointer}">
-        <xsl:value-of select="."/>
-      </a>
-      <xsl:apply-templates select="'[DATES]'"/>
+      <xsl:apply-templates/>
     </li>
-  </xsl:template>
-  <xsl:template match="marriages" mode="lineage">
-    <xsl:apply-templates mode="lineage"/>
   </xsl:template>
   <xsl:template match="marriage" mode="lineage">
     <li>
