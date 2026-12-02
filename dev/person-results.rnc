@@ -1,0 +1,67 @@
+namespace m = "http://www.obdurodon.org/model"
+
+start = results
+results = element m:results { person, reigns?, lineage?, note?, chart? }
+# 
+# #####
+# Shared
+# #####
+#
+date = element date { date.attributes, text }
+date.attributes = attribute circa { "circa" | "exact" | "conjecture" | "pre-" | "post-" }
+# 
+# #####
+# Person
+# #####
+#
+person = element person { person.attributes, name, dates }
+person.attributes =
+  attribute xml:id { xsd:ID },
+  attribute origin { text }
+name = element name { firstName, epithet?, patronymic?, christian? }
+firstName = element firstName { text }
+epithet = element epithet { text }
+patronymic = element patronymic { text }
+christian = element christian { text }
+dates = element dates { birth, death }
+birth = element birth { birthDate }
+death = element death { deathDate }
+birthDate = element birthDate { date }
+deathDate = element deathDate { date }
+note = element note { note.attributes, empty }
+note.attributes = attribute link { text }
+chart = element chart { chart.attributes, empty }
+chart.attributes = attribute link { text }
+# 
+# #####
+# Reigns
+# #####
+#
+reigns = element reigns { ruled+ }
+ruled = element ruled { title, place, startYear, endYear }
+title = element title { text }
+place = element place { text }
+startYear = element startYear { date }
+endYear = element endYear { date }
+# 
+# #####
+# Lineage
+# #####
+#
+lineage = element lineage { parents?, marriages? }
+parents = element parents { father?, mother? }
+father = element father { parentContent }
+mother = element mother { parentContent }
+parentContent = parentName | person
+parentName = element parentName { text }
+marriages = element marriages { marriage+ }
+marriage = element marriage { marriage.attributes, marriageDate, spouse, children? }
+marriage.attributes =
+  attribute xml:id { xsd:ID },
+  attribute male { xsd:IDREF },
+  attribute female { xsd:IDREF },
+  attribute status { "wife" | "concubine" | "unknown" }
+marriageDate = element marriageDate { date }
+spouse = element spouse { person }
+children = element children { child+ }
+child = element child { person }

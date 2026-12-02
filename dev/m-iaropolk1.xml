@@ -1,0 +1,116 @@
+<m:results xmlns:m="http://www.obdurodon.org/model">
+  <person xml:id="iaropolk1" origin="Rus'">
+    <name>
+      <firstName>Iaropolk</firstName>
+      <patronymic>Sviatoslavich</patronymic>
+    </name>
+    <dates>
+      <birth>
+        <birthDate>
+          <date circa="exact">unknown</date>
+        </birthDate>
+      </birth>
+      <death>
+        <deathDate>
+          <date circa="exact">0980</date>
+        </deathDate>
+
+      </death>
+    </dates>
+  </person>
+  <reigns>
+    <ruled>
+      <title>Kniaz′</title>
+      <place>Kiev</place>
+      <startYear>
+        <date circa="exact">0973</date>
+
+      </startYear>
+      <endYear>
+        <date circa="exact">0980</date>
+
+      </endYear>
+    </ruled>
+  </reigns>
+  <lineage>
+    <parents>
+      <father>
+        <person xml:id="sviatoslav1" origin="Rus'">
+          <name>
+            <firstName>Sviatoslav</firstName>
+            <patronymic>Igorich</patronymic>
+
+          </name>
+          <dates>
+            <birth>
+              <birthDate>
+                <date circa="exact">unknown</date>
+              </birthDate>
+
+            </birth>
+            <death>
+              <deathDate>
+                <date circa="exact">0972</date>
+              </deathDate>
+
+            </death>
+          </dates>
+        </person>
+      </father>
+      <mother>
+        <parentName>unknown</parentName>
+      </mother>
+    </parents>
+    <marriages>
+      <marriage xml:id="iaropolk1-greeknun" male="iaropolk1" female="greeknun" status="concubine">
+        <marriageDate>
+          <date circa="exact">unknown</date>
+
+        </marriageDate>
+        <spouse>
+          <person xml:id="greeknun" origin="Byzantium">
+            <name>
+              <firstName>Greek nun</firstName>
+            </name>
+            <dates>
+              <birth>
+                <birthDate>
+                  <date circa="exact">unknown</date>
+                </birthDate>
+              </birth>
+              <death>
+                <deathDate>
+                  <date circa="exact">unknown</date>
+                </deathDate>
+              </death>
+            </dates>
+          </person>
+        </spouse>
+        <children>
+          <child>
+            <person xml:id="sviatopolk1" origin="Rus'">
+              <name>
+                <firstName>Sviatopolk</firstName>
+                <patronymic>Iaropolchich</patronymic>
+
+              </name>
+              <dates>
+                <birth>
+                  <birthDate>
+                    <date circa="exact">unknown</date>
+                  </birthDate>
+                </birth>
+                <death>
+                  <deathDate>
+                    <date circa="exact">1019</date>
+                  </deathDate>
+
+                </death>
+              </dates>
+            </person>
+          </child>
+        </children>
+      </marriage>
+    </marriages>
+  </lineage>
+</m:results>
