@@ -113,8 +113,10 @@ $marriages as element(marriage)*
 (: ======================================================================= :)
 (: 4. Supplementary information: note and chart                            :)
 (: ======================================================================= :)
-declare function local:supplementary-records($p as element(person)) as element()* {
-  local:strip-sources($p/(note, chart))
+declare function local:supplementary-records($p as element(person)) as element(more)* {
+  let $more as element()* := local:strip-sources($p/(note, chart))
+  return
+    $more[1] ! <more>{$more}</more>
 };
 
 let $marriages as element(marriage)* :=

@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   FIXME:
-  Render <hr> between parents and children only if both exist
-  Properly nest children ul inside spouse li
   Insert small vertical space after spouse (or spouse + children) 
 -->
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
@@ -144,7 +142,7 @@
     </section>
   </xsl:template>
   <xsl:template match="parents | marriages" mode="lineage">
-    <section>
+    <section id="{name(.)}">
       <ul>
         <xsl:apply-templates mode="lineage"/>
       </ul>
@@ -159,8 +157,9 @@
   <xsl:template match="marriage" mode="lineage">
     <li>
       <xsl:apply-templates select="spouse/person, marriageDate" mode="lineage"/>
+      <xsl:apply-templates select="children" mode="lineage"/>
     </li>
-    <xsl:apply-templates select="children" mode="lineage"/>
+
   </xsl:template>
   <xsl:template match="person" mode="lineage">
     <xsl:apply-templates select="name"/>
@@ -174,6 +173,8 @@
     </ul>
   </xsl:template>
   <xsl:template match="child" mode="lineage">
-    <li>Child</li>
+    <li>
+      <xsl:apply-templates/>
+    </li>
   </xsl:template>
 </xsl:stylesheet>
