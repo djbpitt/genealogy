@@ -209,7 +209,7 @@ q {
   left: 1em;
   top: -.9em;
   background-color: var(--page-background-color); /* Mask border line */
-  border: .5px #f4eee2 solid;
+  border: .5px var(--page-background-color) solid;
   padding: 0 .15em; /* Small gap between label and border line */
 }
 #reign::before {
@@ -217,6 +217,9 @@ q {
 }
 #lineage::before {
   content: "Lineage";
+}
+#lineage:has(> #marriages):not(:has(> #parents))::before {
+  content: "Marriages";
 }
 #reign > ul,
 #lineage > section > ul {
