@@ -1,14 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?oxygen RNGSchema="notes.rnc" type="compact"?>
-<!--last modified by jjg. 1/15/2017 -->
-<?xml-model href="notes.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<note>
+<?xml version="1.0" encoding="UTF-8"?><!--last modified by jjg. 1/15/2017 --><?xml-model href="notes.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?xml-model href="notes.rnc" type="application/relax-ng-compact-syntax"?><note>
     <title>Vsevolod Jaroslavič</title>
     <p>The youngest of <link target="iaroslav1">Jaroslav</link> ’s sons, and some say the favorite, <link target="vsevolod2">Vsevolod</link> was
         the last of the Jaroslaviči to marry. His first marriage was to a “cěsarica
         gr´kyna,”<fn>
             <fn_p><bookTitle>PVL</bookTitle>, s.a. 1053.</fn_p>
-        </fn><link target="monomakhina">a Greek princess</link>, who has no name in the PVL. Because
+        </fn> <link target="monomakhina">a Greek princess</link>, who has no name in the PVL. Because
         of the typical lack of a name, historians have felt at some liberty to
         assign her one, as well as a familial line. The most common ascription
         is that she was the daughter of Constantine IX Monomachus, the
@@ -48,10 +44,8 @@
         opinion, shared by others, is that the marriage was intended to seal the
         rift caused by the Rusian attack on Constantinople in 1043 and that
         it is because of this attack that the marriage is dated as it is. However,the first notation anywhere of the marriage is the record in the PVL
-        under the year 1053 of the birth to <link target="vsevolod2"
-            >Vsevolod</link> and <link target="monomakhina">a Greek princess</link> of a
-        son, <link
-            target="vladimir3">Volodimer</link>.<fn>
+        under the year 1053 of the birth to <link target="vsevolod2">Vsevolod</link> and <link target="monomakhina">a Greek princess</link> of a
+        son, <link target="vladimir3">Volodimer</link>.<fn>
                 <fn_p><bookTitle>PVL</bookTitle>, s.a. 1053.</fn_p>
             </fn> Because of this late date, some scholars have chosen
         a later date, such as 1050, for the marriage.<fn>
@@ -85,14 +79,12 @@
                 marriage. Obolensky, <bookTitle>The Byzantine Commonwealth: Eastern Europe
                     500–1453,</bookTitle> 227.</fn_p>
         </fn> it is only logical
-        to believe that a new accord between <link target="iaroslav1"
-            >Jaroslav</link> the Byzantines and Rusians
+        to believe that a new accord between <link target="iaroslav1">Jaroslav</link> the Byzantines and Rusians
         might be required. Such an accord would have been reached between
         Jaroslav and Constantine IX, and as has been shown would likely have
         been sealed with a dynastic marriage. As <link target="vsevolod2">Vsevolod</link> was then at a ripe
         age for marriage (twenty in 1050), and was the last unmarried son of
-        <link target="iaroslav1"
-            >Jaroslav</link>, he would have been a likely candidate.<fn>
+        <link target="iaroslav1">Jaroslav</link>, he would have been a likely candidate.<fn>
                 <fn_p>Vsevolod’s age is probably one of the reasons that some date the marriage to 1046,
                     the year in which Vsevolod turned 16, generally considered to be one of the earliest
                     ages for men to marry.</fn_p>
@@ -117,12 +109,10 @@
                 Jaroslavič could have had a connection during his life with the Monomachus family as
                 he was only two years old at Constantine IX’s death.</fn_p>
         </fn></p>
-    <p>V. N. Tatiščev records that <link target="vsevolod2">Vsevolod</link>’s <link
-        target="monomakhina">Greek princess</link> died in 1067<fn>
+    <p>V. N. Tatiščev records that <link target="vsevolod2">Vsevolod</link>’s <link target="monomakhina">Greek princess</link> died in 1067<fn>
             <fn_p>Tatiščev, <bookTitle>Istorija Rossiiskaja</bookTitle>, vol. 2, 85.</fn_p>
         </fn>
-        and that he married a <link
-            target="unknown-wife-vsevolod2">Polovtsian woman</link> this same year. This information,
+        and that he married a <link target="unknown-wife-vsevolod2">Polovtsian woman</link> this same year. This information,
         however, is not contained in any other source, and thus must
         be used and examined carefully. There were Rusian-steppe marriages
         beginning in this period as a means of helping to ensure the agreements
@@ -157,8 +147,7 @@
                 Introduction. (Cambridge, Mass.: Harvard University Press, 1990), 126.</fn_p>
         </fn> With the
         notation that the evidence for the Polovcian identity of, and existence
-        of, a <link
-            target="unknown-wife-vsevolod2">second wife</link> comes only from Tatiščev, I have included both marriages
+        of, a <link target="unknown-wife-vsevolod2">second wife</link> comes only from Tatiščev, I have included both marriages
         in the relevant tables of part 2.<fn>
             <fn_p>In searching for corroboration, the death of Janka Vsevolodovna records
                 her link to her father and her brother, Volodimer, but there is no notation
@@ -171,8 +160,7 @@
         </fn> However, such a decision must
         be considered provisional due to the lack of supporting information. It
         is unfortunate that the wife or wives of <link target="vsevolod2">Vsevolod</link> cannot be identified
-        with more certainty, as the line he spawned, specifically <link
-            target="vladimir3">Volodimer Monomax</link> and his children, rose to such prominence and became key
+        with more certainty, as the line he spawned, specifically <link target="vladimir3">Volodimer Monomax</link> and his children, rose to such prominence and became key
         sponsors for the chronicles that record early Rusian history.<fn>
             <fn_p>Omeljan Pritsak discusses the impact of both Monomax and his son
                 M´stislav on the chronicle tradition in <bookTitle>Old Rus´ Kyivan and Galician-

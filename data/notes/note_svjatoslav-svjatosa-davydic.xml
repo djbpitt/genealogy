@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?oxygen RNGSchema="notes.rnc" type="compact"?>
-<!--last modified by jjg. 1/17/2017 -->
-<?xml-model href="notes.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<note>
+<?xml version="1.0" encoding="UTF-8"?><!--last modified by jjg. 1/17/2017 --><?xml-model href="notes.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?xml-model href="notes.rnc" type="application/relax-ng-compact-syntax"?><note>
     <title>Svjatoslav “Svjatoša” Davydič</title>
     <p><link target="sviatosha">Svjatoslav</link>, called Svjatoša, Davydič is most famous for his assumption
         of monastic orders in 1106, an uncommon act for a Rusian ruler not on
@@ -29,14 +25,12 @@
         </fn> His identification
         rests on Baumgarten’s, and his explanation, while plausible, could
         also be explained by <link target="sviatosha">Svjatoša</link>’s desire to increase his own wealth, or a
-        distancing himself from <link target="sviatosha"
-            >his</link> own family in a bid for power, an event
+        distancing himself from <link target="sviatosha">his</link> own family in a bid for power, an event
         seen later as well.<fn>
             <fn_p>Rostislav Iurevič flees his father to Izjaslav Mstislavič in 1148 in an attempt to
                 receive land and recognition that he did not receive at home in Volodymyr–Suzdal′.
                 <bookTitle>Hypatian Chronicle</bookTitle>, s.a. 1148.</fn_p>
         </fn> For these reasons, I cannot accept the identification
-        of a wife of <link
-            target="sviatosha">Svjatoša</link> as a Svjatopolkovna, even if one stipulates that
+        of a wife of <link target="sviatosha">Svjatoša</link> as a Svjatopolkovna, even if one stipulates that
         there was a wife at all.</p>
 </note>

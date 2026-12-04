@@ -1,23 +1,15 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?oxygen RNGSchema="notes.rnc" type="compact"?>
-<!--last modified by jjg. 1/17/2017 -->
-<?xml-model href="notes.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<note>
+<?xml version="1.0" encoding="UTF-8"?><!--last modified by jjg. 1/17/2017 --><?xml-model href="notes.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?xml-model href="notes.rnc" type="application/relax-ng-compact-syntax"?><note>
     <title>Glěb Vseslavič</title>
-    <p>The marriage of <link target="gleb4">Glěb Vseslavič</link> and a <link
-        target="unknown-daughter-iaropolk2">a daughter of Jaropolk Izjaslavič</link>
+    <p>The marriage of <link target="gleb4">Glěb Vseslavič</link> and a <link target="unknown-daughter-iaropolk2">a daughter of Jaropolk Izjaslavič</link>
         exemplifies the lacunae that exist in studying Rusian history. The
         marriage is recorded only upon the death of <link target="unknown-daughter-iaropolk2">the Jaropolkovna</link> in 1158,
         approximately forty years after her <link target="gleb4">husband</link>’s death.<fn>
             <fn_p><bookTitle>Hypatian Chronicle</bookTitle>, s.a. 1158.</fn_p>
         </fn> The Hypatian
-        Chronicle provides a glowing recollection of <link
-            target="unknown-daughter-iaropolk2">she</link>, including the donations
-        that she and her husband made to various monasteries and <link
-            target="unknown-daughter-iaropolk2">her</link> 
+        Chronicle provides a glowing recollection of <link target="unknown-daughter-iaropolk2">she</link>, including the donations
+        that she and her husband made to various monasteries and <link target="unknown-daughter-iaropolk2">her</link> 
         burial in the Caves Monastery in Kyiv. It also notes that after <link target="gleb4">Glěb</link>’s 
-        death <link
-            target="unknown-daughter-iaropolk2">she</link> donated additional money, as well as leaving money in <link target="unknown-daughter-iaropolk2">her</link> will, all incredibly rare details about women in Rus´, even royal women.
+        death <link target="unknown-daughter-iaropolk2">she</link> donated additional money, as well as leaving money in <link target="unknown-daughter-iaropolk2">her</link> will, all incredibly rare details about women in Rus´, even royal women.
         The rarest and most interesting detail only increases our curiousity
         about the marriage, that upon <link target="gleb4">Glěb's</link> death, the Jaropolkovna took over
             as ruler of Minsk and ruled for forty years until <link target="unknown-daughter-iaropolk2">her</link> own death.<fn>
@@ -47,8 +39,7 @@
         died in 1086,<fn>
             <fn_p><bookTitle>PVL</bookTitle> s.a. 1086.</fn_p>
         </fn> potentially before arranging her marriage, which would
-        have left the arrangement in the hands of her uncle <link target="sviatopolk2">Svjatopolk</link>. <link target="gleb4"
-            >Glěb</link>
+        have left the arrangement in the hands of her uncle <link target="sviatopolk2">Svjatopolk</link>. <link target="gleb4">Glěb</link>
         enters the chronicle record only a couple of times: his rule in Minsk
         is noted in 1116 in relation to raiding of the Smolensk lands, and his
         death is recorded in 1119, following his defeat and capture by <link target="vladimir3">Volodimer Monomax</link>.<fn>
@@ -61,21 +52,14 @@
         uncle <link target="sviatopolk2">Svjatopolk</link>, Volodymyr, which had been ruled by her <link target="iaropolk2">father</link>, and
         Polack are all territories that border one another, which is often enough
         cause to build relationships. This might especially be true to overcome
-        any legacy of bitterness between the heirs of <link
-            target="iziaslav2">Izjaslav Jaroslavič</link>, and Vseslavič Brjačeslavič, <link
-                target="iziaslav2">Izjaslav</link>’s usurper.<fn>
+        any legacy of bitterness between the heirs of <link target="iziaslav2">Izjaslav Jaroslavič</link>, and Vseslavič Brjačeslavič, <link target="iziaslav2">Izjaslav</link>’s usurper.<fn>
                     <fn_p><bookTitle>PVL</bookTitle> s.a. 1068.</fn_p>
         </fn> Second, both the Vseslaviči
         and the Izjaslaviči were opposed to the Vsevolodiči, the patriarch of
-        which family ruled in Kyiv until 1093, as indicated by <link
-            target="iaropolk2">Jaropolk</link>’s many fights with <link target="vsevolod2"
-                >Vsevolod</link> and his son <link target="vladimir3">Volodimer</link>, and <link
-                    target="gleb4">Glěb Vseslavič</link>’s later conflicts with <link target="vladimir3"
-                        >Volodimer</link>. These two reasons may be enough to explain
+        which family ruled in Kyiv until 1093, as indicated by <link target="iaropolk2">Jaropolk</link>’s many fights with <link target="vsevolod2">Vsevolod</link> and his son <link target="vladimir3">Volodimer</link>, and <link target="gleb4">Glěb Vseslavič</link>’s later conflicts with <link target="vladimir3">Volodimer</link>. These two reasons may be enough to explain
         the marriage, but it should be acknowledged that there are many lacunae
         in our sources, and though we might want to know the history of
-        this marriage and especially <link
-            target="unknown-daughter-iaropolk2">the remarkable Jaropolkovna</link>, there is very
+        this marriage and especially <link target="unknown-daughter-iaropolk2">the remarkable Jaropolkovna</link>, there is very
         little information to go on.</p>
     <p>The last item to note about this marriage is that it is the first
         intra-Volodimeroviči dynastic marriage. The line of <link target="iziaslav1">Izjaslav Volodimerič</link>

@@ -1,6 +1,5 @@
 start = note
-note = element note { id?, title, p+ }
-id = attribute xml:id { xsd:ID }
+note = element note { title, p+ }
 title = element title { (text | link)* }
 p = element p { (text | bookTitle | articleTitle | fn | link)* }
 bookTitle = element bookTitle { text }

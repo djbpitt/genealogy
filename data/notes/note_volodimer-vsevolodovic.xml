@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?oxygen RNGSchema="notes.rnc" type="compact"?>
-<!-- Last updated by jjg 2/1/17 -->
-<?xml-model href="notes.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<note>
+<?xml version="1.0" encoding="UTF-8"?><!-- Last updated by jjg 2/1/17 --><?xml-model href="notes.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?xml-model href="notes.rnc" type="application/relax-ng-compact-syntax"?><note>
     <title>Volodimer Vsevolodovič</title>
     <p>Volodimer Vsevolodovič, son of <link target="vsevolod4">Vsevolod M′stislavič</link>, provides another example of siblings
         marrying siblings. The next entry details the marriage of his sister <link target="vierchoslava">Verxoslava</link> to <link target="boleslaw4">Bolesław
@@ -14,7 +10,7 @@
                 becomes king. Incidentally Magnus was the cousin and murderer of Knud
                 Lavard (ibid., 134–35), husband of Ingeborg M´stislavna. See above for
                 Ingeborg M´stislavna.</fn_p>
-        </fn>but after Magnus’s death in 1134<fn>
+        </fn> but after Magnus’s death in 1134<fn>
             <fn_p>Magnus was killed by Eric Emune, brother of Knud Lavard, and husband
                 of Malfrid discussed above. Ibid., 139.</fn_p>
         </fn> she remarried. In 1135,
@@ -43,7 +39,7 @@
                 för Finland 61 (1976): 273–88; and E. A. Rydzevskaja, <articleTitle>“Drevnjaja
                     Rus´ i Skandinavija v IX–XIV vv.: Materialy i issledovanija,”</articleTitle> Drevneišie
                 gosudarstva na territorii SSSR 1978 (1978): 8–236.</fn_p>
-        </fn>—
+        </fn> —
         that the proper identification for Richeza’s Rusian husband is
         Volodar´ Glěbovič, ruler of Minsk. The argument, as put forward by
         Ščaveleva for the identification of Valadar (the name from the Scandinavian

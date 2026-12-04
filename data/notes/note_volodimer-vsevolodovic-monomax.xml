@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?oxygen RNGSchema="notes.rnc" type="compact"?>
-<!--last modified by jjg. 1/17/2017 -->
-<?xml-model href="notes.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<note>
+<?xml version="1.0" encoding="UTF-8"?><!--last modified by jjg. 1/17/2017 --><?xml-model href="notes.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?xml-model href="notes.rnc" type="application/relax-ng-compact-syntax"?><note>
     <title>Volodimer Vsevolodovič Monomax</title>
     <p> <link target="vladimir3">Volodimer Monomax</link> is one of the most well known rulers of Rus´,
         and there is good reason for this. Apart from his relatively peaceful
@@ -25,8 +21,7 @@
                 death), 138.</fn_p>
         </fn> This has resulted in confusion in
         some secondary sources, including Baumgarten’s article, which lists
-        wives for Volodimer as <link target="gyda">Gyða</link>, an <link
-            target="unknown-wife-vladimir3">unknown</link>, and a daughter of
+        wives for Volodimer as <link target="gyda">Gyða</link>, an <link target="unknown-wife-vladimir3">unknown</link>, and a daughter of
         Aepa of the Polovcians.<fn>
             <fn_p>Baumgarten, <articleTitle>"Généalogies,"</articleTitle> 22–23, table V.</fn_p>
         </fn> The identity of the third wife results most
@@ -35,14 +30,12 @@
         daughter of Aepa for Jurij [his son]”),<fn>
             <fn_p><bookTitle>PVL</bookTitle>, s.a. 1107.</fn_p>
         </fn> clearly indicating that it was
-        <link target="iurii">Jurij</link> who was to marry <link
-            target="daughter2-of-khan-aepa">the daughter of Khan Aepa</link>. Instead, Baumgarten has both V<link target="vladimir3">Volodimer</link> and <link target="iurii">Jurij</link>
+        <link target="iurii">Jurij</link> who was to marry <link target="daughter2-of-khan-aepa">the daughter of Khan Aepa</link>. Instead, Baumgarten has both V<link target="vladimir3">Volodimer</link> and <link target="iurii">Jurij</link>
         marrying daughters of Aepa, <link target="vladimir3">Volodimer</link> before 1107 and
         <link target="iurii">Jurij</link> in 1108,<fn>
             <fn_p>Baumgarten, <articleTitle>"Généalogies,"</articleTitle> 22–23, table V.</fn_p>
         </fn> despite the fact that it seems highly
-        unlikely that <link target="vladimir3"
-            >father</link> and <link target="iurii">son</link> would both marry daughters of the same
+        unlikely that <link target="vladimir3">father</link> and <link target="iurii">son</link> would both marry daughters of the same
         ruler to secure a relationship.<fn>
             <fn_p>My interpretation is corroborated by the translation of the <bookTitle>PVL</bookTitle> by
                 Horace G. Lunt, which is being prepared for publication by the Harvard
@@ -105,8 +98,7 @@
         translation of Saxo Grammaticus and A. V. Nazarenko in his 2001
         book come to the conclusion that the purpose of the marriage was a
         political alliance between Denmark and Rus´, with the aim of consolidating
-        <link target="vsevolod2">Vsevolod</link> and <link target="sviatoslav3"
-            >Svjatoslav</link>’s position with the German Empire
+        <link target="vsevolod2">Vsevolod</link> and <link target="sviatoslav3">Svjatoslav</link>’s position with the German Empire
         and further buttressing the Rusian position against the Poles.<fn>
             <fn_p>Saxo Grammaticus, <bookTitle>Danorum Regum heroumque historia</bookTitle>, 228–29; Nazarenko,<bookTitle>
                 Drevnjaja Rus´ na meždunarodnyx putjax</bookTitle>, 522–24</fn_p>
@@ -114,8 +106,7 @@
         possible because of the close ties between <link target="henry4">Henry
             IV</link> and Sven Estridsson,
         as well as the continuing conflict between the Piasts and the Danes at this time. Christiansen even goes so far as to advance the idea that
-        perhaps <link
-            target="gyda">Gyða</link> went to Rus´ with Burchard’s embassy in 1075,<fn>
+        perhaps <link target="gyda">Gyða</link> went to Rus´ with Burchard’s embassy in 1075,<fn>
                 <fn_p>Saxo Grammaticus, <bookTitle>Danorum Regum heroumque historia</bookTitle>, 229. Her participation
                     or presence in the embassy is not mentioned in the account of it
                     provided by Lambert of Hersefeld, or elsewhere. <bookTitle>Lamberti Hersfeldensis
@@ -142,8 +133,7 @@
         Scandinavian interkingdom relations of the time.</p>
     <p><link target="gyda">Gyða</link>’s influence in Rus´ can be seen in two particulars that lived
         on past her time. The first relates to her firstborn son, who in Rus´ was
-        called <link
-            target="mstislav5">M′stislav</link>, but in Scandinavian sources he is known as Harold or
+        called <link target="mstislav5">M′stislav</link>, but in Scandinavian sources he is known as Harold or
         Harald.<fn>
             <fn_p>Sturluson. <bookTitle>Heimskringla</bookTitle>, 702. There is also extensive
                 discussion in Nazarenko of a central European source referring to M′stislav as
@@ -158,8 +148,7 @@
         parentage, it seems unlikely, as the Normans were firmly in control
         of England by the time of <link target="mstislav5">M′stislav</link>’s birth. Nevertheless, it is a clear
         reference to <link target="gyda">Gyða’s</link> natal family preserved in her marital family. The
-        name Harold may also have given <link
-            target="mstislav5">M′stislav</link> more familiarity to the
+        name Harold may also have given <link target="mstislav5">M′stislav</link> more familiarity to the
         Scandinavians with whom he became related during his reign, as he
         married several daughters into Scandinavian royal houses.<fn>
             <fn_p>These marriages are discussed more in the sections on the dynastic marriages of
@@ -180,8 +169,7 @@
     <p>The influence of foreign princesses in Rus′ is generally difficult to discern because of the
         lack of contemporaneous Rusian sources that mention them. This has left modern historians
         with the impression of foreign brides were swallowed up by Rus′ never to be heard from
-        again, though the opposite is clearly true of Rusian brides going west. Fortunately, <link
-            target="gyda">Gyða</link> represents a particularly striking deviation from this
+        again, though the opposite is clearly true of Rusian brides going west. Fortunately, <link target="gyda">Gyða</link> represents a particularly striking deviation from this
         example—her influence on Rus′ and on <link target="vladimir3">her husband</link> left
         documentable traces.</p>
 </note>

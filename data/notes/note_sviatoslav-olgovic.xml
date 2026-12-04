@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?oxygen RNGSchema="notes.rnc" type="compact"?>
-<!--last modified by jjg. 1/17/2017 -->
-<?xml-model href="notes.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<note>
+<?xml version="1.0" encoding="UTF-8"?><!--last modified by jjg. 1/17/2017 --><?xml-model href="notes.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?xml-model href="notes.rnc" type="application/relax-ng-compact-syntax"?><note>
     <title>Svjatoslav Ol′govič</title>
     <p><link target="sviatoslav5">Svjatoslav Ol′govič</link> was one of the handful of Volodimeroviči whose
         marriages were made with the steppe peoples and were reported in
@@ -21,9 +17,7 @@
                 Aepa and one as Kaepa, though it seems more than likely that this is a later
                 misprint that has been interpolated into the text. <bookTitle>Voskresenskij
                     Chronicle</bookTitle>, s.a. 1107.</fn_p>
-        </fn> As part of this peace agreement, <link target="vladimir3">Volodimer</link> and <link
-            target="oleg2">Oleg</link> committed their sons in marriage, and <link target="oleg2"
-                >Oleg</link>’s son married <link target="unknown-wife-sviatoslav5">the daughter of Aepa,
+        </fn> As part of this peace agreement, <link target="vladimir3">Volodimer</link> and <link target="oleg2">Oleg</link> committed their sons in marriage, and <link target="oleg2">Oleg</link>’s son married <link target="unknown-wife-sviatoslav5">the daughter of Aepa,
                     son of Girgen</link>.<fn>
                         <fn_p><bookTitle>PVL</bookTitle>, s.a. 1107.</fn_p>
                     </fn> The identity of this son is not mentioned in the text, and it is only through later historians’ work
@@ -32,8 +26,7 @@
             <fn_p>Baumgarten, <articleTitle>"Généalogies,"</articleTitle> 18–19, table IV.</fn_p>
         </fn> This
         identification cannot be confirmed, as much information is missing
-        for all of <link
-            target="oleg2">Oleg</link>’s children and their spouses, but the identification of
+        for all of <link target="oleg2">Oleg</link>’s children and their spouses, but the identification of
         this son as <link target="sviatoslav5">Svjatoslav</link> has gained widespread acceptance, including by
         Martin Dimnik.<fn>
             <fn_p>Dimnik, <bookTitle>The Dynasty of Chernigov, 1054–1146</bookTitle>, 240.</fn_p>
@@ -58,8 +51,7 @@
         </fn></p>
     <p>It should also be noted that <link target="sviatoslav5">Svjatoslav</link> married a second time in
         1136, this time as ruler of Novgorod. The marriage, though not the
-        name of the <link
-            target="unknown-wife2-sviatoslav5">bride</link>, is mentioned in multiple chronicles.<fn>
+        name of the <link target="unknown-wife2-sviatoslav5">bride</link>, is mentioned in multiple chronicles.<fn>
                 <fn_p><bookTitle>NPL</bookTitle>, s.a. 1136; <bookTitle>NChL</bookTitle>, s.a. 1136;
                     <bookTitle>Voskresenskij Chronicle</bookTitle>, s.a. 1136; <bookTitle>Tver
                         Chronicle</bookTitle>, s.a. 1136.</fn_p>
@@ -85,7 +77,7 @@
         extended into the political world.<fn>
             <fn_p>In <bookTitle>Reimagining Europe</bookTitle>, I discuss Peter Brown’s idea of “micro-Christendoms”
                 at some length. That discussion highlights some of the internal
-                divides in Christian Europe. Raffensperger, <bookTitle>Reimagining Europe</bookTitle>, ch. 5.></fn_p>
+                divides in Christian Europe. Raffensperger, <bookTitle>Reimagining Europe</bookTitle>, ch. 5.&gt;</fn_p>
         </fn> It was not unheard of for rulers
         to use their own, loyal, clergy to officiate because of those occasional
         conflicts. In this case, the Novgorodian ecclesiastical hierarchy would
@@ -94,8 +86,7 @@
         <link target="mstislav1">M′stislav Volodimerič</link> before, and others after this time. The refusal
         of Nifont to adjudicate or allow his priests to attend may indicate
         that the marriage was unlawful in some way, perhaps even suggesting
-        that <link
-            target="sviatoslav5">Svjatoslav</link>’s <link target="unknown-wife-sviatoslav5">first
+        that <link target="sviatoslav5">Svjatoslav</link>’s <link target="unknown-wife-sviatoslav5">first
                 wife</link> was still alive. Despite our ignorance of the
         identity of the bride, the marriage was made, and it seems that it did
         not ingratiate Svjatoslav with the Novgorodians, as they evicted him
@@ -107,7 +98,6 @@
                 1138; <bookTitle>Nikon Chronicle</bookTitle>, s.a. 1138. </fn_p>
         </fn> Though, of course, this may have simply been
         the typical Novgorodian response to the changing political situation in
-        Rus´ as a whole. In sum, it can be safely stated that <link target="sviatoslav5"
-            >Svjatoslav</link> married
+        Rus´ as a whole. In sum, it can be safely stated that <link target="sviatoslav5">Svjatoslav</link> married
         a second time, though with whom is not known.</p>
 </note>

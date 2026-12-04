@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?oxygen RNGSchema="notes.rnc" type="compact"?>
-<!-- last modified 01-01-2020 by CAR-->
-<?xml-model href="notes.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<note>
+<?xml version="1.0" encoding="UTF-8"?><!-- last modified 01-01-2020 by CAR--><?xml-model href="notes.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><?xml-model href="notes.rnc" type="application/relax-ng-compact-syntax"?><note>
 
     <title>Oleg Svjatoslavič</title>
 
@@ -12,11 +8,10 @@
         </fn> Abbot Daniil, on his trip to the Holy Land early in the twelfth century, noted that
             <link target="oleg2">Oleg</link> had lived on the island of Rhodes for two years. <fn>
             <fn_p/>
-        </fn><link target="oleg2">Oleg</link> appears in the PVL again four years later, when he
+        </fn> <link target="oleg2">Oleg</link> appears in the PVL again four years later, when he
         makes his successful return to Tmutorokan in 1083 and does away with his enemies.<fn>
             <fn_p><bookTitle>PVL</bookTitle>, s.a. 1083.</fn_p>
-        </fn>After his return from exile, most likely, he had a child named <link target="vsevolod2"
-            >Vsevolod</link>, indication that there was a woman involved in his life, but who she
+        </fn> After his return from exile, most likely, he had a child named <link target="vsevolod2">Vsevolod</link>, indication that there was a woman involved in his life, but who she
         was exactly is unknown.</p>
     <p>There are theories that postulate a wife for <link target="oleg2">Oleg</link>, particularly a
         Byzantine one named Theophano Mouzalonissa, based upon a few
