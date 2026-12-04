@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?oxygen RNGSchema="notes.rnc" type="compact"?> 
-<!-- last modified 2016-14-12 by jjg-->
+<!-- last modified 2026-12-03 by djb
+     Add @xml:id
+-->
 <?xml-model href="notes.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?> 
-<note>
+<note xml:id="agafia">
     <title>Agafia Jaroslavna</title>
     <p>For years scholars have debated the identity of <link target="agafia">Agatha</link>, wife of
             <link target="edward">Prince Edward the Exile of England</link>, who was son of Edmund
