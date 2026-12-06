@@ -6,5 +6,7 @@ bookTitle = element bookTitle { text }
 articleTitle = element articleTitle { text }
 fn = element fn { fn_p+ }
 fn_p = element fn_p { (text | bookTitle | articleTitle | link)* }
+# Assume link targets are always persons; the XSLT would need 
+# to be changed if links could also be places or other items
 link = element link { target, text }
 target = attribute target { text }

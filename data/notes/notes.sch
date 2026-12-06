@@ -14,14 +14,16 @@
 A footnote (&lt;fn&gt;) must either be at the end of its parent or be immediately followed by a text node starting with a space, newline, or allowed punctuation character.
   </assert>
 </rule>
-    </pattern>
 
-    <pattern>
         <rule context="link" xml:space="preserve">
             <let name="pointer" value="@target"/>
             <assert test="$genealogyXML//person[@xml:id eq $pointer]">
                 @target must point to a valid person in the genealogy project.
             </assert>
+        </rule>
+        <rule context="articleTitle">
+            <report test="starts-with(., '&quot;') or ends-with(., '&quot;')">An
+                &lt;articleTitle&gt; should not begin or end with quotation marks.</report>
         </rule>
     </pattern>
 </schema>
