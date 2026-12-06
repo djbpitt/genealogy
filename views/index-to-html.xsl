@@ -10,17 +10,33 @@
   <!-- ================================================================= -->
   <!--<xsl:import href="functions.xsl"/>-->
   <!-- ================================================================= -->
-  <!-- Variables                                                         -->
+  <!-- Templates                                                         -->
   <!-- ================================================================= -->
-  <xsl:template match="index">
-    <!-- ================================================================ -->
-    <!-- Root element                                                     -->
-    <!-- ================================================================ -->
-    <section>
-      <section>
-        <h2>Introduction</h2>
-        <p>Placeholder</p>
-      </section>
+  <xsl:template match="m:results">
+    <section id="splash">
+      <xsl:apply-templates/>
     </section>
+  </xsl:template>
+  <xsl:template match="m:title">
+    <h2>
+      <xsl:apply-templates/>
+    </h2>
+  </xsl:template>
+  <xsl:template match="m:items">
+    <ul>
+      <xsl:apply-templates/>
+    </ul>
+  </xsl:template>
+  <xsl:template match="m:item">
+    <li>
+      <xsl:apply-templates/>
+    </li>
+  </xsl:template>
+  <xsl:template match="m:item[@link]">
+    <li>
+      <a href="{@link}">
+        <xsl:apply-templates/>
+      </a>
+    </li>
   </xsl:template>
 </xsl:stylesheet>
