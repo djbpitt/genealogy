@@ -28,7 +28,7 @@
                 <!-- Copy @id from root of view for focused css           -->
                 <!-- ==================================================== -->
                 <main id="{/*/@id}">
-                    <xsl:copy-of select="descendant::section[not(ancestor::section)]/node()"/>
+                    <xsl:copy-of select="/section/node()"/>
                 </main>
                 <footer>
                     <hr/>
