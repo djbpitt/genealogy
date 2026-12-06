@@ -64,6 +64,7 @@
       </section>
       <xsl:apply-templates select="reigns" mode="reign"/>
       <xsl:apply-templates select="lineage" mode="lineage"/>
+      <xsl:apply-templates select="more" mode="supplementary"/>
     </section>
   </xsl:template>
   <xsl:template match="name">
@@ -159,7 +160,6 @@
       <xsl:apply-templates select="spouse/person, marriageDate" mode="lineage"/>
       <xsl:apply-templates select="children" mode="lineage"/>
     </li>
-
   </xsl:template>
   <xsl:template match="person" mode="lineage">
     <xsl:apply-templates select="name"/>
@@ -175,6 +175,26 @@
   <xsl:template match="child" mode="lineage">
     <li>
       <xsl:apply-templates/>
+    </li>
+  </xsl:template>
+  <!-- ================================================================== -->
+  <!-- Templates: Supplementary mode (note, chart)                        -->
+  <!-- ================================================================== -->
+  <xsl:template match="more" mode="supplementary">
+    <section id="supplementary">
+      <ul>
+        <xsl:apply-templates mode="supplementary"/>
+      </ul>
+    </section>
+  </xsl:template>
+  <xsl:template match="more/*" mode="supplementary">
+    <li>
+      <a href="{concat('note?target=',@link)}">
+        <xsl:choose>
+          <xsl:when test="self::note">Narrative biography</xsl:when>
+          <xsl:otherwise>Family tree</xsl:otherwise>
+        </xsl:choose>
+      </a>
     </li>
   </xsl:template>
 </xsl:stylesheet>

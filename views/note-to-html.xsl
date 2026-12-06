@@ -1,36 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+    xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.obdurodon.org/model"
     xmlns:xs="http://www.w3.org/2001/XMLSchema" exclude-result-prefixes="#all" version="3.0">
-    <xsl:template match="/">
-        <html>
-            <head>
-                <title>
-                    <xsl:value-of select="title"/>
-                </title>
-                <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
-                <link href="../css/ocs.css" rel="stylesheet" type="text/css"/>
-            </head>
-            <body>
-                <xsl:apply-templates/>
+    <xsl:mode on-no-match="shallow-copy"/>
+    <xsl:template match="m:results">
+        <section id="{@id}">
+            <xsl:apply-templates select="note/*"/>
+            <xsl:if test="//fn">
                 <hr/>
-                <h2>Notes</h2>
-                <xsl:apply-templates select="//fn" mode="fn"/>
-                <hr/>
-                <p>
-                    <a href="http://localhost:8080/exist/genealogy/genealogy-form.xql">Return to
-                        search page</a> | <a
-                        href="http://localhost:8080/exist/genealogy/sources.xql">Sources</a> | <a
-                        href="http://localhost:8080/exist/genealogy/data/about.html">About this
-                        site</a>
-                </p>
-
-            </body>
-        </html>
+                <section id="fn">
+                    <xsl:apply-templates select="//fn" mode="fn"/>
+                </section>
+            </xsl:if>
+        </section>
     </xsl:template>
     <xsl:template match="title">
-        <h1>
+        <h2>
             <xsl:apply-templates/>
-        </h1>
+        </h2>
     </xsl:template>
     <xsl:template match="p">
         <p>
@@ -75,7 +62,7 @@
         </p>
     </xsl:template>
     <xsl:template match="link">
-        <a href="http://localhost:8080/exist/genealogy/genealogy.xql?target={@target}">
+        <a href="person?target={@target}">
             <xsl:apply-templates/>
         </a>
     </xsl:template>
