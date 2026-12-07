@@ -10,9 +10,12 @@
   exclude-result-prefixes="#all" version="3.0">
   <!-- ================================================================== -->
   <!-- Housekeeping                                                       -->
+  <!--                                                                    -->
+  <!-- lib.xsl contains a template for <name>                             -->
   <!-- ================================================================== -->
   <xsl:strip-space elements="*"/>
   <xsl:preserve-space elements="name"/>
+  <xsl:import href="lib.xsl"/>
   <!-- ================================================================== -->
   <!-- Functions                                                          -->
   <!-- ================================================================== -->
@@ -66,15 +69,6 @@
       <xsl:apply-templates select="lineage" mode="lineage"/>
       <xsl:apply-templates select="more" mode="supplementary"/>
     </section>
-  </xsl:template>
-  <xsl:template match="name">
-    <a href="{concat('person?target=',../@xml:id)}">
-      <xsl:apply-templates/>
-      <xsl:if test="not(../@origin = ('Rus''', 'unknown'))">
-        <!-- Render "of [place] only if known and non-Rusian -->
-        <xsl:value-of select="concat(' of ', ../@origin)"/>
-      </xsl:if>
-    </a>
   </xsl:template>
   <xsl:template match="epithet">
     <q>
