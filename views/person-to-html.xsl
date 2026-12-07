@@ -32,7 +32,7 @@
   <!-- ================================================================== -->
   <xsl:template match="person" mode="self">
     <h2>
-      <xsl:apply-templates select="name"/>
+      <xsl:apply-templates select="name, dates"/>
     </h2>
   </xsl:template>
   <!-- ================================================================== -->
@@ -78,7 +78,7 @@
   <xsl:template match="parents/*" mode="lineage">
     <li>
       <xsl:value-of select="concat(g:title-case(name()), ': ')"/>
-      <xsl:apply-templates/>
+      <xsl:apply-templates mode="lineage"/>
     </li>
   </xsl:template>
   <xsl:template match="marriage" mode="lineage">
@@ -88,7 +88,10 @@
     </li>
   </xsl:template>
   <xsl:template match="person" mode="lineage">
-    <xsl:apply-templates select="name"/>
+    <a href="{concat('person?target=',@xml:id)}">
+      <xsl:apply-templates select="name"/>
+    </a>
+    <xsl:apply-templates select="dates"/>
   </xsl:template>
   <xsl:template match="marriageDate" mode="lineage">
     <xsl:value-of select="concat(' (m. ', g:process-circa(date), ')')"/>
@@ -100,7 +103,7 @@
   </xsl:template>
   <xsl:template match="child" mode="lineage">
     <li>
-      <xsl:apply-templates/>
+      <xsl:apply-templates mode="lineage"/>
     </li>
   </xsl:template>
   <!-- ================================================================== -->
