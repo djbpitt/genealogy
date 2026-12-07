@@ -21,7 +21,7 @@
             </head>
             <body>
                 <header>
-                    <h1><a class="logo" href="index"><span>&lt;men&gt;</span></a> Rusian
+                    <h1><a class="logo" href="index"><span>&lt;rg&gt;</span></a> Rusian
                         genealogical database</h1>
                 </header>
                 <!-- ==================================================== -->
