@@ -18,7 +18,6 @@
       ".git/**",
       ".github/**",
       "build/**",
-      "dev/**",
       ".vscode/**",
       "README.md",
       "*.code-workspace",
