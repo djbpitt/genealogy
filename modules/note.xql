@@ -12,7 +12,8 @@ declare variable $exist:controller as xs:string := request:get-parameter("exist:
 declare variable $path-to-data as xs:string := $exist:root || $exist:controller || '/data';
 declare variable $level as xs:string? := request:get-parameter('level', ());
 
-declare variable $document as document-node() := doc("/db/apps/genealogy/data/genealogy.xml");
+declare variable $modules := system:get-module-load-path();
+declare variable $document as document-node() := concat($modules, '/../data/genealogy.xml') => doc();
 declare variable $target as xs:string := request:get-parameter("target", "volodimer-svyatoslavic.xml");
 declare variable $current as element(note)? := doc(concat($path-to-data, '/notes/', $target))/note;
 
