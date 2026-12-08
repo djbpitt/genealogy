@@ -49,7 +49,7 @@
     <!-- ================================================================== -->
     <xsl:template match="name">
         <xsl:apply-templates/>
-        <xsl:if test="not(../@origin = ('Rus''', 'unknown'))">
+        <xsl:if test="not(../@origin = ('Rus′', 'unknown'))">
             <!-- Render "of [place] only if known and non-Rusian -->
             <xsl:value-of select="concat(' of ', ../@origin)"/>
         </xsl:if>

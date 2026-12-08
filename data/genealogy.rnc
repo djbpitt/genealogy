@@ -11,7 +11,7 @@ person = element person { person.attributes, name, parents?, dates, ruled*, note
 person.attributes = id, origin
 origin =
     attribute origin {
-        "Rus'"
+        "Rus′"
         | "Sweden"
         | "Abkhaz"
         | "Croatia"

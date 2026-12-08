@@ -4,7 +4,7 @@
 <?xml-model href="genealogy.rnc" type="application/relax-ng-compact-syntax"?>
 <root>
   <persons>
-    <person xml:id="vladimir1" origin="Rus'">
+    <person xml:id="vladimir1" origin="Rus′">
       <name>
         <firstName>Volodimer</firstName>
         <patronymic>Svjatoslavič</patronymic>
@@ -78,7 +78,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="rogneda" origin="Rus'">
+    <person xml:id="rogneda" origin="Rus′">
       <name>
         <firstName>Rogned′</firstName>
         <source pointer="pvl">PVL s.a. 980.</source>
@@ -183,7 +183,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="iaroslav1" origin="Rus'">
+    <person xml:id="iaroslav1" origin="Rus′">
       <name>
         <firstName>Iaroslav</firstName>
         <epithet>Mudryi</epithet>
@@ -289,7 +289,7 @@
       <note link="note_jaroslav-volodimeric-mudryi.xml"/>
       <chart link="chart_Iaroslavichi.jpg"/>
     </person>
-    <person xml:id="iziaslav1" origin="Rus'">
+    <person xml:id="iziaslav1" origin="Rus′">
       <name>
         <firstName>Iziaslav</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -331,7 +331,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="predslava" origin="Rus'">
+    <person xml:id="predslava" origin="Rus′">
       <name>
         <firstName>Predslava</firstName>
         <patronymic>Vladimirovna</patronymic>
@@ -361,7 +361,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="vsevolod1" origin="Rus'">
+    <person xml:id="vsevolod1" origin="Rus′">
       <name>
         <firstName>Vsevolod</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -402,7 +402,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="boris1" origin="Rus'">
+    <person xml:id="boris1" origin="Rus′">
       <name>
         <firstName>Boris</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -445,7 +445,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="gleb" origin="Rus'">
+    <person xml:id="gleb" origin="Rus′">
       <name>
         <firstName>Gleb</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -488,7 +488,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="vysheslav1" origin="Rus'">
+    <person xml:id="vysheslav1" origin="Rus′">
       <name>
         <firstName>Vysheslav</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -536,7 +536,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="sviatoslav2" origin="Rus'">
+    <person xml:id="sviatoslav2" origin="Rus′">
       <name>
         <firstName>Sviatoslav</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -579,7 +579,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="mstislav" origin="Rus'">
+    <person xml:id="mstislav" origin="Rus′">
       <name>
         <firstName>Mstislav</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -610,7 +610,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="mstislav1" origin="Rus'">
+    <person xml:id="mstislav1" origin="Rus′">
       <name>
         <firstName>Mstislav</firstName>
         <epithet>Khrabryi</epithet>
@@ -666,7 +666,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="stanislav1" origin="Rus'">
+    <person xml:id="stanislav1" origin="Rus′">
       <name>
         <firstName>Stanislav</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -695,7 +695,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="dobronega-maria" origin="Rus'">
+    <person xml:id="dobronega-maria" origin="Rus′">
       <name>
         <firstName>Dobronega-Maria</firstName>
         <patronymic>Vladimirovna</patronymic>
@@ -729,7 +729,7 @@
       </dates>
       <note link="note_dobronega-maria-volodimerovna.xml"/>
     </person>
-    <person xml:id="premislava" origin="Rus'">
+    <person xml:id="premislava" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <epithet>Premislava</epithet>
@@ -760,7 +760,7 @@
       </dates>
       <note link="note_premislava-vladimirovna.xml"/>
     </person>
-    <person xml:id="pozvizd" origin="Rus'">
+    <person xml:id="pozvizd" origin="Rus′">
       <name>
         <firstName>Pozvizd</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -789,7 +789,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="sudislav" origin="Rus'">
+    <person xml:id="sudislav" origin="Rus′">
       <name>
         <firstName>Sudislav</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -819,7 +819,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="sviatopolk1" origin="Rus'">
+    <person xml:id="sviatopolk1" origin="Rus′">
       <name>
         <firstName>Sviatopolk</firstName>
         <patronymic>Iaropolchich</patronymic>
@@ -903,7 +903,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="iaropolk1" origin="Rus'">
+    <person xml:id="iaropolk1" origin="Rus′">
       <name>
         <firstName>Iaropolk</firstName>
         <patronymic>Sviatoslavich</patronymic>
@@ -945,7 +945,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="oleg1" origin="Rus'">
+    <person xml:id="oleg1" origin="Rus′">
       <name>
         <firstName>Oleg</firstName>
         <patronymic>Sviatoslavich</patronymic>
@@ -975,7 +975,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="sviatoslav1" origin="Rus'">
+    <person xml:id="sviatoslav1" origin="Rus′">
       <name>
         <firstName>Sviatoslav</firstName>
         <patronymic>Igorich</patronymic>
@@ -1195,7 +1195,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="unknown-daughter-vladimir1" origin="Rus'">
+    <person xml:id="unknown-daughter-vladimir1" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Vladimirovna</patronymic>
@@ -1256,7 +1256,7 @@
       </ruled>
       <note link="note_nn-volodimerovna.xml"/>
     </person>
-    <person xml:id="briacheslav1" origin="Rus'">
+    <person xml:id="briacheslav1" origin="Rus′">
       <name>
         <firstName>Briacheslav</firstName>
         <patronymic>Iziaslavich</patronymic>
@@ -1311,7 +1311,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="vseslav1" origin="Rus'">
+    <person xml:id="vseslav1" origin="Rus′">
       <name>
         <firstName>Vseslav</firstName>
         <patronymic>Iziaslavich</patronymic>
@@ -1381,7 +1381,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="ilia1" origin="Rus'">
+    <person xml:id="ilia1" origin="Rus′">
       <name>
         <firstName>Ilia</firstName>
         <patronymic>Iaroslavich</patronymic>
@@ -1432,7 +1432,7 @@
       </ruled>
       <chart link="chart_Iaroslavichi.jpg"/>
     </person>
-    <person xml:id="igor1" origin="Rus'">
+    <person xml:id="igor1" origin="Rus′">
       <name>
         <firstName>Igor′</firstName>
       </name>
@@ -1463,7 +1463,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="olga1" origin="Rus'">
+    <person xml:id="olga1" origin="Rus′">
       <name>
         <firstName>Ol′ga</firstName>
       </name>
@@ -1533,7 +1533,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="eustafii" origin="Rus'">
+    <person xml:id="eustafii" origin="Rus′">
       <name>
         <firstName>Eustafii</firstName>
         <patronymic>Mstislavich</patronymic>
@@ -1562,7 +1562,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="malusha" origin="Rus'">
+    <person xml:id="malusha" origin="Rus′">
       <name>
         <firstName>Malusha</firstName>
         <patronymic>Malkovna</patronymic>
@@ -1716,7 +1716,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="vladimir2" origin="Rus'">
+    <person xml:id="vladimir2" origin="Rus′">
       <name>
         <firstName>Vladimir</firstName>
         <patronymic>Iaroslavich</patronymic>
@@ -1879,7 +1879,7 @@
       </ruled>
       <note link="note_dobronega-maria-volodimerovna.xml"/>
     </person>
-    <person xml:id="anastasia" origin="Rus'">
+    <person xml:id="anastasia" origin="Rus′">
       <name>
         <firstName>Anastasia</firstName>
         <patronymic>Iaroslavna</patronymic>
@@ -1910,7 +1910,7 @@
       <note link="note_anastasia-jaroslavna.xml"/>
       <chart link="chart_Iaroslavichi.jpg"/>
     </person>
-    <person xml:id="elisabeth" origin="Rus'">
+    <person xml:id="elisabeth" origin="Rus′">
       <name>
         <firstName>Elisabeth</firstName>
         <patronymic>Iaroslavna</patronymic>
@@ -1947,7 +1947,7 @@
       <note link="note_elisabeth-jaroslavna.xml"/>
       <chart link="chart_Iaroslavichi.jpg"/>
     </person>
-    <person xml:id="unknown-wife-briacheslav1" origin="Rus'">
+    <person xml:id="unknown-wife-briacheslav1" origin="Rus′">
       <name>
         <firstName>unknown</firstName>
         <source pointer="pvl">PVL s.a. 1044.</source>
@@ -2002,7 +2002,7 @@
       </ruled>
       <note link="note_elisabeth-jaroslavna.xml"/>
     </person>
-    <person xml:id="iziaslav2" origin="Rus'">
+    <person xml:id="iziaslav2" origin="Rus′">
       <name>
         <firstName>Iziaslav</firstName>
         <patronymic>Iaroslavich</patronymic>
@@ -2158,7 +2158,7 @@
       </dates>
       <note link="note_agafia-jaroslavna.xml"/>
     </person>
-    <person xml:id="agafia" origin="Rus'">
+    <person xml:id="agafia" origin="Rus′">
       <name>
         <firstName>Agafia</firstName>
         <patronymic>Iaroslavna</patronymic>
@@ -2379,7 +2379,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="sviatoslav3" origin="Rus'">
+    <person xml:id="sviatoslav3" origin="Rus′">
       <name>
         <firstName>Sviatoslav</firstName>
         <patronymic>Iaroslavich</patronymic>
@@ -2495,7 +2495,7 @@
       </dates>
       <note link="note_svjatoslav-jaroslavic.xml"/>
     </person>
-    <person xml:id="anna2" origin="Rus'">
+    <person xml:id="anna2" origin="Rus′">
       <name>
         <firstName>Anna</firstName>
         <patronymic>Iaroslavna</patronymic>
@@ -2657,7 +2657,7 @@
       </dates>
       <note link="note_vsevolod-jaroslavic.xml"/>
     </person>
-    <person xml:id="vsevolod2" origin="Rus'">
+    <person xml:id="vsevolod2" origin="Rus′">
       <name>
         <firstName>Vsevolod</firstName>
         <patronymic>Iaroslavich</patronymic>
@@ -2816,7 +2816,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="igor2" origin="Rus'">
+    <person xml:id="igor2" origin="Rus′">
       <name>
         <firstName>Igor′</firstName>
         <patronymic>Iaroslavich</patronymic>
@@ -2871,7 +2871,7 @@
       </ruled>
       <chart link="chart_Iaroslavichi.jpg"/>
     </person>
-    <person xml:id="viacheslav1" origin="Rus'">
+    <person xml:id="viacheslav1" origin="Rus′">
       <name>
         <firstName>Viacheslav</firstName>
         <patronymic>Iaroslavich</patronymic>
@@ -2969,7 +2969,7 @@
       </dates>
       <note link="note_oleg-svjatoslavic.xml"/>
     </person>
-    <person xml:id="oleg2" origin="Rus'">
+    <person xml:id="oleg2" origin="Rus′">
       <name>
         <firstName>Oleg</firstName>
         <epithet>Goreslavich</epithet>
@@ -3063,7 +3063,7 @@
       </ruled>
       <note link="note_oleg-svjatoslavic.xml"/>
     </person>
-    <person xml:id="gleb2" origin="Rus'">
+    <person xml:id="gleb2" origin="Rus′">
       <name>
         <firstName>Gleb</firstName>
         <patronymic>Sviatoslavich</patronymic>
@@ -3134,7 +3134,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="boris2" origin="Rus'">
+    <person xml:id="boris2" origin="Rus′">
       <name>
         <firstName>Boris</firstName>
         <patronymic>Viacheslavich</patronymic>
@@ -3196,7 +3196,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="david" origin="Rus'">
+    <person xml:id="david" origin="Rus′">
       <name>
         <firstName>David</firstName>
         <patronymic>Igorich</patronymic>
@@ -3329,7 +3329,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="vseslav2" origin="Rus'">
+    <person xml:id="vseslav2" origin="Rus′">
       <name>
         <firstName>Vseslav</firstName>
         <patronymic>Briacheslavich</patronymic>
@@ -3440,7 +3440,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="rostislav" origin="Rus'">
+    <person xml:id="rostislav" origin="Rus′">
       <name>
         <firstName>Rostislav</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -3508,7 +3508,7 @@
       </ruled>
       <note link="note_rostislav-volodimeric.xml"/>
     </person>
-    <person xml:id="evdoksia" origin="Rus'">
+    <person xml:id="evdoksia" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <epithet>Evdoksia</epithet>
@@ -3655,7 +3655,7 @@
       </dates>
       <note link="note_vsevolod-jaroslavic.xml"/>
     </person>
-    <person xml:id="mstislav2" origin="Rus'">
+    <person xml:id="mstislav2" origin="Rus′">
       <name>
         <firstName>Mstislav</firstName>
         <patronymic>Iziaslavich</patronymic>
@@ -3714,7 +3714,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="sviatopolk2" origin="Rus'">
+    <person xml:id="sviatopolk2" origin="Rus′">
       <name>
         <firstName>Sviatopolk</firstName>
         <patronymic>Iziaslavich</patronymic>
@@ -3877,7 +3877,7 @@
       </dates>
       <note link="note_svjatopolk-izjaslavic.xml"/>
     </person>
-    <person xml:id="iaropolk2" origin="Rus'">
+    <person xml:id="iaropolk2" origin="Rus′">
       <name>
         <firstName>Iaropolk</firstName>
         <patronymic>Iziaslavich</patronymic>
@@ -4001,7 +4001,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="rostislav2" origin="Rus'">
+    <person xml:id="rostislav2" origin="Rus′">
       <name>
         <firstName>Rostislav</firstName>
         <patronymic>Vsevolodovich</patronymic>
@@ -4045,7 +4045,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="evpraksia" origin="Rus'">
+    <person xml:id="evpraksia" origin="Rus′">
       <name>
         <firstName>Evpraksia</firstName>
         <patronymic>Vsevolodovna</patronymic>
@@ -4190,7 +4190,7 @@
       </ruled>
       <note link="note_evpraksia-vsevolodovna.xml"/>
     </person>
-    <person xml:id="riurik" origin="Rus'">
+    <person xml:id="riurik" origin="Rus′">
       <name>
         <firstName>Riurik</firstName>
         <patronymic>Rostislavich</patronymic>
@@ -4235,7 +4235,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="volodar" origin="Rus'">
+    <person xml:id="volodar" origin="Rus′">
       <name>
         <firstName>Volodar′</firstName>
         <patronymic>Rostislavich</patronymic>
@@ -4339,7 +4339,7 @@
       </dates>
       <note link="note_volodar-rostislavic.xml"/>
     </person>
-    <person xml:id="vasilko" origin="Rus'">
+    <person xml:id="vasilko" origin="Rus′">
       <name>
         <firstName>Vasil′ko</firstName>
         <patronymic>Rostislavich</patronymic>
@@ -4414,7 +4414,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="unknown-daughter-volodar" origin="Rus'">
+    <person xml:id="unknown-daughter-volodar" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Volodarovna</patronymic>
@@ -4452,7 +4452,7 @@
         <source pointer="pvl">PVL s.a. 1104.</source>
         <source pointer="conjecture">Though the PVL lists the identity of this person as a Comneni,
           his identity does not correspond with any of the known Comneni sons. See Kazhdan,
-          "Rus'-Byzantine Princely Marriages in the Eleventh and Twelfth Centuries,"
+          "Rus′-Byzantine Princely Marriages in the Eleventh and Twelfth Centuries,"
           419–20.</source>
       </name>
       <dates>
@@ -4469,7 +4469,7 @@
       </dates>
       <note link="note_nn-volodarovna.xml"/>
     </person>
-    <person xml:id="ianka" origin="Rus'">
+    <person xml:id="ianka" origin="Rus′">
       <name>
         <firstName>Ianka</firstName>
         <patronymic>Vsevolodovna</patronymic>
@@ -4501,7 +4501,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="gyda" origin="Rus'">
+    <person xml:id="gyda" origin="Rus′">
       <name>
         <firstName>Gyða</firstName>
         <patronymic>Haroldsdottir</patronymic>
@@ -4522,7 +4522,7 @@
       </dates>
       <note link="note_volodimer-vsevolodovic-monomax.xml"/>
     </person>
-    <person xml:id="vladimir3" origin="Rus'">
+    <person xml:id="vladimir3" origin="Rus′">
       <name>
         <firstName>Vladimir</firstName>
         <epithet>Monomakh</epithet>
@@ -4645,7 +4645,7 @@
       </dates>
       <note link="note_volodimer-vsevolodovic-monomax.xml"/>
     </person>
-    <person xml:id="vsevolod3" origin="Rus'">
+    <person xml:id="vsevolod3" origin="Rus′">
       <name>
         <firstName>Vsevolod</firstName>
         <patronymic>Igorich</patronymic>
@@ -4691,7 +4691,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="david2" origin="Rus'">
+    <person xml:id="david2" origin="Rus′">
       <name>
         <firstName>David</firstName>
         <patronymic>Sviatoslavich</patronymic>
@@ -4786,7 +4786,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="roman1" origin="Rus'">
+    <person xml:id="roman1" origin="Rus′">
       <name>
         <firstName>Roman</firstName>
         <patronymic>Sviatoslavich</patronymic>
@@ -4830,7 +4830,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="iaroslav2" origin="Rus'">
+    <person xml:id="iaroslav2" origin="Rus′">
       <name>
         <firstName>Iaroslav</firstName>
         <patronymic>Sviatoslavich</patronymic>
@@ -4920,7 +4920,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="mstislav3" origin="Rus'">
+    <person xml:id="mstislav3" origin="Rus′">
       <name>
         <firstName>Mstislav</firstName>
         <patronymic>Vsevolodich</patronymic>
@@ -4953,7 +4953,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="iaroslav3" origin="Rus'">
+    <person xml:id="iaroslav3" origin="Rus′">
       <name>
         <firstName>Iaroslav</firstName>
         <patronymic>Iaropolchich</patronymic>
@@ -4995,7 +4995,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="sviatosha" origin="Rus'">
+    <person xml:id="sviatosha" origin="Rus′">
       <name>
         <firstName>Sviatosha</firstName>
         <patronymic>Davidich</patronymic>
@@ -5038,7 +5038,7 @@
       </ruled>
       <note link="note_svjatoslav-svjatosa-davydic.xml"/>
     </person>
-    <person xml:id="mstislav4" origin="Rus'">
+    <person xml:id="mstislav4" origin="Rus′">
       <name>
         <firstName>Mstislav</firstName>
         <patronymic>Sviatopolchich</patronymic>
@@ -5079,7 +5079,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="iaroslav4" origin="Rus'">
+    <person xml:id="iaroslav4" origin="Rus′">
       <name>
         <firstName>Iaroslav</firstName>
         <patronymic>Sviatopolchich</patronymic>
@@ -5240,7 +5240,7 @@
       </dates>
       <note link="note_jaroslav-svjatopolcic.xml"/>
     </person>
-    <person xml:id="daughter-of-mstislav5" origin="Rus'">
+    <person xml:id="daughter-of-mstislav5" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Mstislavna</patronymic>
@@ -5270,7 +5270,7 @@
       </dates>
       <note link="note_jaroslav-svjatopolcic.xml"/>
     </person>
-    <person xml:id="daughter2-mstislav5" origin="Rus'">
+    <person xml:id="daughter2-mstislav5" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Mstislavna</patronymic>
@@ -5334,7 +5334,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="mstislav5" origin="Rus'">
+    <person xml:id="mstislav5" origin="Rus′">
       <name>
         <firstName>Mstislav</firstName>
         <epithet>Harald</epithet>
@@ -5480,7 +5480,7 @@
       </dates>
       <note link="note_mstislav-harald-volodimeric.xml"/>
     </person>
-    <person xml:id="daughter-dmitrii-zavidich" origin="Rus'">
+    <person xml:id="daughter-dmitrii-zavidich" origin="Rus′">
       <name>
         <firstName>unknown</firstName>
         <patronymic>daughter of Dmitrii Zavidich</patronymic>
@@ -5515,7 +5515,7 @@
       </dates>
       <note link="note_mstislav-harald-volodimeric.xml"/>
     </person>
-    <person xml:id="dmitrii" origin="Rus'">
+    <person xml:id="dmitrii" origin="Rus′">
       <name>
         <firstName>Dmitrii</firstName>
         <patronymic>Zavidich</patronymic>
@@ -5576,7 +5576,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="sbyslava" origin="Rus'">
+    <person xml:id="sbyslava" origin="Rus′">
       <name>
         <firstName>Sbyslava</firstName>
         <patronymic>Sviatopolkovna</patronymic>
@@ -5673,7 +5673,7 @@
       </ruled>
       <note link="note_sbyslava-svjatopolkovna.xml"/>
     </person>
-    <person xml:id="predslava2" origin="Rus'">
+    <person xml:id="predslava2" origin="Rus′">
       <name>
         <firstName>Predslava</firstName>
         <patronymic>Sviatopolkovna</patronymic>
@@ -5724,7 +5724,7 @@
       </dates>
       <note link="note_peredslava-svjatopolkovna.xml"/>
     </person>
-    <person xml:id="sviatoslav4" origin="Rus'">
+    <person xml:id="sviatoslav4" origin="Rus′">
       <name>
         <firstName>Sviatoslav</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -5789,7 +5789,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="zavid" origin="Rus'">
+    <person xml:id="zavid" origin="Rus′">
       <name>
         <firstName>Zavid</firstName>
         <patronymic>Dmitrievich</patronymic>
@@ -5834,7 +5834,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="vsevolod4" origin="Rus'">
+    <person xml:id="vsevolod4" origin="Rus′">
       <name>
         <firstName>Vsevolod</firstName>
         <patronymic>Mstislavich</patronymic>
@@ -5988,7 +5988,7 @@
       </dates>
       <note link="note_vsevolod-mstislavic.xml"/>
     </person>
-    <person xml:id="ioann" origin="Rus'">
+    <person xml:id="ioann" origin="Rus′">
       <name>
         <firstName>Ioann</firstName>
         <patronymic>Vsevolodich</patronymic>
@@ -6022,7 +6022,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="boris3" origin="Rus'">
+    <person xml:id="boris3" origin="Rus′">
       <name>
         <firstName>Boris</firstName>
         <patronymic>Vseslavich</patronymic>
@@ -6111,7 +6111,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="iaropolk3" origin="Rus'">
+    <person xml:id="iaropolk3" origin="Rus′">
       <name>
         <firstName>Iaropolk</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -6253,7 +6253,7 @@
       </dates>
       <note link="note_jaropolk-volodimeric.xml"/>
     </person>
-    <person xml:id="iziaslav3" origin="Rus'">
+    <person xml:id="iziaslav3" origin="Rus′">
       <name>
         <firstName>Iziaslav</firstName>
         <patronymic>Mstislavich</patronymic>
@@ -6530,7 +6530,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="vsevolod5" origin="Rus'">
+    <person xml:id="vsevolod5" origin="Rus′">
       <name>
         <firstName>Vsevolod</firstName>
         <patronymic>Olgovich</patronymic>
@@ -6610,7 +6610,7 @@
       </ruled>
       <note link="note_vsevolod-olgovic.xml"/>
     </person>
-    <person xml:id="maria" origin="Rus'">
+    <person xml:id="maria" origin="Rus′">
       <name>
         <firstName>Maria</firstName>
         <patronymic>Mstislavna</patronymic>
@@ -6641,7 +6641,7 @@
       </dates>
       <note link="note_vsevolod-olgovic.xml"/>
     </person>
-    <person xml:id="igor3" origin="Rus'">
+    <person xml:id="igor3" origin="Rus′">
       <name>
         <firstName>Igor′</firstName>
         <patronymic>Olgovich</patronymic>
@@ -6707,7 +6707,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="gleb3" origin="Rus'">
+    <person xml:id="gleb3" origin="Rus′">
       <name>
         <firstName>Gleb</firstName>
         <patronymic>Olgovich</patronymic>
@@ -6751,7 +6751,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="malfrid" origin="Rus'">
+    <person xml:id="malfrid" origin="Rus′">
       <name>
         <firstName>Malfrid</firstName>
         <patronymic>Mstislavna</patronymic>
@@ -6780,7 +6780,7 @@
       </dates>
       <note link="note_malfrid-mstislavna.xml"/>
     </person>
-    <person xml:id="ingeborg" origin="Rus'">
+    <person xml:id="ingeborg" origin="Rus′">
       <name>
         <firstName>Ingeborg</firstName>
         <patronymic>Mstislavna</patronymic>
@@ -7228,7 +7228,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="evfimiia" origin="Rus'">
+    <person xml:id="evfimiia" origin="Rus′">
       <name>
         <firstName>Evfimiia</firstName>
         <patronymic>Vladimirovna</patronymic>
@@ -7362,7 +7362,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="maria2" origin="Rus'">
+    <person xml:id="maria2" origin="Rus′">
       <name>
         <firstName>Maria</firstName>
         <patronymic>Vladimirovna</patronymic>
@@ -7417,7 +7417,7 @@
       </dates>
       <note link="note_maria-volodimerovna.xml"/>
     </person>
-    <person xml:id="maria3" origin="Rus'">
+    <person xml:id="maria3" origin="Rus′">
       <name>
         <firstName>Maria</firstName>
         <patronymic>Sviatopolkovna</patronymic>
@@ -7470,7 +7470,7 @@
       </dates>
       <note link="note_maria-svjatopolkovna.xml"/>
     </person>
-    <person xml:id="andrei" origin="Rus'">
+    <person xml:id="andrei" origin="Rus′">
       <name>
         <firstName>Andrei</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -7565,7 +7565,7 @@
       </dates>
       <note link="note_andrej-volodimeric.xml"/>
     </person>
-    <person xml:id="roman2" origin="Rus'">
+    <person xml:id="roman2" origin="Rus′">
       <name>
         <firstName>Roman</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -7619,7 +7619,7 @@
       </ruled>
       <note link="note_roman-volodimeric.xml"/>
     </person>
-    <person xml:id="daughter-of-volodar" origin="Rus'">
+    <person xml:id="daughter-of-volodar" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Volodarovna</patronymic>
@@ -7649,7 +7649,7 @@
       </dates>
       <note link="note_roman-volodimeric.xml"/>
     </person>
-    <person xml:id="vladimirko" origin="Rus'">
+    <person xml:id="vladimirko" origin="Rus′">
       <name>
         <firstName>Vladimirko</firstName>
         <patronymic>Volodarich</patronymic>
@@ -7756,7 +7756,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="gleb4" origin="Rus'">
+    <person xml:id="gleb4" origin="Rus′">
       <name>
         <firstName>Gleb</firstName>
         <patronymic>Vseslavich</patronymic>
@@ -7805,7 +7805,7 @@
       </ruled>
       <note link="note_gleb-vseslavic.xml"/>
     </person>
-    <person xml:id="unknown-daughter-iaropolk2" origin="Rus'">
+    <person xml:id="unknown-daughter-iaropolk2" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Iaropolkovna</patronymic>
@@ -7857,7 +7857,7 @@
       </ruled>
       <note link="note_gleb-vseslavic.xml"/>
     </person>
-    <person xml:id="briacheslav2" origin="Rus'">
+    <person xml:id="briacheslav2" origin="Rus′">
       <name>
         <firstName>Briacheslav</firstName>
         <patronymic>Sviatopolchich</patronymic>
@@ -7889,7 +7889,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="vsevolodko" origin="Rus'">
+    <person xml:id="vsevolodko" origin="Rus′">
       <name>
         <firstName>Vsevolodko</firstName>
         <patronymic>Davidich</patronymic>
@@ -7943,7 +7943,7 @@
       </ruled>
       <note link="note_vsevolodko-davydic.xml"/>
     </person>
-    <person xml:id="agafia2" origin="Rus'">
+    <person xml:id="agafia2" origin="Rus′">
       <name>
         <firstName>Agafia</firstName>
         <patronymic>Vladimirovna</patronymic>
@@ -7972,7 +7972,7 @@
       </dates>
       <note link="note_vsevolodko-davydic.xml"/>
     </person>
-    <person xml:id="iziaslav4" origin="Rus'">
+    <person xml:id="iziaslav4" origin="Rus′">
       <name>
         <firstName>Iziaslav</firstName>
         <patronymic>Sviatopolchich</patronymic>
@@ -8005,7 +8005,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="katerina" origin="Rus'">
+    <person xml:id="katerina" origin="Rus′">
       <name>
         <firstName>Katerina</firstName>
         <patronymic>Vsevolodovna</patronymic>
@@ -8034,7 +8034,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="rostislav3" origin="Rus'">
+    <person xml:id="rostislav3" origin="Rus′">
       <name>
         <firstName>Rostislav</firstName>
         <patronymic>Mstislavich</patronymic>
@@ -8063,7 +8063,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="iziaslav5" origin="Rus'">
+    <person xml:id="iziaslav5" origin="Rus′">
       <name>
         <firstName>Iziaslav</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -8116,7 +8116,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="viacheslav2" origin="Rus'">
+    <person xml:id="viacheslav2" origin="Rus′">
       <name>
         <firstName>Viacheslav</firstName>
         <patronymic>Iaropolchich</patronymic>
@@ -8145,7 +8145,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="roman3" origin="Rus'">
+    <person xml:id="roman3" origin="Rus′">
       <name>
         <firstName>Roman</firstName>
         <patronymic>Vseslavich</patronymic>
@@ -8177,7 +8177,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="iziaslav6" origin="Rus'">
+    <person xml:id="iziaslav6" origin="Rus′">
       <name>
         <firstName>Iziaslav</firstName>
         <patronymic>Glebovich</patronymic>
@@ -8223,7 +8223,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="vasilko2" origin="Rus'">
+    <person xml:id="vasilko2" origin="Rus′">
       <name>
         <firstName>Vasilko</firstName>
         <patronymic>Marichich</patronymic>
@@ -8260,7 +8260,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="ivan" origin="Rus'">
+    <person xml:id="ivan" origin="Rus′">
       <name>
         <firstName>Ivan</firstName>
         <patronymic>Vasilkovich</patronymic>
@@ -8304,7 +8304,7 @@
       </ruled>
       <note link="note_ivan-vasilkovic.xml"/>
     </person>
-    <person xml:id="unknown-daughter-vasilko" origin="Rus'">
+    <person xml:id="unknown-daughter-vasilko" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Vasilkovna</patronymic>
@@ -8801,7 +8801,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="sviatopolk3" origin="Rus'">
+    <person xml:id="sviatopolk3" origin="Rus′">
       <name>
         <firstName>Sviatopolk</firstName>
         <patronymic>Mstislavich</patronymic>
@@ -8970,7 +8970,7 @@
       </dates>
       <note link="note_svjatopolk-mstislavic.xml"/>
     </person>
-    <person xml:id="sviatoslav5" origin="Rus'">
+    <person xml:id="sviatoslav5" origin="Rus′">
       <name>
         <firstName>Sviatoslav</firstName>
         <patronymic>Olgovich</patronymic>
@@ -9182,7 +9182,7 @@
       </dates>
       <note link="note_sviatoslav-olgovic.xml"/>
     </person>
-    <person xml:id="viacheslav3" origin="Rus'">
+    <person xml:id="viacheslav3" origin="Rus′">
       <name>
         <firstName>Viacheslav</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -9395,7 +9395,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="iurii" origin="Rus'">
+    <person xml:id="iurii" origin="Rus′">
       <name>
         <firstName>Iurii</firstName>
         <epithet>Dolgorukii</epithet>
@@ -9585,7 +9585,7 @@
       </dates>
       <note link="note_jurij-volodimeric.xml"/>
     </person>
-    <person xml:id="iaroslav5" origin="Rus'">
+    <person xml:id="iaroslav5" origin="Rus′">
       <name>
         <firstName>Iaroslav</firstName>
         <patronymic>Iurevich</patronymic>
@@ -9631,7 +9631,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="rostislav4" origin="Rus'">
+    <person xml:id="rostislav4" origin="Rus′">
       <name>
         <firstName>Rostislav</firstName>
         <patronymic>Iurevich</patronymic>
@@ -9762,7 +9762,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="rostislav5" origin="Rus'">
+    <person xml:id="rostislav5" origin="Rus′">
       <name>
         <firstName>Rostislav</firstName>
         <patronymic>Volodarich</patronymic>
@@ -9809,7 +9809,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="vsevolod6" origin="Rus'">
+    <person xml:id="vsevolod6" origin="Rus′">
       <name>
         <firstName>Vsevolod</firstName>
         <patronymic>Davidich</patronymic>
@@ -9898,7 +9898,7 @@
       </dates>
       <note link="note_pribyslava-jaroslavna.xml"/>
     </person>
-    <person xml:id="unknown-daughter2-iaropolk2" origin="Rus'">
+    <person xml:id="unknown-daughter2-iaropolk2" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Iaropolkovna</patronymic>
@@ -9944,7 +9944,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="pribyslava" origin="Rus'">
+    <person xml:id="pribyslava" origin="Rus′">
       <name>
         <firstName>Pribyslava</firstName>
         <patronymic>Iaroslavna</patronymic>
@@ -9977,7 +9977,7 @@
       </dates>
       <note link="note_pribyslava-jaroslavna.xml"/>
     </person>
-    <person xml:id="vierchoslava" origin="Rus'">
+    <person xml:id="vierchoslava" origin="Rus′">
       <name>
         <firstName>Vierchoslava</firstName>
         <patronymic>Mstislavna</patronymic>
@@ -10069,7 +10069,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="zvenislava" origin="Rus'">
+    <person xml:id="zvenislava" origin="Rus′">
       <name>
         <firstName>Zvenislava</firstName>
         <patronymic>Vsevolodovna</patronymic>
@@ -10194,7 +10194,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="evfrosiniia" origin="Rus'">
+    <person xml:id="evfrosiniia" origin="Rus′">
       <name>
         <firstName>Evfrosiniia</firstName>
         <patronymic>Mstislavna</patronymic>
@@ -10261,7 +10261,7 @@
       </ruled>
       <note link="note_evfrosinija-mstislavna.xml"/>
     </person>
-    <person xml:id="viacheslav4" origin="Rus'">
+    <person xml:id="viacheslav4" origin="Rus′">
       <name>
         <firstName>Viacheslav</firstName>
         <patronymic>Iaroslavich</patronymic>
@@ -10304,7 +10304,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="rostislav6" origin="Rus'">
+    <person xml:id="rostislav6" origin="Rus′">
       <name>
         <firstName>Rostislav</firstName>
         <patronymic>Mstislavich</patronymic>
@@ -10444,7 +10444,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="unknown-daughter-mstislav5" origin="Rus'">
+    <person xml:id="unknown-daughter-mstislav5" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Mstislavna</patronymic>
@@ -10473,7 +10473,7 @@
       </dates>
       <note link="note_brjaceslav-davydic.xml"/>
     </person>
-    <person xml:id="david4" origin="Rus'">
+    <person xml:id="david4" origin="Rus′">
       <name>
         <firstName>David</firstName>
         <patronymic>Vseslavich</patronymic>
@@ -10562,7 +10562,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="rogvolod2" origin="Rus'">
+    <person xml:id="rogvolod2" origin="Rus′">
       <name>
         <firstName>Rogvolod</firstName>
         <patronymic>Vseslavich</patronymic>
@@ -10624,7 +10624,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="sviatoslav6" origin="Rus'">
+    <person xml:id="sviatoslav6" origin="Rus′">
       <name>
         <firstName>Sviatoslav</firstName>
         <patronymic>Vseslavich</patronymic>
@@ -10657,7 +10657,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="unknown-wife-sviatoslav6" origin="Rus'">
+    <person xml:id="unknown-wife-sviatoslav6" origin="Rus′">
       <name>
         <firstName>unknown</firstName>
       </name>
@@ -10674,7 +10674,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="rostislav7" origin="Rus'">
+    <person xml:id="rostislav7" origin="Rus′">
       <name>
         <firstName>Rostislav</firstName>
         <patronymic>Vseslavich</patronymic>
@@ -10707,7 +10707,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="briacheslav3" origin="Rus'">
+    <person xml:id="briacheslav3" origin="Rus′">
       <name>
         <firstName>Briacheslav</firstName>
         <patronymic>Davidich</patronymic>
@@ -10750,7 +10750,7 @@
       </ruled>
       <note link="note_brjaceslav-davydic.xml"/>
     </person>
-    <person xml:id="vasilli" origin="Rus'">
+    <person xml:id="vasilli" origin="Rus′">
       <name>
         <firstName>Vasilli</firstName>
         <patronymic>Rogvolodich</patronymic>
@@ -10783,7 +10783,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="ivan2" origin="Rus'">
+    <person xml:id="ivan2" origin="Rus′">
       <name>
         <firstName>Ivan</firstName>
         <patronymic>Rogvolodich</patronymic>
@@ -10833,7 +10833,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="predslava3" origin="Rus'">
+    <person xml:id="predslava3" origin="Rus′">
       <name>
         <firstName>Predslava</firstName>
         <patronymic>Rostislavna</patronymic>
@@ -10863,7 +10863,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="gordislava" origin="Rus'">
+    <person xml:id="gordislava" origin="Rus′">
       <name>
         <firstName>Gordislava</firstName>
         <patronymic>Rostislavna</patronymic>
@@ -10893,7 +10893,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="david5" origin="Rus'">
+    <person xml:id="david5" origin="Rus′">
       <name>
         <firstName>David</firstName>
         <patronymic>Rostislavich</patronymic>
@@ -10922,7 +10922,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="zvenislava2" origin="Rus'">
+    <person xml:id="zvenislava2" origin="Rus′">
       <name>
         <firstName>Zvenislava</firstName>
         <patronymic>Borisovna</patronymic>
@@ -10952,7 +10952,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="xenia" origin="Rus'">
+    <person xml:id="xenia" origin="Rus′">
       <name>
         <firstName>Xenia</firstName>
         <patronymic>Briacheslavna</patronymic>
@@ -10984,7 +10984,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="rogvolod3" origin="Rus'">
+    <person xml:id="rogvolod3" origin="Rus′">
       <name>
         <firstName>Rogvolod</firstName>
         <patronymic>Borisich</patronymic>
@@ -11068,7 +11068,7 @@
       </ruled>
       <note link="note_rogvolod-borisic.xml"/>
     </person>
-    <person xml:id="daughter-iziaslav3" origin="Rus'">
+    <person xml:id="daughter-iziaslav3" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Iziaslavna</patronymic>
@@ -11098,7 +11098,7 @@
       </dates>
       <note link="note_rogvolod-borisic.xml"/>
     </person>
-    <person xml:id="rostislav8" origin="Rus'">
+    <person xml:id="rostislav8" origin="Rus′">
       <name>
         <firstName>Rostislav</firstName>
         <patronymic>Glebovich</patronymic>
@@ -11169,7 +11169,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="sofia" origin="Rus'">
+    <person xml:id="sofia" origin="Rus′">
       <name>
         <firstName>Sofia</firstName>
         <patronymic>Iaroslavna</patronymic>
@@ -11199,7 +11199,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="volodar2" origin="Rus'">
+    <person xml:id="volodar2" origin="Rus′">
       <name>
         <firstName>Volodar′</firstName>
         <patronymic>Glebovich</patronymic>
@@ -11277,7 +11277,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="vsevolod7" origin="Rus'">
+    <person xml:id="vsevolod7" origin="Rus′">
       <name>
         <firstName>Vsevolod</firstName>
         <patronymic>Glebovich</patronymic>
@@ -11336,7 +11336,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="vasilko3" origin="Rus'">
+    <person xml:id="vasilko3" origin="Rus′">
       <name>
         <firstName>Vasil′ko</firstName>
         <patronymic>Sviatoslavich</patronymic>
@@ -11508,7 +11508,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="vysheslava" origin="Rus'">
+    <person xml:id="vysheslava" origin="Rus′">
       <name>
         <firstName>Vysheslava</firstName>
         <patronymic>Sviatoslavna</patronymic>
@@ -11537,7 +11537,7 @@
       </dates>
       <note link="note_vyseslava-svjatoslavna.xml"/>
     </person>
-    <person xml:id="sviatoslav7" origin="Rus'">
+    <person xml:id="sviatoslav7" origin="Rus′">
       <name>
         <firstName>Sviatoslav</firstName>
         <patronymic>Iaroslavich</patronymic>
@@ -11597,7 +11597,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="rostislav9" origin="Rus'">
+    <person xml:id="rostislav9" origin="Rus′">
       <name>
         <firstName>Rostislav</firstName>
         <patronymic>Iaroslavich</patronymic>
@@ -11679,7 +11679,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="iurii2" origin="Rus'">
+    <person xml:id="iurii2" origin="Rus′">
       <name>
         <firstName>Iurii</firstName>
         <patronymic>Iaroslavich</patronymic>
@@ -11731,7 +11731,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="vladimir4" origin="Rus'">
+    <person xml:id="vladimir4" origin="Rus′">
       <name>
         <firstName>Vladimir</firstName>
         <patronymic>Sviatoslavich</patronymic>
@@ -11787,7 +11787,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="gleb5" origin="Rus'">
+    <person xml:id="gleb5" origin="Rus′">
       <name>
         <firstName>Gleb</firstName>
         <patronymic>Rostislavich</patronymic>
@@ -11841,7 +11841,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="unknown-daughter-rostislav4" origin="Rus'">
+    <person xml:id="unknown-daughter-rostislav4" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Rostislavna</patronymic>
@@ -11872,7 +11872,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="boris5" origin="Rus'">
+    <person xml:id="boris5" origin="Rus′">
       <name>
         <firstName>Boris</firstName>
         <patronymic>Vsevolodkovich</patronymic>
@@ -11901,7 +11901,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="gleb6" origin="Rus'">
+    <person xml:id="gleb6" origin="Rus′">
       <name>
         <firstName>Gleb</firstName>
         <patronymic>Vsevolodkovich</patronymic>
@@ -11930,7 +11930,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="mstislav6" origin="Rus'">
+    <person xml:id="mstislav6" origin="Rus′">
       <name>
         <firstName>Mstislav</firstName>
         <patronymic>Vsevolodkovich</patronymic>
@@ -11963,7 +11963,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="unknown-daughter-vsevolodko" origin="Rus'">
+    <person xml:id="unknown-daughter-vsevolodko" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Vsevolodkovna</patronymic>
@@ -11993,7 +11993,7 @@
       </dates>
       <note link="note_jurij-jaroslavic.xml"/>
     </person>
-    <person xml:id="iurii3" origin="Rus'">
+    <person xml:id="iurii3" origin="Rus′">
       <name>
         <firstName>Iurii</firstName>
         <patronymic>Iaroslavich</patronymic>
@@ -12053,7 +12053,7 @@
       </ruled>
       <note link="note_jurij-jaroslavic.xml"/>
     </person>
-    <person xml:id="unknown-daughter2-vsevolodko" origin="Rus'">
+    <person xml:id="unknown-daughter2-vsevolodko" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Vsevolodkovna</patronymic>
@@ -12083,7 +12083,7 @@
       </dates>
       <note link="note_volodimer-davydic.xml"/>
     </person>
-    <person xml:id="vladimir5" origin="Rus'">
+    <person xml:id="vladimir5" origin="Rus′">
       <name>
         <firstName>Vladimir</firstName>
         <patronymic>Davidich</patronymic>
@@ -12484,7 +12484,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="sviatoslav9" origin="Rus'">
+    <person xml:id="sviatoslav9" origin="Rus′">
       <name>
         <firstName>Sviatoslav</firstName>
         <patronymic>Vsevolodich </patronymic>
@@ -12683,7 +12683,7 @@
       </ruled>
       <note link="note_svjatoslav-vsevolodic.xml"/>
     </person>
-    <person xml:id="unknown-daughter-vasilko-sviatoslavich" origin="Rus'">
+    <person xml:id="unknown-daughter-vasilko-sviatoslavich" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Vasilkovna</patronymic>
@@ -12702,7 +12702,7 @@
       </dates>
       <note link="note_svjatoslav-vsevolodic.xml"/>
     </person>
-    <person xml:id="iaroslav6" origin="Rus'">
+    <person xml:id="iaroslav6" origin="Rus′">
       <name>
         <firstName>Iaroslav</firstName>
         <patronymic>Vsevolodich</patronymic>
@@ -12755,7 +12755,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="oleg3" origin="Rus'">
+    <person xml:id="oleg3" origin="Rus′">
       <name>
         <firstName>Oleg</firstName>
         <patronymic>Sviatoslavich</patronymic>
@@ -12800,7 +12800,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="unknown-daughter-iurii" origin="Rus'">
+    <person xml:id="unknown-daughter-iurii" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Iurevna</patronymic>
@@ -12833,7 +12833,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="agafia3" origin="Rus'">
+    <person xml:id="agafia3" origin="Rus′">
       <name>
         <firstName>Agafia</firstName>
         <patronymic>Rostislavna</patronymic>
@@ -12861,7 +12861,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="igor4" origin="Rus'">
+    <person xml:id="igor4" origin="Rus′">
       <name>
         <firstName>Igor′</firstName>
         <patronymic>Sviatoslavich</patronymic>
@@ -12922,7 +12922,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="iaroslav7" origin="Rus'">
+    <person xml:id="iaroslav7" origin="Rus′">
       <name>
         <firstName>Iaroslav</firstName>
         <patronymic>Vladimirkovich</patronymic>
@@ -12963,7 +12963,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="olga2" origin="Rus'">
+    <person xml:id="olga2" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <epithet>Ol′ga</epithet>
@@ -12996,7 +12996,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="evfrosiniia2" origin="Rus'">
+    <person xml:id="evfrosiniia2" origin="Rus′">
       <name>
         <firstName>Evfrosiniia</firstName>
         <patronymic>Iaroslavna</patronymic>
@@ -13024,7 +13024,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="unknown-daughter-sviatoslav5" origin="Rus'">
+    <person xml:id="unknown-daughter-sviatoslav5" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Sviatoslavna</patronymic>
@@ -13053,7 +13053,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="roman4" origin="Rus'">
+    <person xml:id="roman4" origin="Rus′">
       <name>
         <firstName>Roman</firstName>
         <patronymic>Rostislavich</patronymic>
@@ -13196,7 +13196,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="maria5" origin="Rus'">
+    <person xml:id="maria5" origin="Rus′">
       <name>
         <firstName>Maria</firstName>
         <patronymic>Sviatoslavna</patronymic>
@@ -13226,7 +13226,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="iaropolk4" origin="Rus'">
+    <person xml:id="iaropolk4" origin="Rus′">
       <name>
         <firstName>Iaropolk</firstName>
         <patronymic>Iziaslavich</patronymic>
@@ -13269,7 +13269,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="vsevolod8" origin="Rus'">
+    <person xml:id="vsevolod8" origin="Rus′">
       <name>
         <firstName>Vsevolod</firstName>
         <patronymic>Sviatoslavich</patronymic>
@@ -13313,7 +13313,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="gleb7" origin="Rus'">
+    <person xml:id="gleb7" origin="Rus′">
       <name>
         <firstName>Gleb</firstName>
         <patronymic>Iurevich</patronymic>
@@ -13487,7 +13487,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="unknown-daughter-iziaslav7" origin="Rus'">
+    <person xml:id="unknown-daughter-iziaslav7" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Iziaslavna</patronymic>
@@ -13517,7 +13517,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="unknown-daughter-gleb7" origin="Rus'">
+    <person xml:id="unknown-daughter-gleb7" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Glebovna</patronymic>
@@ -13546,7 +13546,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="iziaslav7" origin="Rus'">
+    <person xml:id="iziaslav7" origin="Rus′">
       <name>
         <firstName>Iziaslav</firstName>
         <patronymic>Davidich</patronymic>
@@ -13670,7 +13670,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="rostislav10" origin="Rus'">
+    <person xml:id="rostislav10" origin="Rus′">
       <name>
         <firstName>Rostislav</firstName>
         <patronymic>Davidich</patronymic>
@@ -13700,7 +13700,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="sviatoslav10" origin="Rus'">
+    <person xml:id="sviatoslav10" origin="Rus′">
       <name>
         <firstName>Sviatoslav</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -13768,7 +13768,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="andrei2" origin="Rus'">
+    <person xml:id="andrei2" origin="Rus′">
       <name>
         <firstName>Andrei</firstName>
         <epithet>Bogoliubskii</epithet>
@@ -13895,7 +13895,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="unknown-daughter-andrei2" origin="Rus'">
+    <person xml:id="unknown-daughter-andrei2" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Andreevna</patronymic>
@@ -13924,7 +13924,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="mstislav7" origin="Rus'">
+    <person xml:id="mstislav7" origin="Rus′">
       <name>
         <firstName>Mstislav</firstName>
         <patronymic>Vladimirich</patronymic>
@@ -13952,7 +13952,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="mikhailko" origin="Rus'">
+    <person xml:id="mikhailko" origin="Rus′">
       <name>
         <firstName>Mikhailko</firstName>
         <patronymic>Viacheslavich</patronymic>
@@ -14000,7 +14000,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="vladimir6" origin="Rus'">
+    <person xml:id="vladimir6" origin="Rus′">
       <name>
         <firstName>Vladimir</firstName>
         <patronymic>Andreiich</patronymic>
@@ -14099,7 +14099,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="rogneda2" origin="Rus'">
+    <person xml:id="rogneda2" origin="Rus′">
       <name>
         <firstName>Rogned′</firstName>
         <patronymic>Mstislavna</patronymic>
@@ -14139,7 +14139,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="vladimir7" origin="Rus'">
+    <person xml:id="vladimir7" origin="Rus′">
       <name>
         <firstName>Vladimir</firstName>
         <patronymic>Mstislavich</patronymic>
@@ -14292,7 +14292,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="ivanko" origin="Rus'">
+    <person xml:id="ivanko" origin="Rus′">
       <name>
         <firstName>Ivanko</firstName>
         <patronymic>Iurevich</patronymic>
@@ -14324,7 +14324,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="sviatoslav11" origin="Rus'">
+    <person xml:id="sviatoslav11" origin="Rus′">
       <name>
         <firstName>Sviatoslav</firstName>
         <patronymic>Iurevich</patronymic>
@@ -14357,7 +14357,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="boris6" origin="Rus'">
+    <person xml:id="boris6" origin="Rus′">
       <name>
         <firstName>Boris</firstName>
         <patronymic>Iurevich</patronymic>
@@ -14424,7 +14424,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="mstislav8" origin="Rus'">
+    <person xml:id="mstislav8" origin="Rus′">
       <name>
         <firstName>Mstislav</firstName>
         <patronymic>Iurevich</patronymic>
@@ -14510,7 +14510,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="petrovna" origin="Rus'">
+    <person xml:id="petrovna" origin="Rus′">
       <name>
         <firstName>Petrovna</firstName>
         <patronymic>Mikhailovitsa</patronymic>
@@ -14528,7 +14528,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="vasilko4" origin="Rus'">
+    <person xml:id="vasilko4" origin="Rus′">
       <name>
         <firstName>Vasilko</firstName>
         <patronymic>Iurevich</patronymic>
@@ -14616,7 +14616,7 @@
         </endYear>
       </ruled>
     </person>
-    <person xml:id="mikhailko2" origin="Rus'">
+    <person xml:id="mikhailko2" origin="Rus′">
       <name>
         <firstName>Mikhailko</firstName>
         <patronymic>Iurevich</patronymic>
@@ -14717,7 +14717,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="roman5" origin="Rus'">
+    <person xml:id="roman5" origin="Rus′">
       <name>
         <firstName>Roman</firstName>
         <patronymic>Iurevich</patronymic>
@@ -14749,7 +14749,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="vsevolod9" origin="Rus'">
+    <person xml:id="vsevolod9" origin="Rus′">
       <name>
         <firstName>Vsevolod</firstName>
         <epithet>Big Nest</epithet>
@@ -14863,7 +14863,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="daughter-vasilko-briacheslavich" origin="Rus'">
+    <person xml:id="daughter-vasilko-briacheslavich" origin="Rus′">
       <name>
         <firstName>N. N.</firstName>
         <patronymic>Vasilkovna</patronymic>
@@ -14881,7 +14881,7 @@
         </death>
       </dates>
     </person>
-    <person xml:id="vladimir8" origin="Rus'">
+    <person xml:id="vladimir8" origin="Rus′">
       <name>
         <firstName>Volodimer</firstName>
         <patronymic>Vsevolodich</patronymic>
@@ -15515,7 +15515,7 @@
         <source pointer="pvl">PVL s.a. 1104.</source>
         <source pointer="conjecture">Though the PVL lists the identity of this person as a Comneni,
           his identity does not correspond with any of the known Comneni sons. See Kazhdan,
-          "Rus'-Byzantine Princely Marriages in the Eleventh and Twelfth Centuries,"
+          "Rus′-Byzantine Princely Marriages in the Eleventh and Twelfth Centuries,"
           419–20.</source>
       </marriageDate>
     </marriage>
@@ -15792,8 +15792,8 @@
         <source pointer="Heimskringla">Heimskringla, 702.</source>
         <source pointer="litvina_uspenskii">Litvina and Uspenskii, 246n26. Litvina and Uspenskii
           discovered discussion in Orderic Vitalis' of an alternate route for Sigurd's homecoming
-          from Byzantium - through Rus'. This opens up the probability of meeting and marrying
-          Malfrid in Rus' at this time.</source>
+          from Byzantium - through Rus′. This opens up the probability of meeting and marrying
+          Malfrid in Rus′ at this time.</source>
       </marriageDate>
       <children>
         <child pointer="kristin3"/>
