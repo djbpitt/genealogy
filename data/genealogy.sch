@@ -9,15 +9,17 @@
                 >This person is listed as a child, but does not have his/her parents
                 listed.</report>
         </rule>
-        <rule context="date">
-            <report test=". ne normalize-space(.)">Leading and trailing spaces are not allowed on
-                &lt;date&gt; elements</report>
+        <rule context="firstName">
+            <report test=". eq 'N.N.'">Unknown names are spelled "N. N." (with a space in the middle); this example
+                has no space</report>
         </rule>
-    </pattern>
-    <pattern>
         <rule context="person/note">
             <assert test="doc-available(concat('notes/', @link))">This note points to a file that
                 does not exist in the ./notes/ directory or is not a (valid) XML file.</assert>
+        </rule>
+        <rule context="date">
+            <report test=". ne normalize-space(.)">Leading and trailing spaces are not allowed on
+                &lt;date&gt; elements</report>
         </rule>
     </pattern>
 </schema>

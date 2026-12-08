@@ -731,7 +731,7 @@
     </person>
     <person xml:id="premislava" origin="Rus'">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
         <epithet>Premislava</epithet>
         <patronymic>Vladimirovna</patronymic>
         <source pointer="az_arpadok">Az Árpádok pp. 112-13.</source>
@@ -1197,7 +1197,7 @@
     </person>
     <person xml:id="unknown-daughter-vladimir1" origin="Rus'">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
         <patronymic>Vladimirovna</patronymic>
       </name>
       <parents pointer="vladimir1-rogneda">
@@ -1763,7 +1763,7 @@
     </person>
     <person xml:id="unknown-boleslavna" origin="Poland">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
         <patronymic>Boleslavna</patronymic>
       </name>
       <parents>
@@ -3510,7 +3510,7 @@
     </person>
     <person xml:id="evdoksia" origin="Rus'">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
         <epithet>Evdoksia</epithet>
         <patronymic>Iziaslavna</patronymic>
       </name>
@@ -4416,7 +4416,7 @@
     </person>
     <person xml:id="unknown-daughter-volodar" origin="Rus'">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
         <patronymic>Volodarovna</patronymic>
       </name>
       <parents pointer="volodar-unknown-wife-volodar">
@@ -4446,7 +4446,7 @@
     </person>
     <person xml:id="unknown-tsarevich" origin="Byzantium">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
         <epithet>Tsarevich</epithet>
         <patronymic>Comnenus</patronymic>
         <source pointer="pvl">PVL s.a. 1104.</source>
@@ -5242,7 +5242,7 @@
     </person>
     <person xml:id="daughter-of-mstislav5" origin="Rus'">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
         <patronymic>Mstislavna</patronymic>
       </name>
       <parents pointer="mstislav5-kristin">
@@ -7481,7 +7481,7 @@
           <source pointer="laurentian">Laurentian Chronicle, s.a. 1119.</source>
         </father>
         <mother pointer="unknown-wife-vladimir3">
-          <parentName>N.N.</parentName>
+          <parentName>N. N.</parentName>
           <source pointer="conjecture">Conjectural based upon Vladimir's marital dates and Iurii's
             regnal dates.</source>
         </mother>
@@ -7621,7 +7621,7 @@
     </person>
     <person xml:id="daughter-of-volodar" origin="Rus'">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
         <patronymic>Volodarovna</patronymic>
       </name>
       <parents pointer="volodar-unknown-wife-volodar">
@@ -8953,7 +8953,7 @@
     </person>
     <person xml:id="unknown-of-moravia" origin="Bohemia">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
         <patronymic>of Moravia</patronymic>
       </name>
       <dates>
@@ -9115,7 +9115,7 @@
     </person>
     <person xml:id="daughter-of-khan-aepa" origin="Polovtsy">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
         <patronymic>daughter of Khan Aepa</patronymic>
       </name>
       <dates>
@@ -9135,7 +9135,7 @@
     </person>
     <person xml:id="unknown-wife-sviatoslav5" origin="unknown">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
       </name>
       <dates>
         <birth>
@@ -9380,7 +9380,7 @@
     </person>
     <person xml:id="unknown-partner-viacheslav3" origin="unknown">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
       </name>
       <dates>
         <birth>
@@ -9407,7 +9407,7 @@
           <source pointer="npl">NPL s.a. 1138.</source>
         </father>
         <mother pointer="unknown-wife-vladimir3">
-          <parentName>N.N.</parentName>
+          <parentName>N. N.</parentName>
           <source pointer="conjecture">Conjectural based upon Vladimir's marital dates and Iurii's
             regnal dates.</source>
         </mother>
@@ -9550,7 +9550,7 @@
     </person>
     <person xml:id="daughter2-of-khan-aepa" origin="Polovtsy">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
         <patronymic>daughter of Khan Aepa</patronymic>
       </name>
       <dates>
@@ -9569,7 +9569,7 @@
     </person>
     <person xml:id="unknown-wife-iurii" origin="unknown">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
       </name>
       <dates>
         <birth>
@@ -9745,7 +9745,7 @@
     </person>
     <person xml:id="unknown-wife-rostislav4" origin="unknown">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
       </name>
       <dates>
         <birth>
@@ -10426,7 +10426,7 @@
     </person>
     <person xml:id="unknown-wife-rostislav6" origin="unknown">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
         <patronymic>wife of Rostislav Mstislavich</patronymic>
       </name>
       <dates>
@@ -12337,7 +12337,7 @@
     </person>
     <person xml:id="unknown-daughter-boleslaw3" origin="Poland">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
         <patronymic>Daughter of Bolesław III</patronymic>
       </name>
       <parents pointer="boleslaw3-sbyslava">
@@ -12365,7 +12365,7 @@
     </person>
     <person xml:id="unknown-son-koloman" origin="Hungary">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
         <patronymic>Son of Koloman</patronymic>
       </name>
       <dates>
@@ -12439,7 +12439,7 @@
     </person>
     <person xml:id="unknown-daughter-piotr" origin="Poland">
       <name>
-        <firstName>N.N.</firstName>
+        <firstName>N. N.</firstName>
         <patronymic>Petrovna</patronymic>
       </name>
       <parents pointer="piotr-maria3">
@@ -12975,7 +12975,7 @@
           <source pointer="hypatian">Hypatian Chronicle, s.a. 1150.</source>
         </father>
         <mother pointer="daughter2-of-khan-aepa">
-          <parentName>N.N., Daughter of Khan Aepa</parentName>
+          <parentName>N. N., Daughter of Khan Aepa</parentName>
           <source pointer="conjecture">Conjectural based upon Iurii's marital history.</source>
         </mother>
       </parents>
@@ -13324,7 +13324,7 @@
           <source pointer="nikon">Nikon Chronicle, s.a. 1146.</source>
         </father>
         <mother pointer="daughter2-of-khan-aepa">
-          <parentName>N.N., Daughter of Khan Aepa</parentName>
+          <parentName>N. N., Daughter of Khan Aepa</parentName>
           <source pointer="conjecture">Conjectural based upon Iurii's marital history.</source>
         </mother>
       </parents>
