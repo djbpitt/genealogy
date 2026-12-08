@@ -10,8 +10,8 @@
                 listed.</report>
         </rule>
         <rule context="firstName">
-            <report test=". eq 'N.N.'">Unknown names are spelled "N. N." (with a space in the middle); this example
-                has no space</report>
+            <report test=". eq 'N.N.'">Unknown names are spelled "N. N." (with a space in the
+                middle); this example has no space</report>
         </rule>
         <rule context="person/note">
             <assert test="doc-available(concat('notes/', @link))">This note points to a file that
@@ -20,6 +20,15 @@
         <rule context="date">
             <report test=". ne normalize-space(.)">Leading and trailing spaces are not allowed on
                 &lt;date&gt; elements</report>
+        </rule>
+    </pattern>
+    <pattern>
+        <rule context="name/*">
+            <report test="not(self::source) and empty(.)">Children of &lt;name&gt; cannot be
+                empty</report>
+            <report test="not(self::source) and normalize-space(.) ne .">Children of &lt;name&gt;
+                must be whitespace normalized: no leading, trailing, or consecutive space
+                characters</report>
         </rule>
     </pattern>
 </schema>

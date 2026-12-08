@@ -12487,7 +12487,7 @@
     <person xml:id="sviatoslav9" origin="Rus′">
       <name>
         <firstName>Sviatoslav</firstName>
-        <patronymic>Vsevolodich </patronymic>
+        <patronymic>Vsevolodich</patronymic>
       </name>
       <parents pointer="vsevolod5-maria">
         <father pointer="vsevolod5">
