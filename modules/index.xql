@@ -13,6 +13,9 @@ declare variable $exist:controller as xs:string := request:get-parameter("exist:
 declare variable $path-to-data as xs:string := $exist:root || $exist:controller || '/data';
 declare variable $level as xs:string? := request:get-parameter('level', ());
 
+(: =====
+Index must be exactly one paragraph
+===== :)
 <m:results>
   <m:title>Main page</m:title>
   <m:intro>[To be added]</m:intro>

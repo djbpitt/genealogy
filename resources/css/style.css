@@ -2,142 +2,142 @@
  * min-height setting plus flex on <main> forces footer to bottom of short pages
  */
 :root {
-    --page-background-color: #f4eee2;
-    --page-accent-color: #a00000;
-    --page-line-height: 1.4;
+  --page-background-color: #f4eee2;
+  --page-accent-color: #a00000;
+  --page-line-height: 1.4;
 }
 body {
-    background-color: var(--page-background-color);
-    line-height: var(--page-line-height);
-    padding: 0 .5em;
-    display: flex;
-    flex-direction: column;
-    min-height: 98vh;
+  background-color: var(--page-background-color);
+  line-height: var(--page-line-height);
+  padding: 0 .5em;
+  display: flex;
+  flex-direction: column;
+  min-height: 98vh;
 }
 h1,
 h2,
 h3 {
-    line-height: 1.15;
+  line-height: 1.15;
 }
 h1 {
-    margin-bottom: 0;
+  margin-bottom: 0;
 }
 main {
-    flex: 1;
+  flex: 1;
 }
 img {
-    /* Fluid responsive scaling capped at 100% of container */
-    width: clamp(280px, 60vw, 720px);
-    max-width: 100%; /* Prevents overflow if container is smaller than clamp-min */
-    height: auto;
+  /* Fluid responsive scaling capped at 100% of container */
+  width: clamp(280px, 60vw, 720px);
+  max-width: 100%; /* Prevents overflow if container is smaller than clamp-min */
+  height: auto;
 }
 /* Utility class for inline SVGs/icons that should follow text sizing */
 img.inline-svg {
-    height: 1em; /* Matches the exact line height/font size of the text */
-    width: auto; /* Automatically adjusts width to maintain the aspect ratio */
-    vertical-align: -0.15em; /* Aligns the icon baseline nicely with text */
+  height: 1em; /* Matches the exact line height/font size of the text */
+  width: auto; /* Automatically adjusts width to maintain the aspect ratio */
+  vertical-align: -0.15em; /* Aligns the icon baseline nicely with text */
 }
 /* Custom class for small inline badges or icons, used for CC link */
 img.small-badge {
-    width: auto; /* Renders at 88px (or smaller if forced by container) */
-    max-width: 100%; /* Safeguard so it never overflows tiny mobile screens */
-    height: auto; /* Preserves the 88:31 ratio calculated from HTML attributes */
+  width: auto; /* Renders at 88px (or smaller if forced by container) */
+  max-width: 100%; /* Safeguard so it never overflows tiny mobile screens */
+  height: auto; /* Preserves the 88:31 ratio calculated from HTML attributes */
 }
 img {
-    /* Fluid responsive scaling capped at 100% of container */
-    width: clamp(280px, 60vw, 720px);
-    max-width: 100%; /* Prevents overflow if container is smaller than clamp-min */
-    height: auto;
+  /* Fluid responsive scaling capped at 100% of container */
+  width: clamp(280px, 60vw, 720px);
+  max-width: 100%; /* Prevents overflow if container is smaller than clamp-min */
+  height: auto;
 }
 .inset {
-    max-width: 298px;
-    width: 40%;
-    float: right;
-    margin: 0 0 1em 1em;
-    border: none;
+  max-width: 298px;
+  width: 40%;
+  float: right;
+  margin: 0 0 1em 1em;
+  border: none;
 }
 /*
  * semi-hierarchical numbering
  * TODO: revise with counters or real hierarchical section numbers
  */
 ol {
-    list-style-type: decimal;
+  list-style-type: decimal;
 }
 ol ol {
-    list-style-type: lower-alpha;
+  list-style-type: lower-alpha;
 }
 ol ol ol {
-    list-style-type: decimal;
+  list-style-type: decimal;
 }
 /*
  * Minor information
  * List of filenames in all-fqname report
  */
 a {
-    text-decoration: none;
+  text-decoration: none;
 }
 a:hover {
-    text-decoration: underline;
+  text-decoration: underline;
 }
 .logo {
-    color: var(--page-accent-color)
+  color: var(--page-accent-color)
 }
 aside {
-    /*    font-size: smaller;*/
-    display: flex;
-    flex-direction: row;
-    gap: .5em;
-    align-items: center;
+  /*    font-size: smaller;*/
+  display: flex;
+  flex-direction: row;
+  gap: .5em;
+  align-items: center;
 }
 /*
  * <Footer> holds credits and copyright information
  * Only <hr> is at top of <footer>
  */
 footer {
-    display: block;
-    font-size: smaller;
+  display: block;
+  font-size: smaller;
 }
 footer > p {
-    margin-bottom: 0;
+  margin-bottom: 0;
 }
 sup { /* Footnote numbers should not increase line height */
-    line-height: 0;
+  line-height: 0;
 }
 /*
  * Search form
  */
 #fqname-search { /* <form> */
-    display: flex;
-    flex-direction: row;
-    width: 100%;
-    gap: .5em;
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  gap: .5em;
 }
 #query-term {
-    width: 100%;
+  width: 100%;
 }
 #search-results-header {
-    display: flex;
-    flex-direction: row;
-    gap: .5em;
-    align-items: center;
-    ;
+  display: flex;
+  flex-direction: row;
+  gap: .5em;
+  align-items: center;
+  ;
 }
 .info {
-    position: relative;
+  position: relative;
 }
 .info > .tooltip {
-    display: none;
-    background: #e5f5f9;
-    border: #2ca25f solid .2em;
-    border-radius: .5em;
-    padding: .5em .5em .5em 1.25em;
+  display: none;
+  background: #e5f5f9;
+  border: #2ca25f solid .2em;
+  border-radius: .5em;
+  padding: .5em .5em .5em 1.25em;
 }
 .info:hover > .tooltip {
-    display: inline-block;
-    position: absolute;
-    left: -16em;
-    ;
-    width: 15em;
+  display: inline-block;
+  position: absolute;
+  left: -16em;
+  ;
+  width: 15em;
 }
 /*
  * Global
@@ -146,41 +146,41 @@ table,
 tr,
 th,
 td {
-    border: 1px gray solid;
-    border-collapse: collapse;
+  border: 1px gray solid;
+  border-collapse: collapse;
 }
 table {
-    margin-top: 1em;
+  margin-top: 1em;
 }
 th,
 td {
-    padding: .25em .5em;
+  padding: .25em .5em;
 }
 hr {
-    border: 0;
-    height: 2px;
-    background: lightgray;
+  border: 0;
+  height: 2px;
+  background: lightgray;
 }
 .os {
-    font-family: "Menaion Medieval";
+  font-family: "Menaion Medieval";
 }
 .saint {
-    color: red;
+  color: red;
 }
 .saintSet {
-    color: blue;
+  color: blue;
 }
 .event {
-    color: green;
+  color: green;
 }
 .note {
-    color: gray;
+  color: gray;
 }
 .dateRow {
-    background-color: lightGray;
+  background-color: lightGray;
 }
 q {
-    quotes: '“' '”' '‘' '’';
+  quotes: '“' '”' '‘' '’';
 }
 /* 
  * view-person
@@ -190,39 +190,40 @@ q {
 #reign,
 #lineage,
 #supplementary {
-    position: relative;
-    margin-top: 1.5em; /* Extra space for label as ::before property */
-    border: 1px gray solid;
-    padding: 0 1em;
+  position: relative;
+  margin-top: 1.5em; /* Extra space for label as ::before property */
+  border: 1px gray solid;
+  padding: 0 1em;
 }
 #reign::before,
 #lineage::before,
 #supplementary::before { /* Insert small label to break top border */
-    position: absolute;
-    font-size: smaller;
-    left: 1em;
-    top: -.9em;
-    background-color: var(--page-background-color); /* Mask border line */
-    border: .5px var(--page-background-color) solid;
-    padding: 0 .15em; /* Small gap between label and border line */
+  position: absolute;
+  font-size: smaller;
+  left: 1em;
+  top: -.9em;
+  background-color: var(--page-background-color); /* Mask border line */
+  border: .5px var(--page-background-color) solid;
+  padding: 0 .15em; /* Small gap between label and border line */
 }
 #reign::before {
-    content: "Titles";
+  content: "Titles";
 }
 #lineage::before {
-    content: "Lineage";
+  content: "Lineage";
 }
 #supplementary::before {
-    content: "Supplementary information";
+  content: "Supplementary information";
 }
 #lineage:has( > #marriages):not(:has( > #parents))::before {
-    content: "Marriages";
+  content: "Marriages";
 }
 #reign > ul,
-#lineage > section > ul {
-    list-style: none;
-    padding-inline-start: 0;
+#lineage > section > ul,
+#supplementary > ul {
+  list-style: none;
+  padding-inline-start: 0;
 }
 #marriages > ul > li:not(:last-child) {
-    margin-bottom: .5em;
+  margin-bottom: .5em;
 }

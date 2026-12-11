@@ -7,10 +7,10 @@
     <!-- Functions                                                          -->
     <!-- ================================================================== -->
     <xsl:function name="g:process-circa" as="xs:string">
-        <!-- ================================================================ -->
-        <!-- @circa values: pre-, post-, conjecture, exact, circa             -->
-        <!-- <date> values: 4-digit integer or 'unknown'                      -->
-        <!-- ================================================================ -->
+        <!-- ============================================================== -->
+        <!-- @circa values: pre-, post-, conjecture, exact, circa           -->
+        <!-- <date> values: 4-digit integer or 'unknown'                    -->
+        <!-- ============================================================== -->
         <xsl:param name="date" as="element(date)"/>
         <xsl:variable name="circa" as="xs:string" select="$date/@circa"/>
         <xsl:variable name="outDate" as="xs:string">
@@ -44,15 +44,23 @@
                 concat(
                 upper-case(substring($input, 1, 1)), substring($input, 2))"/>
     </xsl:function>
-    <!-- ================================================================== -->
-    <!-- Templates (no namespace)                                           -->
-    <!-- ================================================================== -->
+    <!-- ================================================================ -->
+    <!-- Templates (no namespace)                                         -->
+    <!-- ================================================================ -->
     <xsl:template match="name">
         <xsl:apply-templates/>
         <xsl:if test="not(../@origin = ('Rus′', 'unknown'))">
-            <!-- Render "of [place] only if known and non-Rusian -->
+            <!-- ======================================================== -->
+            <!-- Render "of [place]" only if known and non-Rusian         -->
+            <!-- ======================================================== -->
             <xsl:value-of select="concat(' of ', ../@origin)"/>
         </xsl:if>
+    </xsl:template>
+    <xsl:template match="name/node()[1][self::text()]">
+        <!-- ============================================================ -->
+        <!-- Strip leading whitespace                                     -->
+        <xsl:value-of select="replace(., '^\s+', '')"/>
+        <!-- ============================================================ -->
     </xsl:template>
     <xsl:template match="epithet">
         <q>
