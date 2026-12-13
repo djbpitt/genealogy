@@ -227,3 +227,11 @@ q {
 #marriages > ul > li:not(:last-child) {
   margin-bottom: .5em;
 }
+/* 
+ * chart
+ */
+#chart > p > img {
+  width: 100%;
+  max-width: 90rem;
+  height: auto;
+}

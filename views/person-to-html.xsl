@@ -116,14 +116,14 @@
       </ul>
     </section>
   </xsl:template>
-  <xsl:template match="more/*" mode="supplementary">
+  <xsl:template match="note" mode="supplementary">
     <li>
-      <a href="{concat('note?target=',@link)}">
-        <xsl:choose>
-          <xsl:when test="self::note">Narrative biography</xsl:when>
-          <xsl:otherwise>Family tree</xsl:otherwise>
-        </xsl:choose>
-      </a>
+      <a href="{concat('note?target=',@link)}">Narrative biography</a>
+    </li>
+  </xsl:template>
+  <xsl:template match="chart" mode="supplementary">
+    <li>
+      <a href="{concat('chart?target=',@link)}">Family tree</a>
     </li>
   </xsl:template>
 </xsl:stylesheet>
