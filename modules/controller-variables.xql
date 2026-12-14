@@ -26,12 +26,11 @@ declare variable $server-name := request:get-server-name();
     <tr><td><code>$exist:resource</code></td><td>{$exist:resource}</td></tr>
     <tr><td><code>$exist:prefix</code></td><td>{$exist:prefix}</td></tr>
   </table>
-  <h2>Function values</h2>
+  <h2>Paths and functions</h2>
   <table>
-    <tr><th>Function</th><th>Value</th></tr>
-    <tr><td><code>request:get-context-path()</code></td><td>{$context}</td></tr>
     <tr><td><code>concat($context, $exist:prefix, $exist:controller, '/')</code></td><td>{$app-root}</td></tr>
     <tr><td><code>$exist:root || $exist:controller || '/data'</code></td><td>{$path-to-data}</td></tr>
+    <tr><td><code>request:get-context-path()</code></td><td>{$context}</td></tr>
     <tr><td><code>system:get-module-load-path()</code></td><td>{$module-load-path}</td></tr>
   </table>
   <h2>Values for proxy and reverse proxy</h2>
