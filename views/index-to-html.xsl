@@ -46,16 +46,15 @@
       <label for="{$input-id}">
         <xsl:value-of select="m:label"/>
       </label>
-      <input id="{$input-id}" class="combobox-input" type="text" autocomplete="off"
-        aria-controls="{$list-id}" aria-expanded="false"/>
-      <ul id="{$list-id}" class="combobox-listbox" role="listbox" hidden="hidden">
+      <input id="{$input-id}" class="combobox-input" type="text" autocomplete="off"/>
+      <ul id="{$list-id}" class="combobox-listbox" hidden="hidden">
         <!-- Populated now for persons; empty initially for places until wired -->
         <xsl:apply-templates select="descendant::person" mode="combobox-option"/>
       </ul>
     </div>
   </xsl:template>
   <xsl:template match="person" mode="combobox-option">
-    <li class="combobox-option" role="option" data-id="{@xml:id}">
+    <li class="combobox-option" data-id="{@xml:id}">
       <a href="person?target={@xml:id}">
         <xsl:apply-templates/>
       </a>

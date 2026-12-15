@@ -25,12 +25,6 @@ h1 {
 main {
   flex: 1;
 }
-img {
-  /* Fluid responsive scaling capped at 100% of container */
-  width: clamp(280px, 60vw, 720px);
-  max-width: 100%; /* Prevents overflow if container is smaller than clamp-min */
-  height: auto;
-}
 /* Utility class for inline SVGs/icons that should follow text sizing */
 img.inline-svg {
   height: 1em; /* Matches the exact line height/font size of the text */
@@ -120,7 +114,6 @@ sup { /* Footnote numbers should not increase line height */
   flex-direction: row;
   gap: .5em;
   align-items: center;
-  ;
 }
 .info {
   position: relative;
@@ -136,7 +129,6 @@ sup { /* Footnote numbers should not increase line height */
   display: inline-block;
   position: absolute;
   left: -16em;
-  ;
   width: 15em;
 }
 /*
@@ -234,4 +226,72 @@ q {
   width: 100%;
   max-width: 90rem;
   height: auto;
+}
+/*
+ * Combobox search (Person / Place)
+ * Integrated, non-floating listbox that shrinks to fit matches and scrolls when long
+ */
+.combobox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  max-width: 32rem;
+  margin: 1rem 0;
+}
+
+.combobox > label {
+  font-weight: 600;
+}
+
+.combobox-input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.45rem 0.65rem;
+  font: inherit;
+  line-height: 1.3;
+  color: inherit;
+  background-color: #fff;
+  border: 1px solid #888;
+  border-radius: 0.25rem;
+}
+
+.combobox-input:focus {
+  outline: 2px solid var(--page-accent-color);
+  outline-offset: 1px;
+  border-color: var(--page-accent-color);
+}
+
+.combobox-listbox {
+  box-sizing: border-box;
+  list-style: none;
+  margin: 0;
+  padding: 0.25rem 0;
+  max-height: 15rem;
+  overflow-y: auto;
+  background-color: #fff;
+  border: 1px solid #888;
+  border-radius: 0.25rem;
+}
+
+/* Respect HTML hidden attribute cleanly without !important */
+.combobox-listbox[hidden] {
+  display: none;
+}
+
+.combobox-option {
+  margin: 0;
+}
+
+.combobox-option > a {
+  display: block;
+  padding: 0.35rem 0.65rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+.combobox-option > a:hover,
+.combobox-option > a:focus,
+.combobox-option.is-active > a {
+  background-color: color-mix(in srgb, var(--page-accent-color) 12%, transparent);
+  text-decoration: none;
 }
