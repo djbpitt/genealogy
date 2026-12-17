@@ -14,7 +14,7 @@
   <!-- Templates                                                         -->
   <!-- ================================================================= -->
   <xsl:template match="m:results">
-    <section id="splash">
+    <section id="splash" data-scripts="person-lookup.js">
       <xsl:apply-templates/>
     </section>
   </xsl:template>
@@ -42,19 +42,22 @@
     <xsl:variable name="kind" select="@kind"/>
     <xsl:variable name="input-id" select="concat($kind, '-lookup-input')"/>
     <xsl:variable name="list-id" select="concat($kind, '-lookup-listbox')"/>
-    <div class="combobox" data-lookup-kind="{$kind}">
+    <div data-lookup-kind="{$kind}">
       <label for="{$input-id}">
         <xsl:value-of select="m:label"/>
       </label>
-      <input id="{$input-id}" class="combobox-input" type="text" autocomplete="off"/>
-      <ul id="{$list-id}" class="combobox-listbox" hidden="hidden">
+      <div>
+        <input id="{$input-id}" type="text" autocomplete="off"/>
+        <button type="button" aria-label="Toggle list">▾</button>
+      </div>
+      <ul id="{$list-id}" hidden="hidden">
         <!-- Populated now for persons; empty initially for places until wired -->
         <xsl:apply-templates select="descendant::person" mode="combobox-option"/>
       </ul>
     </div>
   </xsl:template>
   <xsl:template match="person" mode="combobox-option">
-    <li class="combobox-option" data-id="{@xml:id}">
+    <li data-id="{@xml:id}">
       <a href="person?target={@xml:id}">
         <xsl:apply-templates/>
       </a>

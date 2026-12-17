@@ -231,67 +231,104 @@ q {
  * Combobox search (Person / Place)
  * Integrated, non-floating listbox that shrinks to fit matches and scrolls when long
  */
-.combobox {
+/*
+ * Splash page combo box (#splash)
+ */
+#splash [data-lookup-kind] {
   display: flex;
   flex-direction: column;
-  gap: 0.35rem;
+  gap: 0.3rem;
   max-width: 32rem;
   margin: 1rem 0;
 }
 
-.combobox > label {
+#splash [data-lookup-kind] > label {
   font-weight: 600;
 }
 
-.combobox-input {
+/* Wrapper around text input and caret button */
+#splash [data-lookup-kind] > div {
+  display: flex;
+  align-items: stretch;
   box-sizing: border-box;
   width: 100%;
-  padding: 0.45rem 0.65rem;
-  font: inherit;
-  line-height: 1.3;
-  color: inherit;
   background-color: #fff;
   border: 1px solid #888;
   border-radius: 0.25rem;
 }
 
-.combobox-input:focus {
+#splash [data-lookup-kind] > div:focus-within {
   outline: 2px solid var(--page-accent-color);
   outline-offset: 1px;
   border-color: var(--page-accent-color);
 }
 
-.combobox-listbox {
+/* Trimmed text input inside the frame */
+#splash [data-lookup-kind] > div > input {
+  flex: 1 1 auto;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 0.25rem 0.5rem;
+  font: inherit;
+  line-height: 1.3;
+  color: inherit;
+  background: transparent;
+  border: 0;
+}
+
+#splash [data-lookup-kind] > div > input:focus {
+  outline: none;
+}
+
+/* Caret button with subtle left divider */
+#splash [data-lookup-kind] > div > button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.55rem;
+  font: inherit;
+  line-height: 1;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-left: 1px solid #ccc;
+  cursor: pointer;
+}
+
+#splash [data-lookup-kind] > div > button:hover {
+  background-color: color-mix(in srgb, var(--page-accent-color) 8%, transparent);
+}
+
+/* Integrated listbox: capped to ~12 rows, scrollable, shrinks with fewer items */
+#splash [data-lookup-kind] > ul {
   box-sizing: border-box;
   list-style: none;
   margin: 0;
-  padding: 0.25rem 0;
-  max-height: 15rem;
+  padding: 0.2rem 0;
+  max-height: calc(12* 1.4em + 0.4rem);
   overflow-y: auto;
   background-color: #fff;
   border: 1px solid #888;
   border-radius: 0.25rem;
 }
 
-/* Respect HTML hidden attribute cleanly without !important */
-.combobox-listbox[hidden] {
+#splash [data-lookup-kind] > ul[hidden] {
   display: none;
 }
 
-.combobox-option {
+#splash [data-lookup-kind] > ul > li {
   margin: 0;
 }
 
-.combobox-option > a {
+#splash [data-lookup-kind] > ul > li > a {
   display: block;
-  padding: 0.35rem 0.65rem;
+  padding: 0.25rem 0.5rem;
   color: inherit;
   text-decoration: none;
 }
 
-.combobox-option > a:hover,
-.combobox-option > a:focus,
-.combobox-option.is-active > a {
+#splash [data-lookup-kind] > ul > li > a:hover,
+#splash [data-lookup-kind] > ul > li > a:focus {
   background-color: color-mix(in srgb, var(--page-accent-color) 12%, transparent);
   text-decoration: none;
 }

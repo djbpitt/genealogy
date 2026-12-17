@@ -18,11 +18,14 @@
                 <link rel="stylesheet" type="text/css" href="resources/css/style.css"/>
                 <!--<link rel="stylesheet" type="text/css" href="resources/fonts/font.css"/>-->
                 <!--<link rel="icon" href="favicon.svg" type="image/svg+xml"/>-->
+                <xsl:for-each select="/*/@data-scripts => tokenize('\s+')">
+                    <script src="resources/js/{.}" defer="defer"></script>
+                </xsl:for-each>                
             </head>
             <body>
                 <header>
-                    <h1><a class="logo" href="index"><span>&lt;rg&gt;</span></a> Rusian
-                        genealogical database</h1>
+                    <h1><a class="logo" href="index"><span>&lt;rg&gt;</span></a> Rusian genealogical
+                        database</h1>
                 </header>
                 <!-- ==================================================== -->
                 <!-- Copy @id from root of view for focused css           -->
