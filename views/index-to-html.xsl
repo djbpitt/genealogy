@@ -46,10 +46,7 @@
       <label for="{$input-id}">
         <xsl:value-of select="m:label"/>
       </label>
-      <div>
-        <input id="{$input-id}" type="text" autocomplete="off"/>
-        <button type="button" aria-label="Toggle list">▾</button>
-      </div>
+      <input id="{$input-id}" type="text" autocomplete="off"/>
       <ul id="{$list-id}" hidden="hidden">
         <!-- Populated now for persons; empty initially for places until wired -->
         <xsl:apply-templates select="descendant::person" mode="combobox-option"/>

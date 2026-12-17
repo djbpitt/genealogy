@@ -246,66 +246,33 @@ q {
   font-weight: 600;
 }
 
-/* Wrapper around text input and caret button */
-#splash [data-lookup-kind] > div {
-  display: flex;
-  align-items: stretch;
+/* Text input directly inside [data-lookup-kind] */
+#splash [data-lookup-kind] > input {
   box-sizing: border-box;
   width: 100%;
+  padding: 0.25rem 0.5rem;
+  font: inherit;
+  line-height: 1.3;
+  color: inherit;
   background-color: #fff;
   border: 1px solid #888;
   border-radius: 0.25rem;
 }
 
-#splash [data-lookup-kind] > div:focus-within {
+#splash [data-lookup-kind] > input:focus {
   outline: 2px solid var(--page-accent-color);
   outline-offset: 1px;
   border-color: var(--page-accent-color);
 }
 
-/* Trimmed text input inside the frame */
-#splash [data-lookup-kind] > div > input {
-  flex: 1 1 auto;
-  min-width: 0;
-  box-sizing: border-box;
-  padding: 0.25rem 0.5rem;
-  font: inherit;
-  line-height: 1.3;
-  color: inherit;
-  background: transparent;
-  border: 0;
-}
-
-#splash [data-lookup-kind] > div > input:focus {
-  outline: none;
-}
-
-/* Caret button with subtle left divider */
-#splash [data-lookup-kind] > div > button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0 0.55rem;
-  font: inherit;
-  line-height: 1;
-  color: inherit;
-  background: transparent;
-  border: 0;
-  border-left: 1px solid #ccc;
-  cursor: pointer;
-}
-
-#splash [data-lookup-kind] > div > button:hover {
-  background-color: color-mix(in srgb, var(--page-accent-color) 8%, transparent);
-}
-
-/* Integrated listbox: capped to ~12 rows, scrollable, shrinks with fewer items */
+/* Integrated listbox: scrollable, shrinks with fewer items */
 #splash [data-lookup-kind] > ul {
   box-sizing: border-box;
   list-style: none;
   margin: 0;
   padding: 0.2rem 0;
-  max-height: calc(12* 1.4em + 0.4rem);
+  /* ~9 unwrapped rows at default root font size (275.195px / 16px) */
+  max-height: 17.25rem;
   overflow-y: auto;
   background-color: #fff;
   border: 1px solid #888;

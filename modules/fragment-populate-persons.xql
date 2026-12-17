@@ -6,6 +6,7 @@ declare variable $modules := system:get-module-load-path();
 declare variable $document as document-node() := concat($modules, '/../data/genealogy.xml') => doc();
 (: filtering may reduce to zero results, so * instead of +:)
 declare variable $persons as element(person)* := $document/descendant::person;
+declare variable $filter as xs:string? := request:get-parameter("", ());
 
 <m:persons>{
     (: trap and handle zero-results case; FLWOR only if there are persons :)
