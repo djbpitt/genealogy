@@ -46,11 +46,11 @@
       }
     };
 
-    const getItems = () => Array.from(listbox.querySelectorAll(':scope > li'));
+    const getItems = () => Array.from(listbox.querySelectorAll(':scope > li:has(a[href])'));
 
     const setActiveIndex = (index) => {
       const items = getItems();
-      items.forEach((li) => li.classList.remove('is-active'));
+      items.forEach((li) => li.removeAttribute('data-active'));
 
       if (index < 0 || index >= items.length) {
         activeIndex = -1;
@@ -59,7 +59,7 @@
 
       activeIndex = index;
       const current = items[activeIndex];
-      current.classList.add('is-active');
+      current.setAttribute('data-active', '');
       current.scrollIntoView({
         block: 'nearest'
       });
