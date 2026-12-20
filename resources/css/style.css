@@ -174,7 +174,7 @@ hr {
 q {
   quotes: '“' '”' '‘' '’';
 }
-/* 
+/*
  * view-person
  * Mimic fieldset framing and labeling for reign, lineage, and supplementary information
  * Remove bullets and indendation from outer ul
@@ -219,7 +219,7 @@ q {
 #marriages > ul > li:not(:last-child) {
   margin-bottom: .5em;
 }
-/* 
+/*
  * chart
  */
 #chart > p > img {
@@ -271,7 +271,7 @@ q {
   list-style: none;
   margin: 0;
   padding: 0.2rem 0;
-  /* ~9 unwrapped rows at default root font size (275.195px / 16px) */
+  /* ~9 unwrapped rows (measured at 275.195px / 16px root em) before vertical scroll */
   max-height: 17.25rem;
   overflow-y: auto;
   background-color: #fff;
@@ -295,13 +295,21 @@ q {
   text-decoration: none;
 }
 
-#splash [data-lookup-kind] > ul > li > a:hover,
-#splash [data-lookup-kind] > ul > li > a:focus {
+/*
+ * Single highlight source: JS syncs data-active="" for both pointer and arrow keys;
+ * :focus-visible covers direct keyboard focus on a link. Hover is omitted so a parked
+ * pointer cannot leave a second highlight behind while arrowing.
+ */
+#splash [data-lookup-kind] > ul > li[data-active] > a,
+#splash [data-lookup-kind] > ul > li > a:focus-visible {
   background-color: color-mix(in srgb, var(--page-accent-color) 12%, transparent);
   text-decoration: none;
 }
 
-/* Has only a no-results status message */
+/*
+ * Status row (e.g., [No results found]): :not(:has(a)) avoids bracketing a single
+ * real person match that also satisfies :only-child.
+ */
 #splash [data-lookup-kind] > ul > li:only-child:not(:has(a)) {
   padding: 0.25rem 0.5rem;
   color: inherit;
@@ -315,4 +323,3 @@ q {
 #splash [data-lookup-kind] > ul > li:only-child:not(:has(a))::after {
   content: "]";
 }
-

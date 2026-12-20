@@ -35,34 +35,57 @@
       return;
     }
 
-    let activeIndex = -1;
-    let debounceTimer = null;
-    let abortController = null;
+    /*
+     * Widget state contract (all transient state lives here):
+     * - activeIndex:   index into getItems() (selectable rows only), or -1 if none
+     * - loadedFilter:  filter string that produced the current <ul> contents, or null
+     * - debounceTimer: pending input-driven fetch timer ID, or null
+     * - abortController: in-flight fetch controller so stale responses are cancelled
+     * - lastPointerX/Y: last observed pointer coords, used to ignore scroll-induced moves
+     */
+    const state = {
+      activeIndex: -1,
+      loadedFilter: null,
+      debounceTimer: null,
+      abortController: null,
+      lastPointerX: null,
+      lastPointerY: null
+    };
 
     const setListOpen = (open) => {
       listbox.hidden = !open;
       if (!open) {
-        setActiveIndex(-1);
+        setActiveIndex(-1, { scroll: false });
       }
     };
 
+    /* Exclude status rows (e.g., [No results found]) so keyboard/pointer state never marks them active */
     const getItems = () => Array.from(listbox.querySelectorAll(':scope > li:has(a[href])'));
 
-    const setActiveIndex = (index) => {
+    /* Boolean data-active="" signals roving selection while DOM focus stays on <input> */
+    const setActiveIndex = (index, { scroll = true } = {}) => {
       const items = getItems();
       items.forEach((li) => li.removeAttribute('data-active'));
 
       if (index < 0 || index >= items.length) {
-        activeIndex = -1;
+        state.activeIndex = -1;
         return;
       }
 
-      activeIndex = index;
-      const current = items[activeIndex];
+      state.activeIndex = index;
+      const current = items[state.activeIndex];
       current.setAttribute('data-active', '');
-      current.scrollIntoView({
-        block: 'nearest'
-      });
+      if (scroll) {
+        current.scrollIntoView({
+          block: 'nearest'
+        });
+      }
+    };
+
+    const resetListbox = () => {
+      state.loadedFilter = null;
+      listbox.replaceChildren();
+      setListOpen(false);
     };
 
     const buildFragmentUrl = (filterValue) => {
@@ -72,7 +95,7 @@
       return `fragment-populate-persons?${params.toString()}`;
     };
 
-    /* Use HTML parser because host mimetype is XML and would otherwise require a single root element */
+    /* Host document is XHTML (application/xhtml+xml), so parse HTML fragments via text/html */
     const renderFragmentHtml = (html) => {
       const parser = new DOMParser();
       const parsedDoc = parser.parseFromString(html.trim(), 'text/html');
@@ -84,18 +107,18 @@
 
       const items = rawItems.map((li) => document.importNode(li, true));
       listbox.replaceChildren(...items);
-      setActiveIndex(-1);
+      setActiveIndex(-1, { scroll: false });
     };
 
     const loadPersons = async (filterValue, { openAfter = true } = {}) => {
-      if (abortController) {
-        abortController.abort();
+      if (state.abortController) {
+        state.abortController.abort();
       }
-      abortController = new AbortController();
+      state.abortController = new AbortController();
 
       try {
         const response = await fetch(buildFragmentUrl(filterValue), {
-          signal: abortController.signal,
+          signal: state.abortController.signal,
           headers: {
             Accept: 'text/html'
           }
@@ -107,6 +130,7 @@
 
         const html = await response.text();
         renderFragmentHtml(html);
+        state.loadedFilter = filterValue;
 
         if (openAfter) {
           setListOpen(true);
@@ -120,19 +144,25 @@
     };
 
     const scheduleLoad = (filterValue, { openAfter = true } = {}) => {
-      window.clearTimeout(debounceTimer);
-      debounceTimer = window.setTimeout(() => {
+      window.clearTimeout(state.debounceTimer);
+      state.debounceTimer = window.setTimeout(() => {
         loadPersons(filterValue, { openAfter });
       }, DEBOUNCE_MS);
     };
 
-    /* Restore saved filter text when returning via Back without opening the dropdown */
+    /* On Back/bfcache restore, keep any user-typed value, then re-fetch if non-empty */
     const restoreSavedFilter = () => {
       const saved = readSavedFilter();
       if (saved && !input.value) {
         input.value = saved;
       }
-      setListOpen(false);
+
+      if (input.value) {
+        state.loadedFilter = null;
+        loadPersons(input.value, { openAfter: true });
+      } else {
+        resetListbox();
+      }
     };
 
     restoreSavedFilter();
@@ -143,30 +173,53 @@
       }
     });
 
-    /* Open when focus enters the widget; fetch if listbox is empty or out of sync with input */
+    /* Unified cursor: pointer movement takes ownership of data-active without fighting scrollIntoView */
+    listbox.addEventListener('pointermove', (event) => {
+      if (event.clientX === state.lastPointerX && event.clientY === state.lastPointerY) {
+        return;
+      }
+      state.lastPointerX = event.clientX;
+      state.lastPointerY = event.clientY;
+
+      const item = event.target.closest('li');
+      if (!item || !listbox.contains(item) || !item.querySelector('a[href]')) {
+        return;
+      }
+
+      const items = getItems();
+      const index = items.indexOf(item);
+      if (index !== -1 && index !== state.activeIndex) {
+        setActiveIndex(index, { scroll: false });
+      }
+    });
+
+    listbox.addEventListener('mouseleave', () => {
+      setActiveIndex(-1, { scroll: false });
+    });
+
+    /* Re-fetch on focus if empty or stale relative to input.value (e.g., after navigation) */
     container.addEventListener('focusin', () => {
-      if (listbox.children.length === 0) {
+      if (listbox.children.length === 0 || state.loadedFilter !== input.value) {
         loadPersons(input.value, { openAfter: true });
       } else {
         setListOpen(true);
       }
     });
 
-    /* Close when focus explicitly moves to another element outside the widget */
+    /* Only close when focus leaves the widget altogether (relatedTarget is null on blur/tab-away edge cases) */
     container.addEventListener('focusout', (event) => {
       if (event.relatedTarget && !container.contains(event.relatedTarget)) {
-        window.clearTimeout(debounceTimer);
+        window.clearTimeout(state.debounceTimer);
         setListOpen(false);
       }
     });
 
-    /* Save filter text and reload list when the textbox value changes */
     input.addEventListener('input', () => {
       writeSavedFilter(input.value);
       scheduleLoad(input.value, { openAfter: true });
     });
 
-    /* Navigate explicitly when clicking a person link inside the dropdown */
+    /* Explicit navigation keeps href handling consistent with keyboard Enter */
     container.addEventListener('click', (event) => {
       const link = event.target.closest('a[href]');
       if (!link || !listbox.contains(link)) {
@@ -187,17 +240,17 @@
         }
         if (items.length > 0) {
           event.preventDefault();
-          const next = activeIndex < items.length - 1 ? activeIndex + 1 : 0;
-          setActiveIndex(next);
+          const next = state.activeIndex < items.length - 1 ? state.activeIndex + 1 : 0;
+          setActiveIndex(next, { scroll: true });
         }
       } else if (event.key === 'ArrowUp') {
         if (!listbox.hidden && items.length > 0) {
           event.preventDefault();
-          const prev = activeIndex > 0 ? activeIndex - 1 : items.length - 1;
-          setActiveIndex(prev);
+          const prev = state.activeIndex > 0 ? state.activeIndex - 1 : items.length - 1;
+          setActiveIndex(prev, { scroll: true });
         }
       } else if (event.key === 'Enter' && !listbox.hidden && items.length > 0) {
-        const targetItem = activeIndex >= 0 ? items[activeIndex] : items[0];
+        const targetItem = state.activeIndex >= 0 ? items[state.activeIndex] : items[0];
         const link = targetItem?.querySelector('a[href]');
         if (link) {
           event.preventDefault();
@@ -211,10 +264,9 @@
       }
     });
 
-    /* Close when clicking outside the widget */
     document.addEventListener('click', (event) => {
       if (!container.contains(event.target)) {
-        window.clearTimeout(debounceTimer);
+        window.clearTimeout(state.debounceTimer);
         setListOpen(false);
       }
     });
